@@ -1,6 +1,60 @@
 {
   "episodios": [
     {
+      "fecha": "2026-11-29",
+      "tema_a_fondo": "Qué es la hipótesis de Riemann, su relación con los números primos y por qué importa su demostración",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Fin de semana sin mercados; referencia: riesgo país 960 del viernes."
+        },
+        {
+          "tema": "Reforma de la Carta Orgánica del BCRA",
+          "dato": "Diputados la convirtió en ley (141-0-99): prohíbe financiar al Tesoro, elimina adelantos transitorios y letras intransferibles; el mandato pasa a preservar el valor de la moneda."
+        },
+        {
+          "tema": "Vencimientos de deuda 2027",
+          "dato": "Sin cambios en el programa para diciembre; el Gobierno prepara el pago de ~US$4.400 millones de bonos en enero y busca aprobar Presupuesto y PASO."
+        },
+        {
+          "tema": "Elecciones en España y ley de nietos",
+          "dato": "Elecciones generales el domingo 29, con un resultado que se anticipa ajustado; elecciones locales en Ecuador el mismo día."
+        },
+        {
+          "tema": "Demostración de la hipótesis de Riemann",
+          "dato": "Levent Alpöge (Anthropic) publicó el 20/11 una prueba en Lean de 17 millones de líneas desarrollada con IA; la comunidad de Lean y Mathlib la certificó el 21/11 y verificadores independientes como Andrew Sutherland la compilaron; falta revisión tradicional."
+        },
+        {
+          "tema": "Malvinas y visita de la princesa Ana",
+          "dato": "El Tribunal Internacional del Derecho del Mar rechazó 18-3 las medidas cautelares argentinas contra el proyecto Sea Lion por falta de competencia prima facie; el arbitraje de fondo sigue en 2027."
+        },
+        {
+          "tema": "Elecciones en Taiwán",
+          "dato": "El PDP ganó el voto popular 48% a 47% y Taichung, su mejor resultado local en una década; el KMT retuvo Taipéi y más gobiernos locales."
+        },
+        {
+          "tema": "Hambre en Haití",
+          "dato": "El PMA advirtió niveles récord de hambre por bandas, inflación y El Niño."
+        },
+        {
+          "tema": "Feria del Libro de Guadalajara",
+          "dato": "Arrancó su 40.ª edición con discurso de Gioconda Belli."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Juega con Gimnasia el domingo 29 a las 20:30; versiones de que Riquelme busca 3-4 refuerzos para 2027, con Matías Galarza (Talleres) como prioridad y Cerato (Instituto) como opción."
+        },
+        {
+          "tema": "Final de la Copa Libertadores",
+          "dato": "Palmeiras le ganó 1-0 a Estudiantes en Montevideo con gol de Ramón Sosa; cuarta Libertadores de Palmeiras, que iguala a Flamengo."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "River le ganó 1-0 a Instituto (Montiel, dos penales errados) e Independiente eliminó a Vélez por penales 3-1; se cruzan en semifinales."
+        }
+      ]
+    },
+    {
       "fecha": "2026-11-28",
       "tema_a_fondo": "Qué significa ser un país libre de sarampión y cómo se pierde ese estatus",
       "noticias": [

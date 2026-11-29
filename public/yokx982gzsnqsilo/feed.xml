@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sat, 28 Nov 2026 06:48:46 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:48:56 -0300</lastBuildDate>
+    <item>
+      <title>Domingo 29 de noviembre</title>
+      <description>Estudiantes pierde la final de la Libertadores, el Tribunal del Mar rechaza el pedido argentino por Malvinas, es ley la reforma del Banco Central y qué es la hipótesis de Riemann.</description>
+      <itunes:summary>Estudiantes pierde la final de la Libertadores, el Tribunal del Mar rechaza el pedido argentino por Malvinas, es ley la reforma del Banco Central y qué es la hipótesis de Riemann.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-11-29</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-29.mp3" length="4545768" type="audio/mpeg"/>
+      <itunes:duration>9:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sábado 28 de noviembre</title>
       <description>El riesgo país cae 10% y vuelve debajo de los mil puntos, Wall Street cierra la semana en alza, la final de la Libertadores entre Estudiantes y Palmeiras y qué significa ser un país libre de sarampión.</description>
