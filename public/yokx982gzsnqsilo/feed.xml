@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sun, 29 Nov 2026 06:48:56 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:48:50 -0300</lastBuildDate>
+    <item>
+      <title>Lunes 30 de noviembre</title>
+      <description>La firma de Argentina LNG por más de 50.000 millones de dólares, el pedido del swap a China, el triunfo del PP en España con Vox como llave, Boca semifinalista y qué es el gas natural licuado.</description>
+      <itunes:summary>La firma de Argentina LNG por más de 50.000 millones de dólares, el pedido del swap a China, el triunfo del PP en España con Vox como llave, Boca semifinalista y qué es el gas natural licuado.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-11-30</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-30.mp3" length="4356850" type="audio/mpeg"/>
+      <itunes:duration>9:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Domingo 29 de noviembre</title>
       <description>Estudiantes pierde la final de la Libertadores, el Tribunal del Mar rechaza el pedido argentino por Malvinas, es ley la reforma del Banco Central y qué es la hipótesis de Riemann.</description>

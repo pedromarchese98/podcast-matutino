@@ -1,6 +1,64 @@
 {
   "episodios": [
     {
+      "fecha": "2026-11-30",
+      "tema_a_fondo": "Qué es el gas natural licuado, cómo funciona una planta flotante y qué significa Argentina LNG",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Lunes 30 antes de la apertura: riesgo país de referencia 960; Asia en alza (Kospi +6%, Taiwán +4,6%, Nikkei +2,3%), futuros de Wall Street arriba tras S&P +5,6% semanal; Brent ~92-96 (+1,5%)."
+        },
+        {
+          "tema": "Exportaciones de energía y Vaca Muerta",
+          "dato": "YPF (36%), Eni y XRG (32% cada una) firman el 30/11 la decisión final de inversión de Argentina LNG por US$50.750 millones hasta 2050; dos plantas flotantes de 6 MTPA; exportaciones de más de US$9.000 millones anuales a plena capacidad."
+        },
+        {
+          "tema": "Vencimientos de deuda 2027",
+          "dato": "Caputo confirmó que pidió activar US$5.000 millones del swap con China (total US$20.000 millones) para pagos de 2027; activación no automática; Quirno desmintió rumores de salida de Caputo."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Ronda de negocios del RIGI el miércoles y viaje a la cumbre del Mercosur."
+        },
+        {
+          "tema": "Economía china",
+          "dato": "PMI manufacturero oficial de noviembre 49,4, segundo mes de contracción."
+        },
+        {
+          "tema": "Petróleo y Ormuz",
+          "dato": "Sube ~1,5% tras una reunión de la OPEP+ sin metas de producción para 2027."
+        },
+        {
+          "tema": "Elecciones en España y ley de nietos",
+          "dato": "PP ganó con ~132-133 bancas (-5), PSOE ~116, Vox subió de 33 a 52; el PP necesita a Vox para los 176 (juntos con UPN ~186)."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "EE.UU. destruyó un dron marítimo iraní que colocaba minas; Irán reportó tres petroleros incendiados por minas y ratificó el cierre de Ormuz; propuesta iraní de siete puntos vía Catar."
+        },
+        {
+          "tema": "Elecciones locales en Ecuador",
+          "dato": "ADN de Noboa ganó provincias como Guayas; el correísmo retuvo Quito (Pabel Muñoz), Cuenca y Manta; Guayaquil voto a voto entre Viteri e Icaza."
+        },
+        {
+          "tema": "Juicio a Duterte",
+          "dato": "Empieza el lunes 30 en La Haya el juicio de la CPI."
+        },
+        {
+          "tema": "Política en Israel",
+          "dato": "Falta una semana para que venza el plazo para formar gobierno; colonos quemaron un garaje con 30 autos en Hebrón."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Le ganó 1-0 a Gimnasia en el alargue con gol de Enner Valencia; en semis visita a Rosario Central (probable domingo 6/12); el miércoles juega la final de Copa Argentina con Platense."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "Rosario Central eliminó a Barracas por penales (2-2, 3-2) con dos atajadas de Werner; semis River-Independiente en el Monumental y Central-Boca; final el 12/12 en La Plata."
+        }
+      ]
+    },
+    {
       "fecha": "2026-11-29",
       "tema_a_fondo": "Qué es la hipótesis de Riemann, su relación con los números primos y por qué importa su demostración",
       "noticias": [
