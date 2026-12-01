@@ -1,6 +1,60 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-01",
+      "tema_a_fondo": "Cómo funciona la criptografía de clave pública, la amenaza cuántica y la criptografía poscuántica",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Lunes 30: riesgo país 985 (+25), BNA 1.630, blue 1.675-1.695, Merval +2,2% (85.708); en noviembre blue +8% y Merval -6,9%; Nasdaq +1,5% (24.479), S&P +0,6% (7.345), Dow +0,1%; en el mes Nasdaq ~-3,8% y S&P ~-3%; WTI -20% mensual, Brent ~95."
+        },
+        {
+          "tema": "Exportaciones de energía y Vaca Muerta",
+          "dato": "Se firmó la FID de Argentina LNG; Milei habló de un evento histórico, lo atribuyó al RIGI y al fin del barril criollo, y respaldó a Caputo; Marín lo llamó una bisagra; exportaciones desde 2030."
+        },
+        {
+          "tema": "Recaudación tributaria",
+          "dato": "Se espera el dato de noviembre; en octubre creció 0,7% real según IARAF."
+        },
+        {
+          "tema": "Elecciones en España y ley de nietos",
+          "dato": "Pedro Sánchez renunció a la secretaría general del PSOE y a la Internacional Socialista y no asumirá su banca; gestora hasta mayo."
+        },
+        {
+          "tema": "Ataque teórico a la criptografía de retículos",
+          "dato": "Anthropic publicó cuatro trabajos teóricos con un método de ataque a la criptografía basada en retículos hallado con modelos no lanzados; sin consecuencias prácticas según la empresa y expertos como Vaikuntanathan."
+        },
+        {
+          "tema": "Recubrimiento de semillas con hongos",
+          "dato": "INTEC (República Dominicana) desarrolló un recubrimiento biodegradable con microfibras y hongos que duplicó el peso de raíces de maíz."
+        },
+        {
+          "tema": "Juicio a Duterte",
+          "dato": "Arrancó el juicio en la CPI: la fiscalía lo acusó de dirigir una campaña criminal y él se declaró no culpable; asamblea anual de la CPI."
+        },
+        {
+          "tema": "Kim Jong Un a China",
+          "dato": "China y Corea del Norte anunciaron una visita de Kim por invitación de Xi, sin fechas."
+        },
+        {
+          "tema": "Tratado de prohibición de armas nucleares",
+          "dato": "La ONU inicia la primera conferencia de revisión del tratado, del 30/11 al 4/12."
+        },
+        {
+          "tema": "Huelga de transportistas en Bolivia",
+          "dato": "Huelga indefinida contra la suba del gasoil."
+        },
+        {
+          "tema": "Temporada de huracanes",
+          "dato": "Terminó como una de las menos activas en cien años."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Final de Copa Argentina con Platense el miércoles 2 a las 20; Blanco y Herrera con molestias pero estarían; vuelve Milton Delgado; un solo cambio previsto."
+        }
+      ]
+    },
+    {
       "fecha": "2026-11-30",
       "tema_a_fondo": "Qué es el gas natural licuado, cómo funciona una planta flotante y qué significa Argentina LNG",
       "noticias": [
