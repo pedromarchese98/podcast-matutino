@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Tue, 01 Dec 2026 06:48:37 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:49:05 -0300</lastBuildDate>
+    <item>
+      <title>Miércoles 2 de diciembre</title>
+      <description>La recaudación cae en términos reales, el dólar mayorista en récord, el petróleo salta por Ormuz, Boca juega la final de la Copa Argentina y qué es el Mercosur.</description>
+      <itunes:summary>La recaudación cae en términos reales, el dólar mayorista en récord, el petróleo salta por Ormuz, Boca juega la final de la Copa Argentina y qué es el Mercosur.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-02</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-02.mp3" length="4397810" type="audio/mpeg"/>
+      <itunes:duration>9:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Martes 1 de diciembre</title>
       <description>Se firma Argentina LNG y Milei respalda a Caputo, renuncia Pedro Sánchez, un ataque teórico a la criptografía poscuántica, Boca rumbo a la final y cómo funciona la criptografía que protege internet.</description>

@@ -1,6 +1,64 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-02",
+      "tema_a_fondo": "Qué es el Mercosur, cómo funciona el arancel externo común y qué implica la presidencia argentina",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Martes 1: riesgo país 964-968 (pico 1.022), mayorista 1.617 (récord), BNA 1.640, MEP 1.653, blue 1.665, BCRA sin compras, Merval -2,1% (83.941, -21,6% en el año); Nasdaq +1,3% (24.800), S&P +0,8% (7.404), Dow +0,2%; bono a 10 años ~5%; Brent +4,8% a 94,79."
+        },
+        {
+          "tema": "Recaudación tributaria",
+          "dato": "Noviembre: $20,5 billones, +31,4% nominal vs inflación de 33,1% (caída real de 0,6% a 1,3%); IVA +19,1%, derechos de exportación +292,5%, Ganancias +35,2%, combustibles +47,9%."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Cumbre del Mercosur en Montevideo el viernes 4, donde Argentina recibe la presidencia pro tempore; G20 en Miami a mediados de diciembre."
+        },
+        {
+          "tema": "Protestas por costo de vida en Europa",
+          "dato": "Huelga general en Francia convocada por todos los grandes sindicatos."
+        },
+        {
+          "tema": "Elecciones en España y ley de nietos",
+          "dato": "Feijóo negocia con Vox para formar gobierno; el PSOE inicia la renovación de su dirección."
+        },
+        {
+          "tema": "CellGemma de DeepMind",
+          "dato": "Google DeepMind lanzó CellGemma, modelo abierto que predice respuestas celulares a tratamientos y corre en una sola computadora de trabajo."
+        },
+        {
+          "tema": "Modelos abiertos de Ai2",
+          "dato": "El instituto Allen presentó Olmicro, cinco modelos base totalmente abiertos con datos y código."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán dijo que otros tres petroleros chocaron con minas en Ormuz; EE.UU. niega un bloqueo y dice escoltar solo afuera del paso."
+        },
+        {
+          "tema": "Kim Jong Un a China",
+          "dato": "Xi recibió a Kim en Pekín con ceremonia antes de las conversaciones de la visita de Estado."
+        },
+        {
+          "tema": "Rusia y Europa",
+          "dato": "Estonia cerró su frontera con Rusia; el TEDH ordenó a Rusia aclarar el paradero de diez chicos ucranianos desaparecidos en Crimea en 2014."
+        },
+        {
+          "tema": "Sucesión de Guterres",
+          "dato": "Liberia preside el Consejo de Seguridad en diciembre, último mes para proponer candidatos."
+        },
+        {
+          "tema": "Día Mundial del Sida y tormenta en Los Ángeles",
+          "dato": "El Día Mundial del Sida puso foco en prevención, pruebas y tratamiento; tormenta amenaza Los Ángeles con inundaciones."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Final de Copa Argentina con Platense el miércoles 2 a las 20 en Santiago del Estero; formación probable con Herrera, Blanco y Delgado; busca su tercer título de la temporada."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-01",
       "tema_a_fondo": "Cómo funciona la criptografía de clave pública, la amenaza cuántica y la criptografía poscuántica",
       "noticias": [
