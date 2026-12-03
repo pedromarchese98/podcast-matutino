@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Wed, 02 Dec 2026 06:49:05 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:50:26 -0300</lastBuildDate>
+    <item>
+      <title>Jueves 3 de diciembre</title>
+      <description>Boca campeón de la Copa Argentina, Milei promete que no habrá default, el riesgo país al borde de los mil puntos, el bitcoin debajo de 60.000 dólares, el nuevo mapa de Gaia y qué es un default.</description>
+      <itunes:summary>Boca campeón de la Copa Argentina, Milei promete que no habrá default, el riesgo país al borde de los mil puntos, el bitcoin debajo de 60.000 dólares, el nuevo mapa de Gaia y qué es un default.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-03</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-03.mp3" length="5803616" type="audio/mpeg"/>
+      <itunes:duration>12:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Miércoles 2 de diciembre</title>
       <description>La recaudación cae en términos reales, el dólar mayorista en récord, el petróleo salta por Ormuz, Boca juega la final de la Copa Argentina y qué es el Mercosur.</description>

@@ -1,6 +1,72 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-03",
+      "tema_a_fondo": "Qué es un default, cómo funciona una reestructuración y la historia de los defaults argentinos",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Miércoles 2: riesgo país 995, BNA 1.640 (-5), mayorista 1.615, MEP 1.660, CCL 1.758, blue 1.670, Merval -0,4% a -1,8%; Dow +0,6% (51.257), S&P plano (7.401), Nasdaq -0,45% (24.689), Nvidia ~-3%, Salesforce -10% after hours; Brent >95."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "En la segunda ronda del RIGI en San Isidro (2.800 proveedores, 56 empresas, 13 gobernadores en el escenario) Milei prometió que no habrá default y dijo que nadie va a votar para volver atrás; riesgo país y dólar subieron tras el acto."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "En el Senado: comisión el jueves 3 para dictamen y recinto ~17/12; el oficialismo buscaría revertir los $11 billones para universidades, lo que lo devolvería a Diputados."
+        },
+        {
+          "tema": "Empleo en Estados Unidos",
+          "dato": "ADP: 76.000 empleos privados en noviembre, menos de lo esperado; octubre corregido a 67.000; la Fed decide el 9/12."
+        },
+        {
+          "tema": "Economía de Brasil",
+          "dato": "PBI del tercer trimestre -0,4% trimestral (primera caída desde 2021, por servicios), +1,1% interanual."
+        },
+        {
+          "tema": "Yen japonés",
+          "dato": "El yen cayó a la zona de 160 por dólar, mínimo en cuatro meses."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin cayó debajo de US$60.000 y cerró ~58.900, desde ~78.000 un mes atrás (~-25%); ether ~1.670; sentimiento de miedo extremo."
+        },
+        {
+          "tema": "Gaia DR4",
+          "dato": "La ESA publicó la cuarta entrega de Gaia: ~2.800 millones de objetos, 23 agujeros negros dormidos nuevos (el mayor de 37 masas solares) y más de 1.300 planetas gigantes y enanas marrones confirmados."
+        },
+        {
+          "tema": "Aves que detectan barcos ilegales",
+          "dato": "Estudio en Nature: aves marinas con grabadoras de audio detectaron barcos con transmisores apagados, útil contra la pesca ilegal."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "La OTAN cerró sin consenso para derribar misiles rusos sobre Ucrania; el G5 se reunió y Ucrania prepara nuevas conversaciones con Rusia; Rubio teme que la guerra se extienda."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán informó tres nuevos incidentes con petroleros por minas en Ormuz; negociaciones trabadas."
+        },
+        {
+          "tema": "Estados Unidos: Corte y caso Epstein",
+          "dato": "La Corte Suprema escuchó el caso sobre prohibiciones de fusiles AR-15; el Senado aprobó publicar más archivos del caso Epstein."
+        },
+        {
+          "tema": "Cumbre del Mercosur",
+          "dato": "Empresarios del Mercosur y la UE se reunieron en Punta del Este antes de la cumbre del viernes 4 en Montevideo."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Reabre de a poco un hospital público en Puerto Príncipe cerrado desde 2024; se inauguró en California un gran puente para fauna silvestre."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Campeón de la Copa Argentina: 3-0 a Platense (Villa, Velasco, Bareiro), quinta Copa Argentina y tercer título del semestre; semifinal del Clausura contra Central en Rosario el fin de semana."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-02",
       "tema_a_fondo": "Qué es el Mercosur, cómo funciona el arancel externo común y qué implica la presidencia argentina",
       "noticias": [
