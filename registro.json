@@ -1,6 +1,68 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-04",
+      "tema_a_fondo": "Cómo funcionan los controles a la exportación de chips de Estados Unidos y por qué hay contrabando",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Jueves 3: riesgo país pico 1.054 y cierre ~980, BNA 1.645 (máximo del año), mayorista ~1.615, blue 1.665-1.685, Merval -2,7% (81.288); S&P plano (7.406), Nasdaq +0,3% (24.773), Dow -0,2% (51.157), Nvidia -0,8%, ciberseguridad en alza, oro +2,4%, WTI -3% a ~84."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "El Senado postergó el dictamen al jueves 10; Guberman dijo que no hay recursos para los $11 billones; se habla de $9,5 billones; recinto el 17 y vuelta a Diputados el 22; especulación de veto parcial."
+        },
+        {
+          "tema": "Empleo industrial",
+          "dato": "La UIA advirtió que el empleo industrial cae unos 3.500 puestos por mes y propuso un pacto fiscal a seis años."
+        },
+        {
+          "tema": "Salario mínimo y FMI",
+          "dato": "Salario mínimo de $406.400 desde el 1/12; el FMI decide en diciembre la tercera revisión y ~US$900 millones; versiones de paro de la CGT el 21/12."
+        },
+        {
+          "tema": "Cumbre del Mercosur",
+          "dato": "Cumbre de presidentes el viernes 4 en Montevideo: Orsi traspasa la presidencia a Milei, primer encuentro Milei-Lula desde la reelección; Argentina y Uruguay piden flexibilidad para negociar afuera, Brasil y Paraguay se resisten."
+        },
+        {
+          "tema": "Inflación y economía de la eurozona",
+          "dato": "Inflación de noviembre 3,7% (desde 4%), núcleo 2,4%; reunión del BCE el 17/12."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin cayó ~12% (mínimo ~50.900, el más bajo desde agosto 2024, cierre ~52.000) por temor a que IA y computación cuántica rompan su cifrado; el cifrado no está roto; ~-33% en un mes."
+        },
+        {
+          "tema": "Alerta de la NSA sobre criptografía",
+          "dato": "La NSA alertó sobre descubrimientos que afectan algunos sistemas criptográficos y pidió acelerar la migración poscuántica; según el WSJ, RSA-2048 y la curva elíptica siguen seguros."
+        },
+        {
+          "tema": "Crisis en Nvidia",
+          "dato": "Huang admitió ante el Senado que chips de Nvidia probablemente llegaron de contrabando a China vía equipos armados; negó desvíos de Megaspeed y vínculos indebidos con Alice Huang; Warren lo presionó; el abogado de Nvidia contradijo partes de su testimonio."
+        },
+        {
+          "tema": "Kim Jong Un a China",
+          "dato": "China calificó de éxito rotundo la visita de Kim."
+        },
+        {
+          "tema": "Reforma electoral en la India",
+          "dato": "El Parlamento aprobó ampliar 50% las bancas y reservar un tercio para mujeres; elecciones en Gambia con Barrow buscando la reelección."
+        },
+        {
+          "tema": "Elecciones en España y ley de nietos",
+          "dato": "Primera reunión Feijóo-Abascal para formar gobierno."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Hungría reabrió investigación al yerno de Orbán por fondos europeos; Trump cuestionó al comité del Nobel; un mes de la crisis del banco Ueno en Paraguay."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Semifinal con Rosario Central el domingo 6 a las 22 en Arroyito, árbitro Facundo Tello; la Liga rechazó el pedido de Boca de jugar el lunes; River-Independiente el domingo a las 19."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-03",
       "tema_a_fondo": "Qué es un default, cómo funciona una reestructuración y la historia de los defaults argentinos",
       "noticias": [
@@ -1047,16 +1109,6 @@
         {
           "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
           "dato": "Inflación de octubre de 2,2% y reacción del mercado, la renuncia de Jensen Huang en Nvidia, el salto del petróleo por Irán, el destrabe de las negociaciones por Ucrania y Argentina-Uruguay."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-12",
-      "tema_a_fondo": "",
-      "noticias": [
-        {
-          "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
-          "dato": "Inflación de octubre y licitación de deuda; la crisis en Nvidia y la inflación de Estados Unidos; la salida a bolsa de Anthropic; negociaciones por Ucrania e Irán; el cierre de la visita del Papa."
         }
       ]
     }
