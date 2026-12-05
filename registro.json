@@ -1,6 +1,72 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-05",
+      "tema_a_fondo": "Qué es el informe de empleo de Estados Unidos (nóminas no agrícolas), cómo se mide y por qué mueve a la Fed y al riesgo país",
+      "noticias": [
+        {
+          "tema": "Cumbre del Mercosur",
+          "dato": "Milei asumió la presidencia pro tempore; no se saludó con Lula, llamó vetusto al bloque y dijo que no tolerará vetos al acuerdo con EE.UU.; Lula avisó que Brasil negociará por su cuenta."
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Viernes 4: riesgo país 923 (-61, -37 en la semana), GD35 +2,8%, Supervielle +8,8% en NY, BNA 1.645, blue 1.665, MEP ~1.659; martes 8 feriado. Nasdaq -2,37% (24.187), S&P -1,47% (~7.300), Dow -0,77%, índice de semiconductores -6,4%."
+        },
+        {
+          "tema": "Proyecciones económicas (REM y OCDE)",
+          "dato": "REM de noviembre: crecimiento 2026 0,6%, inflación 2026 31,1%, noviembre 1,8% y diciembre 1,9%. OCDE bajó el crecimiento argentino 2026 de 2,6% a 0,8%, inflación 33%, 2027 +2,1%."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Sábado 5 cierra en Rosario el congreso juvenil de La Libertad Avanza."
+        },
+        {
+          "tema": "Empleo en Estados Unidos",
+          "dato": "Nóminas de noviembre -6.000 vs +90.000 esperados; octubre corregido de 165.000 a 144.000; desempleo 4,0% desde 4,1%; salarios +0,2%; Fed decide el 9/12."
+        },
+        {
+          "tema": "Crisis en Nvidia",
+          "dato": "Semafor informó que Nvidia podría retrasar su 10-Q; la acción cayó ~7,8% y arrastró a Broadcom y AMD (~-8%); Trump pidió a republicanos revisar la conducta de Huang."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin con mínimo ~50.100 y ~51.000 el viernes; -17% semanal y ~-35% mensual; ether ~1.550."
+        },
+        {
+          "tema": "Reflexión temporal de la luz",
+          "dato": "Technion y Penn State observaron por primera vez la reflexión temporal de luz óptica con una película de óxido de cadmio y un pulso láser ultracorto (Science, 3/12)."
+        },
+        {
+          "tema": "Paclitaxel en plantas de tabaco",
+          "dato": "Universidad de Copenhague logró la biosíntesis completa del paclitaxel en Nicotiana benthamiana, con más de 500 veces más producción (Nature Chemical Biology)."
+        },
+        {
+          "tema": "TSMC en Arizona",
+          "dato": "TSMC inició la construcción de su quinta fábrica en Phoenix con Trump y anunció US$100.000 millones más de inversión; Tim Cook habló de más de 100 millones de chips para Apple este año."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Cayó un F-16 estadounidense cerca de Ormuz; el piloto fue rescatado frente a Omán; causa no confirmada (posible misil según NBC, fuego amigo según Irán)."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "UE, Reino Unido y OTAN, tras reunión virtual con Witkoff y Kushner, pidieron a Rusia fijar fecha para negociar; nuevas sanciones británicas por militarización del espacio; reunión en París sobre la flota fantasma."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "México: 138 funcionarios y exfuncionarios detenidos en la Operación Enjambre; el Foro Económico Mundial ofreció la presidencia a Lagarde."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Semifinal con Central el domingo 6 a las 22 en Arroyito; siete jugadores en observación, preocupan Blanco, Delgado y Ascacibar; posibles reemplazos Braida, Belmonte y Palacios."
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "El Real Madrid renovó a Valverde hasta 2031; Lamine Yamal lesionado hasta principios de 2027."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-04",
       "tema_a_fondo": "Cómo funcionan los controles a la exportación de chips de Estados Unidos y por qué hay contrabando",
       "noticias": [
@@ -1099,16 +1165,6 @@
         {
           "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
           "dato": "Inflación de octubre en 2,2% y suba semanal del dólar blue, la renuncia de Jensen Huang en Nvidia, la Fed rumbo a subir tasas, la tensión con Irán y la falla que frenó los vuelos en Estados Unidos."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-13",
-      "tema_a_fondo": "",
-      "noticias": [
-        {
-          "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
-          "dato": "Inflación de octubre de 2,2% y reacción del mercado, la renuncia de Jensen Huang en Nvidia, el salto del petróleo por Irán, el destrabe de las negociaciones por Ucrania y Argentina-Uruguay."
         }
       ]
     }
