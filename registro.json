@@ -1,6 +1,64 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-06",
+      "tema_a_fondo": "Qué es una liquidación en cripto, cómo funciona el apalancamiento con contratos perpetuos y por qué se producen cascadas de ventas forzadas",
+      "noticias": [
+        {
+          "tema": "Medidas contra la inflación de diciembre",
+          "dato": "Se posterga al 1/1 la actualización de impuestos a combustibles (~11% de suba evitada), siguen descuentos de hasta 75% en luz y gas, más subsidios a colectivos nacionales y bono extraordinario de la Prestación Alimentar; meta de inflación 2026 ~30%."
+        },
+        {
+          "tema": "Cumbre del Mercosur",
+          "dato": "Brasil descartó una reunión Lula-Milei; Lula criticó los acuerdos argentinos con EE.UU. y Emiratos y habló de más controles aduaneros; proyecto de repudio en Diputados."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Cerró en Rosario el congreso juvenil de LLA (~5.500 personas, 53 minutos): confirmó que buscará la reelección y dijo que ganará en primera vuelta."
+        },
+        {
+          "tema": "Paro de la CGT",
+          "dato": "Confirmado paro nacional de cuatro horas el lunes 21/12, de 10 a 14, sin movilización; cada gremio define su adhesión."
+        },
+        {
+          "tema": "Exportaciones de energía y Vaca Muerta",
+          "dato": "YPF obtuvo un préstamo sindicado internacional de hasta US$1.700 millones con desembolsos en 2027 y 2028."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin tocó ~40.800 el sábado (mínimo desde enero 2024), ~43.000-44.000 el domingo, -27% semanal; ~US$3.900 millones liquidados en 24 h según CoinGlass; salidas de ETF ~US$1.250 millones en dos ruedas; índice de miedo 8."
+        },
+        {
+          "tema": "Modelos abiertos de IA",
+          "dato": "Día sin avances de peso; MiniMax habilitó por API su modelo M4 con ventana de un millón de tokens; AMD anunció soporte para Qwen4 de Alibaba."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Ataque ruso del sábado con 123 drones y 25 misiles, entre 8 y 10 muertos; heridos junto a un árbol de Navidad en Zaporiyia; la UE habló de posibles crímenes de guerra."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán atribuyó la caída del F-16 a un error operativo de EE.UU.; sin causa oficial estadounidense; versión de que el Pentágono cree que lo derribó Irán; Catar y Emiratos se reunieron con Vance para reactivar negociaciones."
+        },
+        {
+          "tema": "Ataque en Reko Diq",
+          "dato": "Militantes baluchis atacaron un campamento del proyecto de cobre y oro de Barrick en Pakistán y tomaron rehenes, incluidos extranjeros; operación de rescate en curso."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Cuba: gente acampa esperando contenedores de alimentos tras el naufragio del carguero Halima; Gambia votó con Barrow buscando un tercer mandato; Machado en peregrinación a Guanare; marcha de sanitarios en Roma."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "25 convocados para la semifinal con Central (domingo 22): vuelve Delgado, citado Gorosito, afuera Romero y Giménez por cupo de extranjeros, Rey Domenech y Alarcón; duda Blanco por sobrecarga (Costa o Braida)."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "River-Independiente el domingo a las 19 en el Monumental; final el sábado 12 en La Plata."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-05",
       "tema_a_fondo": "Qué es el informe de empleo de Estados Unidos (nóminas no agrícolas), cómo se mide y por qué mueve a la Fed y al riesgo país",
       "noticias": [
@@ -1155,16 +1213,6 @@
         {
           "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
           "dato": "Rebote de bonos y baja del riesgo país, inflación de octubre, la renuncia de Jensen Huang a Nvidia, petroleros incendiados en Ormuz y Milei confirma que buscará la reelección."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-14",
-      "tema_a_fondo": "",
-      "noticias": [
-        {
-          "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
-          "dato": "Inflación de octubre en 2,2% y suba semanal del dólar blue, la renuncia de Jensen Huang en Nvidia, la Fed rumbo a subir tasas, la tensión con Irán y la falla que frenó los vuelos en Estados Unidos."
         }
       ]
     }

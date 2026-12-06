@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sat, 05 Dec 2026 06:52:11 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:49:40 -0300</lastBuildDate>
+    <item>
+      <title>Domingo 6 de diciembre</title>
+      <description>Medidas contra la inflación de diciembre, el día después del choque en el Mercosur, Milei en Rosario, el derrumbe del bitcoin, Boca-Central, y el tema del día: qué es una liquidación y cómo funciona el apalancamiento en cripto.</description>
+      <itunes:summary>Medidas contra la inflación de diciembre, el día después del choque en el Mercosur, Milei en Rosario, el derrumbe del bitcoin, Boca-Central, y el tema del día: qué es una liquidación y cómo funciona el apalancamiento en cripto.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-06</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-06.mp3" length="6000475" type="audio/mpeg"/>
+      <itunes:duration>12:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sábado 5 de diciembre</title>
       <description>Choque Milei-Lula en la cumbre del Mercosur, baja del riesgo país, informe de empleo negativo en Estados Unidos, caída de Nvidia, y el tema del día: cómo funciona el dato de nóminas no agrícolas.</description>
