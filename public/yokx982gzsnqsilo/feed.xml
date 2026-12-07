@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sun, 06 Dec 2026 06:49:40 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:50:20 -0300</lastBuildDate>
+    <item>
+      <title>Lunes 7 de diciembre</title>
+      <description>Boca eliminado por Central, Nvidia admite fallas en sus controles internos, rebote del bitcoin, nuevo gobierno sin Netanyahu en Israel, y el tema del día: cómo se forma un gobierno en Israel.</description>
+      <itunes:summary>Boca eliminado por Central, Nvidia admite fallas en sus controles internos, rebote del bitcoin, nuevo gobierno sin Netanyahu en Israel, y el tema del día: cómo se forma un gobierno en Israel.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-07</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-07.mp3" length="6013222" type="audio/mpeg"/>
+      <itunes:duration>12:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Domingo 6 de diciembre</title>
       <description>Medidas contra la inflación de diciembre, el día después del choque en el Mercosur, Milei en Rosario, el derrumbe del bitcoin, Boca-Central, y el tema del día: qué es una liquidación y cómo funciona el apalancamiento en cripto.</description>

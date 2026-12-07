@@ -1,6 +1,64 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-07",
+      "tema_a_fondo": "Cómo se forma un gobierno en Israel: sistema parlamentario, plazos, voto de confianza y gobiernos en minoría",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Balance semanal: mayorista +1% a 1.621, riesgo país 923; lunes 7 la Bolsa opera sin liquidación y martes 8 feriado; análisis privados advierten presión cambiaria anticipada y ventas de futuros y bonos dollar-linked."
+        },
+        {
+          "tema": "Inflación de noviembre",
+          "dato": "El INDEC la publica el martes 15 a las 16; consultoras estiman entre 1,7% y 1,9%; Equilibra advierte aceleración de la núcleo."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "Semana de negociación por Presupuesto (dictamen del Senado el jueves 10) y suspensión de las PASO; sesiones grandes entre el 14 y el 18."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Jueves y viernes en Pilar y Mar del Plata, antes de su último viaje del año a EE.UU."
+        },
+        {
+          "tema": "Crisis en Nvidia",
+          "dato": "Nvidia presentó el aviso de presentación tardía (NT 10-Q), plazo hasta el 9/12; investigación del directorio desde el 8/11; reconoce debilidades materiales en controles internos y revisa envíos en Taiwán; primera vez desde 2006."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Rebote del bitcoin a ~46.500-48.000 (+4% a +6%) tras tocar 40.800; -19% semanal y -36% mensual."
+        },
+        {
+          "tema": "Fosfoésteres en el asteroide Bennu",
+          "dato": "Estudio en Nature (Hirakawa y otros) halló seis compuestos orgánicos con fósforo, incluidos tres fosfoésteres formados sin vida, en muestras de Bennu de OSIRIS-REx."
+        },
+        {
+          "tema": "Gobierno de Israel",
+          "dato": "Eisenkot comunicó a Herzog que formó gobierno sin pedir prórroga; gobierno en minoría con apoyo externo árabe y ultraortodoxos sin definir; falta voto de confianza; Katz lo acusó de apurarlo para evitar un ataque a Irán; silencio en la Casa Rosada."
+        },
+        {
+          "tema": "Ataque en Reko Diq",
+          "dato": "Según EFE, Barrick confirmó la muerte de ocho empleados y suspendió operaciones."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Marcha en Dakar tras más de 200 migrantes desaparecidos; Malasia deporta 1.500 personas a Birmania; Transparencia Venezuela sobre red de corrupción de Maduro en 73 países; Guterres a Jordania; ultraderecha alemana cerca de un gobierno regional; Día de la Constitución en España."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Eliminado 0-2 por Central (Di María de penal y Pizarro); Arruabarrena: nada que reprochar, planifica 2027 con Riquelme, habrá salidas y refuerzos."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "River goleó 6-1 a Independiente (cuatro de Correa); final River-Central el sábado 12 en La Plata."
+        },
+        {
+          "tema": "Fórmula 1",
+          "dato": "Verstappen ganó en Abu Dabi; Antonelli campeón; Colapinto 11.º y 12.º del campeonato con 35 puntos."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-06",
       "tema_a_fondo": "Qué es una liquidación en cripto, cómo funciona el apalancamiento con contratos perpetuos y por qué se producen cascadas de ventas forzadas",
       "noticias": [
@@ -1203,16 +1261,6 @@
         {
           "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
           "dato": "El dólar mayorista tras cinco semanas de suba y el riesgo país en 832 puntos, la expectativa de suba de tasas de la Fed, la crisis de conducción en Nvidia, la semana clave para las negociaciones por Ucrania y la reforma electoral en el Congreso."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-15",
-      "tema_a_fondo": "",
-      "noticias": [
-        {
-          "tema": "Resumen del episodio (registro anterior al detalle por noticia)",
-          "dato": "Rebote de bonos y baja del riesgo país, inflación de octubre, la renuncia de Jensen Huang a Nvidia, petroleros incendiados en Ormuz y Milei confirma que buscará la reelección."
         }
       ]
     }
