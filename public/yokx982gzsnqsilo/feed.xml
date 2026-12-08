@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 06:50:20 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:49:48 -0300</lastBuildDate>
+    <item>
+      <title>Martes 8 de diciembre</title>
+      <description>Arranca la reunión de la Fed, caen Nvidia y Tesla tras el fin de la fusión con SpaceX, primeras imágenes del telescopio Roman, el voto de confianza en Israel, el mercado de pases de Boca, y el tema del día: cómo decide la Reserva Federal.</description>
+      <itunes:summary>Arranca la reunión de la Fed, caen Nvidia y Tesla tras el fin de la fusión con SpaceX, primeras imágenes del telescopio Roman, el voto de confianza en Israel, el mercado de pases de Boca, y el tema del día: cómo decide la Reserva Federal.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-08</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-08.mp3" length="5859831" type="audio/mpeg"/>
+      <itunes:duration>12:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lunes 7 de diciembre</title>
       <description>Boca eliminado por Central, Nvidia admite fallas en sus controles internos, rebote del bitcoin, nuevo gobierno sin Netanyahu en Israel, y el tema del día: cómo se forma un gobierno en Israel.</description>
