@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Wed, 09 Dec 2026 06:51:49 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:50:51 -0300</lastBuildDate>
+    <item>
+      <title>Jueves 10 de diciembre</title>
+      <description>La Fed sube tasas y anticipa más para 2027, Milei promulga la reforma del Banco Central, la industria y la construcción caen, Nvidia presenta su balance, el voto de confianza en Israel y, a fondo, qué cambia la nueva Carta Orgánica del Banco Central.</description>
+      <itunes:summary>La Fed sube tasas y anticipa más para 2027, Milei promulga la reforma del Banco Central, la industria y la construcción caen, Nvidia presenta su balance, el voto de confianza en Israel y, a fondo, qué cambia la nueva Carta Orgánica del Banco Central.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-10</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-10.mp3" length="6279462" type="audio/mpeg"/>
+      <itunes:duration>13:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Miércoles 9 de diciembre</title>
       <description>Supermiércoles de tasas con la Fed y Brasil, Milei y la recompra de deuda, nuevo acusado en el caso de chips de Nvidia, ataques en Ormuz, la final River-Central y, a fondo, cómo funciona una recompra de deuda.</description>

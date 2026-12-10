@@ -1,6 +1,84 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-10",
+      "tema_a_fondo": "Qué es la Carta Orgánica del Banco Central, cómo funcionaban los adelantos transitorios (12% de la base + 10% de la recaudación) y qué cambia la reforma promulgada (historia 1935, 1992, 2012)",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Miércoles 9: riesgo país 911 (perforó 900 en la mañana; martes 898); Merval ~+2%; oficial 1.650 (+5), blue 1.675, CCL ~1.759; bonos en baja tras la Fed; Nasdaq +0,16%."
+        },
+        {
+          "tema": "Actividad industrial y construcción",
+          "dato": "INDEC octubre: industria +0,7% mensual, -2,7% interanual, -2,6% acumulado (maquinaria agrícola -58,4%); construcción -4,3% mensual, +0,8% acumulado; ladrillos y cemento entre -9% y -12%."
+        },
+        {
+          "tema": "Reforma de la Carta Orgánica del BCRA",
+          "dato": "Milei promulgó la ley en un acto en el Banco Central, retiró una placa de 2012 y habló de un cepo a la máquina de imprimir y del fin de una estafa de 91 años; 10/12 tres años de gestión."
+        },
+        {
+          "tema": "Licitación del Tesoro",
+          "dato": "Menú para el viernes 11 por ~$14,9 billones: dos Lecap a abril y agosto 2027, bonos CER y duales (dos vencen en 2028 y 2029); la anterior renovó más del 100%."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "Los rectores rechazaron la oferta de $9,3 billones y no aceptan menos de 10; comisión del Senado convocada hoy a las 15; aliados condicionan cambios a acuerdo con rectores."
+        },
+        {
+          "tema": "Reserva Federal",
+          "dato": "Subió 25 pb a 4%-4,25% por unanimidad; mediana proyecta al menos dos subas en 2027 (~4,6%); Warsh: hace falta más acción, cambiará el dot plot; correos de una colaboradora de Trump pidiendo bajas."
+        },
+        {
+          "tema": "Crisis en Nvidia",
+          "dato": "Presentó el 10-Q a menos de una hora del plazo; tres agencias investigan posibles violaciones a controles de exportación por envíos a un cliente en Taiwán; posibles multas; volatilidad tras el cierre."
+        },
+        {
+          "tema": "Inflación en Estados Unidos",
+          "dato": "El dato de noviembre se publica hoy a las 10:30 de Argentina."
+        },
+        {
+          "tema": "Banco Central de Brasil",
+          "dato": "Copom mantuvo la Selic en 13,75% por unanimidad (segunda pausa); pidió serenidad y cautela y advirtió que la actividad perdió fuerza."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin volvió a superar US$50.000 (+6% a +8%), por primera vez desde el 4/12, tras el estudio de Google que calmó temores cuánticos y el fin de ventas forzadas."
+        },
+        {
+          "tema": "Computación cuántica y bitcoin",
+          "dato": "Google Quantum AI y KTH (preprint): 13 computadoras cuánticas conectadas podrían romper una clave de bitcoin en ~21 segundos; máquinas inexistentes, no antes de los 2030; propuestas de direcciones resistentes a fines de enero."
+        },
+        {
+          "tema": "Modelos de IA",
+          "dato": "Google DeepMind presentó Nano Banana 3 (imágenes); Meta lanzó Muse Ember 1.1; Alibaba, un modelo de video de hasta 45 segundos con diálogo y sonido."
+        },
+        {
+          "tema": "Gobierno de Israel",
+          "dato": "Voto de confianza hoy; Eisenkot habría pactado con un partido ultraortodoxo de siete bancas, aunque seguiría lejos de la mitad."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán informó explosiones en otros dos petroleros; UKMTO cuenta nueve incidentes en diciembre; Bessent anunció sanciones al petróleo iraní y el Comando Central reunió a navieras en Londres."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Ataque ucraniano en Taganrog con al menos ocho muertos según el gobernador; 20 heridos en un centro comercial de Chernígov; Kremlin confirmó llamada con Kushner y Witkoff sobre participación europea; sin fecha."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Ceremonias Nobel del 10/12: Paz a Navi Pillay en Oslo (9 de Argentina) y ciencias y literatura en Estocolmo."
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Champions: Real Madrid 4-2 al Arsenal (doblete de Mbappé), líder con 18 puntos; Porto 2-1 al Liverpool en Anfield; PSV 1-1 Atlético de Madrid."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "Recordatorio: final River-Central el sábado a las 19 en La Plata."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-09",
       "tema_a_fondo": "Qué es una recompra de deuda soberana, cómo funciona y el debate sobre su costo (Ecuador 2009, Bolivia 1988 y el despilfarro de la recompra de Bulow y Rogoff)",
       "noticias": [
@@ -1227,76 +1305,6 @@
         {
           "tema": "Triple crimen de Barracas",
           "dato": "Prisión perpetua por unanimidad para Justo Fernando Barrientos con agravante de odio por orientación sexual; fundamentos el 19/2/2027."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-18",
-      "tema_a_fondo": "Cómo funciona una salida a bolsa y cómo se fija el precio de las acciones",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Martes 17: mayorista ~1.552, BNA 1.575, blue 1.605 (máximo nominal), MEP ~1.600, CCL ~1.696, riesgo país ~855 sin cambios; activos argentinos resistieron. Wall Street cuarta baja seguida: Dow -1,6% (~50.760), S&P -1,03%, Nasdaq -0,74%. Brent ~US$93, WTI ~86."
-        },
-        {
-          "tema": "Canje de letra dólar linked D30N6",
-          "dato": "Adhesión del 60,19% (481 ofertas), US$2.875 millones a la nueva D29E7 (29/1/2027); se postergaron ~$4,4 billones y quedan ~US$1.867 millones para fin de mes."
-        },
-        {
-          "tema": "Jubilaciones ANSES",
-          "dato": "Sigue el calendario de pagos; haber mínimo de noviembre $444.158."
-        },
-        {
-          "tema": "Reserva Federal",
-          "dato": "Ventas minoristas de octubre +0,2% (+0,6% sin autos); mercado ve más de 90% de probabilidad de suba de 25 pb el 8-9 de diciembre; minutas de octubre hoy o mañana; dólar cerca de máximo de 19 meses."
-        },
-        {
-          "tema": "Petróleo y Ormuz",
-          "dato": "Brent cerró cerca de US$93 con leve suba por ataques a barcos en Ormuz, frente al excedente proyectado por la AIE; acumula ~-20% en noviembre."
-        },
-        {
-          "tema": "Inflación del Reino Unido",
-          "dato": "Subió a 3,6% anual en octubre (desde 3,5%) por combustibles; el BoE espera más subas hasta mediados de 2027."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Balance: ingresos US$115.800 millones (+103%) vs ~109.000 esperados, guía ~US$130.000 millones; acción +3-5% tras el cierre. Huang dijo que volvería si se lo piden; el presidente del directorio, Harvey Jones, descartó restituirlo."
-        },
-        {
-          "tema": "Salida a bolsa de Anthropic",
-          "dato": "Fija precio hoy y cotiza mañana; 825 millones de acciones a US$70-78; según el WSJ podría superar US$80."
-        },
-        {
-          "tema": "Microsoft y OpenAI nuevos modelos",
-          "dato": "Microsoft presentó modelos MAI propios en Ignite (dice MAI Code 2 iguala casi a GPT-6.1 a ~40% del precio); OpenAI lanzó GPT-6.2 Astra y Sol, Astra 20% más barato."
-        },
-        {
-          "tema": "Gira de Trump por Asia y cumbre con Xi y Putin",
-          "dato": "Xi recibió a Trump en el aeropuerto de Shenzhen (APEC); Xi se reunió antes con Putin; trilateral el jueves 19 sobre armas nucleares e Irán, sin Ucrania según la Casa Blanca."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Reunión de unos 20 líderes en Berlín el jueves 19 con Witkoff y Kushner; Wadephul pidió pasos valientes; el Kremlin minimiza el papel europeo."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "El jefe del ejército iraní Hatamí advirtió respuesta sin límites geográficos; según EFE, Irán atacó con drones una base en Kuwait tras bombardeos de EE.UU. sobre Qeshm."
-        },
-        {
-          "tema": "Suspensión de las PASO",
-          "dato": "Sin dictamen en Asuntos Constitucionales del Senado: el oficialismo tiene 8 de las 10 firmas; cuarto intermedio hasta el miércoles 18; discusión por listas colectoras; recinto previsto el 26/11."
-        },
-        {
-          "tema": "Malvinas y visita de la princesa Ana",
-          "dato": "Cancillería calificó de provocación la visita (hasta el 20/11), la vinculó con la explotación de hidrocarburos y recordó el arbitraje bajo la CONVEMAR."
-        },
-        {
-          "tema": "Actualidad argentina",
-          "dato": "Corrientes: 2.047 evacuados, tres localidades en alerta roja; General Roca (Córdoba) en desastre por temporal; sentencia hoy por el triple crimen de Barracas; la Selección goleó a Costa Rica."
-        },
-        {
-          "tema": "Hambruna en Sudán",
-          "dato": "El monitor de hambre respaldado por la ONU advirtió riesgo creciente de hambruna en Darfur y Kordofán."
         }
       ]
     }
