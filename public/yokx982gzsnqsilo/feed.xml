@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 06:50:51 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:49:24 -0300</lastBuildDate>
+    <item>
+      <title>Viernes 11 de diciembre</title>
+      <description>Desplome de Wall Street por la inflación y las dudas sobre los centros de datos, Eisenkot nuevo primer ministro de Israel, dictamen del Presupuesto en el Senado, última licitación del año y, a fondo, cómo funciona una revisión del FMI.</description>
+      <itunes:summary>Desplome de Wall Street por la inflación y las dudas sobre los centros de datos, Eisenkot nuevo primer ministro de Israel, dictamen del Presupuesto en el Senado, última licitación del año y, a fondo, cómo funciona una revisión del FMI.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-11</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-11.mp3" length="5960141" type="audio/mpeg"/>
+      <itunes:duration>12:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jueves 10 de diciembre</title>
       <description>La Fed sube tasas y anticipa más para 2027, Milei promulga la reforma del Banco Central, la industria y la construcción caen, Nvidia presenta su balance, el voto de confianza en Israel y, a fondo, qué cambia la nueva Carta Orgánica del Banco Central.</description>

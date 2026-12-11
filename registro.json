@@ -1,6 +1,76 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-11",
+      "tema_a_fondo": "Qué es una revisión del FMI: cuotas, Servicio Ampliado, metas, referencias estructurales, dispensas y desembolsos por tramos (programas argentinos de 2018, 2022 y 2025)",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Jueves 10: oficial 1.655 (+5), mayorista 1.628, blue 1.670; riesgo país entre 911 y 923 según la fuente; Bolsa porteña resistió."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "Dictamen en el Senado con diez firmas; universidades bajan de $11 a $9,3 billones (7,3 originales más otra jurisdicción); versiones de acuerdo o principio de acuerdo con rectores; vuelve a Diputados; recinto el 17."
+        },
+        {
+          "tema": "Licitación del Tesoro",
+          "dato": "Hoy de 10 a 15, liquidación el martes 15; ~$15 billones; depósitos del Tesoro en el BCRA ~$4,9 billones, poco margen para renovar muy por debajo del 100%."
+        },
+        {
+          "tema": "Salario mínimo y FMI",
+          "dato": "Kozack: el directorio tratará la tercera revisión la semana próxima, sin fecha; desembolso de ~US$900 millones antes de un pago de ~US$340 millones a fin de mes."
+        },
+        {
+          "tema": "Inflación en Estados Unidos",
+          "dato": "Noviembre: -0,1% mensual (nafta -8,6%), 3,7% anual; subyacente 2,9%."
+        },
+        {
+          "tema": "Caída de Wall Street",
+          "dato": "Dow -3,13% (49.148, casi 1.600 puntos), S&P -2,91% (7.046), Nasdaq -3%; 94% del S&P en baja; S&P ~10% bajo su máximo."
+        },
+        {
+          "tema": "Financiamiento de centros de datos",
+          "dato": "Nscale pausó el campus Monarch en Virginia Occidental por falta de financiamiento (contrato de US$45.000 millones con Anthropic; requiere más de US$30.000 millones); Nvidia -5,5%, Caterpillar -7,8%; Broadcom: ingresos por chips de IA +245%."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin volvió a ~46.500-47.000 (-3% a -4% en el día, más de -10% semanal) tras el IPC; vuelven salidas de ETF; índice de miedo 5."
+        },
+        {
+          "tema": "ICEBERG 2.0",
+          "dato": "MIT (Nature Methods): modelo que identifica moléculas desconocidas por espectrometría de masas; acierta primero en 40% (antes 25%) y entre las diez primeras hasta 92%."
+        },
+        {
+          "tema": "Consumo de agua y energía de la IA",
+          "dato": "OpenAI publicó estimaciones de agua y electricidad por consulta (datos de julio); entre marzo y julio la electricidad por consulta bajó 27% y el agua directa casi 49%."
+        },
+        {
+          "tema": "Regulación de IA",
+          "dato": "El Instituto de Seguridad de IA del Reino Unido publicó borradores de tres prácticas voluntarias para modelos de frontera antes del G20."
+        },
+        {
+          "tema": "Gobierno de Israel",
+          "dato": "Eisenkot ganó la confianza 58-50 con 12 abstenciones o ausencias y es primer ministro; Netanyahu pasa a la oposición; gobierno en minoría; Raam habría votado a favor sin acuerdo de coalición."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán prohibirá desde el 1/1/2027 y por 24 meses el paso por Ormuz de buques que hagan escala en puertos israelíes."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Navi Pillay recibió el Nobel de la Paz en Oslo, primera sudafricana; criticó las sanciones de EE.UU. a la Corte Penal Internacional; Israel no asistió."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Arruabarrena confirmó que pidió refuerzos y quiere achicar el plantel; versión de oferta de US$4 millones por el 80% de Galarza; sin acuerdo por Francisco Álvarez; vacaciones hasta el 2 de enero."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "Final River-Central mañana 19 h: River recupera a Otamendi, Andrada y Vera y repetiría el equipo del 6-1; Central con dudas por Di María (previsto), Campaz e Ibarra."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-10",
       "tema_a_fondo": "Qué es la Carta Orgánica del Banco Central, cómo funcionaban los adelantos transitorios (12% de la base + 10% de la recaudación) y qué cambia la reforma promulgada (historia 1935, 1992, 2012)",
       "noticias": [
@@ -1239,72 +1309,6 @@
         {
           "tema": "Actualidad internacional",
           "dato": "Lula visitó al cacique Raoni y firmó demarcación de tierras indígenas; el Banco de México publicó la minuta tras bajar la tasa a 6,25%."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-19",
-      "tema_a_fondo": "Por qué una suba de tasas en Estados Unidos afecta a los emergentes como Argentina",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Miércoles 18: blue 1.630 (+25, récord nominal), mayorista 1.559,50 (+0,5%), riesgo país 848 (-0,7%), Merval sin cambios, ADRs hasta -7%; S&P 500 -0,2% (quinta baja seguida), Dow -1,1% (~50.200), Nasdaq +0,4%; Brent 91,95 (-1,3%), WTI 82,31."
-        },
-        {
-          "tema": "Compras del BCRA y del Tesoro",
-          "dato": "BCRA compró entre US$11 y 33 millones según la fuente; versión no confirmada de que el Tesoro volvió a comprarle dólares al BCRA y superaría US$7.000 millones en el año (tope de 6.700); vencimiento de enero 2027 ~US$4.400 millones."
-        },
-        {
-          "tema": "Exportaciones de energía y Vaca Muerta",
-          "dato": "Según la BCR el crudo superó a la harina de soja como principal exportación en nueve meses; exportaciones energéticas US$12.452 millones (+53,6%), superávit energético US$9.427 millones; Argentina LNG adjudicó los caños hacia Río Negro."
-        },
-        {
-          "tema": "Reserva Federal",
-          "dato": "Minutas de octubre: casi todos los funcionarios ven probables subas en los próximos meses; Waller planteó considerar medio punto en diciembre, Williams lo descartó; riesgo por deuda de centros de datos de IA."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Acción cayó ~2,9% pese al balance, 36% bajo su máximo del 6/10; Huang aceptó declarar ante el Comité de Bancos del Senado el mes próximo; versión no confirmada de investigación de la SEC."
-        },
-        {
-          "tema": "Inflación y economía de la eurozona",
-          "dato": "Inflación de octubre 4% (máximo desde 2023, energía +21%, núcleo 2,6%); PBI del tercer trimestre +0,4%; se espera suba del BCE el 17/12; protestas por costo de vida en varios países."
-        },
-        {
-          "tema": "Salida a bolsa de Anthropic",
-          "dato": "Precio fijado en US$83 por acción, sobre el rango; valuación ~US$1,5 billones; según CNN ~980 millones de acciones y más de US$81.000 millones, récord; cotiza desde el jueves 19 en Nasdaq."
-        },
-        {
-          "tema": "Lanzamientos de IA de Google y Microsoft",
-          "dato": "Google lanzó Gemini 4 Neon con capacidades de agente; Microsoft presentó un sistema de agentes de ciberseguridad en Ignite."
-        },
-        {
-          "tema": "Gira de Trump por Asia y cumbre con Xi y Putin",
-          "dato": "Comenzó en Shenzhen la cumbre trilateral tras bilaterales por separado; agenda: armas nucleares, Irán, comercio; preocupación de Zelenski; sin resultados aún."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Witkoff y Kushner en Berlín el jueves 19 con ucranianos y europeos: garantías de seguridad, plan de reconstrucción y próxima ronda de negociaciones."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "EE.UU. bombardeó una plataforma de misiles en Qeshm; Irán atacó con drones la base Ali al Salem en Kuwait, sin heridos estadounidenses; el OIEA no puede verificar el programa nuclear."
-        },
-        {
-          "tema": "Política en Israel",
-          "dato": "Matan Kahana (partido de Eisenkot) electo presidente de la Knesset con 66 votos contra 52 del Likud; revés para Netanyahu."
-        },
-        {
-          "tema": "Venezuela y Estados Unidos",
-          "dato": "Firmaron un acuerdo de cooperación militar."
-        },
-        {
-          "tema": "Suspensión de las PASO",
-          "dato": "El oficialismo logró dictamen con 11 firmas tras sacar las colectoras; mantiene D'Hondt, suma Ficha Limpia y elimina la veda; sesión el 26/11, necesita 37 votos en el Senado y 129 en Diputados."
-        },
-        {
-          "tema": "Triple crimen de Barracas",
-          "dato": "Prisión perpetua por unanimidad para Justo Fernando Barrientos con agravante de odio por orientación sexual; fundamentos el 19/2/2027."
         }
       ]
     }
