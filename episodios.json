@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-12",
+    "titulo": "Sábado 12 de diciembre",
+    "descripcion": "El Tesoro renueva el 91% y suelta pesos, el petróleo se desploma por la distensión con Irán, el Congreso de EE.UU. vota limitar la guerra, BepiColombo en Mercurio, la final River-Central y, a fondo, cómo funciona la ley de poderes de guerra.",
+    "archivo": "2026-12-12.mp3",
+    "bytes": 6044987,
+    "segundos": 756
+  },
+  {
     "fecha": "2026-12-11",
     "titulo": "Viernes 11 de diciembre",
     "descripcion": "Desplome de Wall Street por la inflación y las dudas sobre los centros de datos, Eisenkot nuevo primer ministro de Israel, dictamen del Presupuesto en el Senado, última licitación del año y, a fondo, cómo funciona una revisión del FMI.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-13.mp3",
     "bytes": 3892497,
     "segundos": 487
-  },
-  {
-    "fecha": "2026-11-12",
-    "titulo": "Jueves 12 de noviembre",
-    "descripcion": "Inflación de octubre y licitación de deuda; la crisis en Nvidia y la inflación de Estados Unidos; la salida a bolsa de Anthropic; negociaciones por Ucrania e Irán; el cierre de la visita del Papa.",
-    "archivo": "2026-11-12.mp3",
-    "bytes": 3853000,
-    "segundos": 482
   }
 ]

@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Fri, 11 Dec 2026 06:49:24 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:49:10 -0300</lastBuildDate>
+    <item>
+      <title>Sábado 12 de diciembre</title>
+      <description>El Tesoro renueva el 91% y suelta pesos, el petróleo se desploma por la distensión con Irán, el Congreso de EE.UU. vota limitar la guerra, BepiColombo en Mercurio, la final River-Central y, a fondo, cómo funciona la ley de poderes de guerra.</description>
+      <itunes:summary>El Tesoro renueva el 91% y suelta pesos, el petróleo se desploma por la distensión con Irán, el Congreso de EE.UU. vota limitar la guerra, BepiColombo en Mercurio, la final River-Central y, a fondo, cómo funciona la ley de poderes de guerra.</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-12</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-12.mp3" length="6044987" type="audio/mpeg"/>
+      <itunes:duration>12:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Viernes 11 de diciembre</title>
       <description>Desplome de Wall Street por la inflación y las dudas sobre los centros de datos, Eisenkot nuevo primer ministro de Israel, dictamen del Presupuesto en el Senado, última licitación del año y, a fondo, cómo funciona una revisión del FMI.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-13</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-13.mp3" length="3892497" type="audio/mpeg"/>
       <itunes:duration>8:07</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jueves 12 de noviembre</title>
-      <description>Inflación de octubre y licitación de deuda; la crisis en Nvidia y la inflación de Estados Unidos; la salida a bolsa de Anthropic; negociaciones por Ucrania e Irán; el cierre de la visita del Papa.</description>
-      <itunes:summary>Inflación de octubre y licitación de deuda; la crisis en Nvidia y la inflación de Estados Unidos; la salida a bolsa de Anthropic; negociaciones por Ucrania e Irán; el cierre de la visita del Papa.</itunes:summary>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-12</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-12.mp3" length="3853000" type="audio/mpeg"/>
-      <itunes:duration>8:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

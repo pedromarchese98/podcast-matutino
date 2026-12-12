@@ -1,6 +1,80 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-12",
+      "tema_a_fondo": "Qué es la Resolución de Poderes de Guerra de Estados Unidos (1973): 48 horas, 60 más 30 días, veto legislativo anulado en 1983 y el veto de Trump de 2020 sobre Irán",
+      "noticias": [
+        {
+          "tema": "Licitación del Tesoro",
+          "dato": "Adjudicó $13,59 billones contra ~$14,9 de vencimientos: rollover 91,28%, liberó ~$1,3-1,4 billones; vida promedio de 8,4 a 12,2 meses; 48% vence después de las elecciones 2027; duales 2028 y 2029 los más pedidos."
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Viernes 11: riesgo país 940 (+17), bonos hasta -1,9%; Merval +0,8% (≈+2% semanal); oficial 1.655, mayorista 1.629, blue 1.680 (+10)."
+        },
+        {
+          "tema": "Malvinas y visita de la princesa Ana",
+          "dato": "El Gobierno denunciará penalmente a 32 directivos de cinco petroleras que operan en Malvinas sin autorización (Rockhopper, Navitas, Borders & Southern, entre otras), tras el fallo sobre Sea Lion; sin fecha ni juzgado."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Encuesta de Giacobbe: aprobación de 33,5%; Milei en modo campaña con críticas a Kicillof."
+        },
+        {
+          "tema": "Caída de Wall Street",
+          "dato": "Viernes: Nasdaq +1,1%, S&P +0,3%, Dow -0,3%; semana: S&P -3,2%, Dow -3,5%, Nasdaq -2,5%, segunda semana negativa; Oracle el lunes 14 y Micron el jueves 17."
+        },
+        {
+          "tema": "Petróleo",
+          "dato": "Brent -6% bajo US$85 y WTI cerca de US$77, mínimos desde agosto, por expectativa de distensión con Irán, el cambio de gobierno en Israel, la votación en el Congreso de EE.UU. e inventarios altos."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin estable cerca de US$47.500, con miedo extremo; sin novedades relevantes."
+        },
+        {
+          "tema": "BepiColombo",
+          "dato": "Las sondas europea (MPO) y japonesa (Mio) se separaron en órbita de Mercurio el 9/12 a ~8.800 km; ciencia desde abril de 2027; tercera misión a Mercurio."
+        },
+        {
+          "tema": "Baterías de iones de sodio",
+          "dato": "Universidad de Ciencias de Tokio: dopar óxidos laminares con calcio y estroncio mejora rendimiento y estabilidad; etapa de laboratorio."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "La Cámara de Representantes aprobó 213-208 una resolución de poderes de guerra (cuatro republicanos a favor); requiere Senado y firma; Trump dice que están ganando la guerra; 22 votaciones desde febrero."
+        },
+        {
+          "tema": "Gobierno de Israel",
+          "dato": "Primer día de Eisenkot: prometió reforzar el ejército; más reparos que Netanyahu ante una ofensiva contra Irán, aunque comparte evitar el arma nuclear."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Trump anunció el mayor canje de prisioneros (3.404, 1.702 por lado) el 15 y 16/12; Ushakov: Putin propuso treguas del 31/12 al 2/1 y del 6 al 8/1; Kiev hablaba de 1.000-1.500; sin negociaciones de paz hasta 2027."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Xi Jinping viajará a Miami del 13 al 16/12 para el G20; hutíes piden evacuar el puerto saudí de Yeda; dos mociones de censura en Francia."
+        },
+        {
+          "tema": "Paro de la CGT",
+          "dato": "Ratificado el paro de cuatro horas del lunes 21 sin movilización; Jorge Sola advirtió que podrían profundizar; la UTA no adhiere y habrá colectivos."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Según El Intransigente, gestiones formales por Francisco Álvarez y Matías Galarza (pase valuado en ~US$6 millones); llevarían semanas; Galarza dependería de liberar un cupo."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "Hoy 19 h final River-Central en La Plata; River necesita ganar para la Libertadores 2027; Central con siete victorias en ocho partidos."
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Sorteo del Mundial femenino Brasil 2027, primero en Sudamérica; Brasil encabeza el grupo A."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-11",
       "tema_a_fondo": "Qué es una revisión del FMI: cuotas, Servicio Ampliado, metas, referencias estructurales, dispensas y desembolsos por tramos (programas argentinos de 2018, 2022 y 2025)",
       "noticias": [
@@ -1247,68 +1321,6 @@
         {
           "tema": "Acuerdos Unión Europea-Reino Unido",
           "dato": "Concluyeron la negociación de tres acuerdos, sin consenso aún sobre las tasas universitarias de los estudiantes."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-20",
-      "tema_a_fondo": "Qué son las reservas del Banco Central (brutas y netas), por qué cambian con el oro y cómo interviene un banco central en el mercado de cambios",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Jueves 19: riesgo país 931 (+83, casi +10%, +60% en el año), BNA 1.585 y mayorista 1.565 (máximos nominales), blue 1.640 (+10), Merval ~-2% (~80.800); Dow -2,2% (49.097), S&P -2% (sexta baja, 8,2% bajo récord), Nasdaq -2,25%; Brent ~92,6, WTI ~83,85."
-        },
-        {
-          "tema": "Salto del riesgo país",
-          "dato": "Causas: aversión global al riesgo y venta de emergentes, demanda de cobertura local, y el dictamen de las PASO no alcanzó; Buteler: tendencia de unos 70 días."
-        },
-        {
-          "tema": "Compras del BCRA y del Tesoro",
-          "dato": "El BCRA compró solo US$3 millones, la menor cifra del programa; promedio de noviembre US$31 millones vs 66 en octubre; reservas -108 millones a US$49.443 millones por el oro."
-        },
-        {
-          "tema": "DNU que amplía el Presupuesto",
-          "dato": "DNU amplía en $78,7 billones la autorización de deuda y refuerza jubilaciones, Fuerzas Armadas y empresas estatales; debe pasar por la Bicameral."
-        },
-        {
-          "tema": "Real brasileño y ajuste de Lula",
-          "dato": "El real tocó su nivel más bajo desde abril de 2025 (5,93 por dólar, seis subas seguidas) por dudas sobre el ajuste fiscal que aprobó el Senado; el BCB vendió ~US$1.000 millones."
-        },
-        {
-          "tema": "Informe de la Agencia Internacional de Energía",
-          "dato": "La AIE presentó su panorama energético mundial 2026: el shock de Medio Oriente cambia estructuralmente el sistema y su duración definirá la magnitud; gran inversión en redes eléctricas."
-        },
-        {
-          "tema": "Japón y China",
-          "dato": "Takaichi dijo que busca una relación constructiva y estable con China tras las restricciones comerciales por sus dichos sobre Taiwán."
-        },
-        {
-          "tema": "Salida a bolsa de Anthropic",
-          "dato": "Debut: abrió a US$111,50, máximo >114, cerró a 97,17 (+17%), valuación ~US$1,76 billones; 846 millones de acciones operadas; total recaudado US$107.300 millones con colocación privada; -4,7% after hours."
-        },
-        {
-          "tema": "Restricciones a exportación de chips",
-          "dato": "Según el FT (no confirmado), TSMC y Samsung habrían frenado envíos mientras tramitan licencias en Comercio de EE.UU."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "China vetó a la periodista de Bloomberg Annmarie Hordern en la cumbre tras preguntarle a Trump si Huang fue desleal; la Casa Blanca pidió su ingreso."
-        },
-        {
-          "tema": "Gira de Trump por Asia y cumbre con Xi y Putin",
-          "dato": "Reunión de ~80 minutos y declaración de paz no vinculante: reforma de la ONU, más suministro de refinados, diálogo sobre riesgos nucleares; no menciona Ucrania; Trump: EE.UU. y China quieren Ormuz abierto e Irán sin armas nucleares."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Coalición de dispuestos en Berlín con ~40 delegaciones y Witkoff/Kushner; Reino Unido anunció más de 1.000 drones de largo alcance (paquete de 260 millones de libras); se discute esquema con la línea del frente como referencia, sin anuncio oficial."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "Sin ataques nuevos confirmados; versiones no confirmadas de que EE.UU. evalúa nuevos ataques."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Lula visitó al cacique Raoni y firmó demarcación de tierras indígenas; el Banco de México publicó la minuta tras bajar la tasa a 6,25%."
         }
       ]
     }
