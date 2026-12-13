@@ -1,6 +1,72 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-13",
+      "tema_a_fondo": "Qué es el G20 y cómo funciona: origen en 1999 tras la crisis asiática, cumbres de líderes desde 2008 (Washington, Londres, Pittsburgh), presidencia rotativa y troika, carriles financiero y de sherpas, consenso no vinculante, Buenos Aires 2018 y la agenda acotada de Miami",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Balance semanal al viernes 11: riesgo país 940 (+1,84% semanal), mayorista 1.629 (+0,49%, máximo nominal), Merval 85.534 puntos (+1% a +2% semanal en dólares)."
+        },
+        {
+          "tema": "Inflación de noviembre",
+          "dato": "CABA dio 1,9% en noviembre; mediana del REM 1,7%; octubre 2,2%; INDEC el martes 15 a las 16."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "Rectores no objetan los $9,3 billones pero piden eliminar la discrecionalidad en el reparto; el Gobierno prorrogaría el decreto de reducción de aportes patronales de las universidades; recinto del Senado el jueves 17."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Viaja hoy al G20 en Trump Doral (Miami): recepción en Mar-a-Lago sin bilateral confirmada; paneles lunes 12:30 (crecimiento y desregulación) y martes (energía e innovación) con Caputo y Quirno; miércoles premio del Centro Simon Wiesenthal en Boca Raton; jueves America Business Forum; vuelve el viernes 18."
+        },
+        {
+          "tema": "Caída de Wall Street",
+          "dato": "Cierres del viernes: Nasdaq 23.588, S&P 7.066, Dow 48.993; segunda semana negativa; Oracle lunes 14 y Micron jueves 17."
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Sábado 12: bitcoin rebotó 1,5%-2% a 47.400-48.000, rebote débil en tendencia bajista."
+        },
+        {
+          "tema": "Crisis en Nvidia",
+          "dato": "Huang ante el Comité de Inteligencia de la Cámara (a puertas cerradas, tercera comparecencia en ~10 días): modelo de alquiler conservando la propiedad de sistemas en la nube y software de monitoreo; Justicia acusó a tres personas por contrabando para Megaspeed; Brian Mast habló de ceguera voluntaria."
+        },
+        {
+          "tema": "IA en medicina",
+          "dato": "UCL (Nature Communications): 11 radiólogos, 564 resonancias de tumores cerebrales; con IA 8 de 11 mejoraron precisión y el tiempo por caso bajó un tercio; la IA sola era sobreconfiada y con médicos se volvió más prudente."
+        },
+        {
+          "tema": "Modelos de IA",
+          "dato": "Google presentó modelos de transcripción Gemini en 93 idiomas y grabaciones de hasta 8 horas."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Zelenski respaldó la tregua de Trump y propuso tres ventanas (24-26/12, 31/12-2/1, 6-8/1); confirmó el canje de 3.404 acordado en Abu Dabi; Moscú sin confirmación directa de todos los detalles."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "La Guardia Revolucionaria dijo que tres petroleros con escolta estadounidense chocaron minas y se incendiaron en Ormuz por usar rutas no autorizadas; sin verificación independiente."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Llegan los líderes al G20 de Miami; AP ve difícil un comunicado conjunto (Irán, Ucrania, IA, energía); presidencia pasa al Reino Unido; Time eligió a Dario Amodei (Anthropic) Persona del Año 2026."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "River campeón: 0-0 y 4-2 en penales a Central en La Plata; Beltrán atajó a Campaz y Copetti; Almada convirtió el último y tuvo dos goles anulados por offside de Giovanni González; DT interino Ponzio; clasifica a la Libertadores 2027; Trofeo de Campeones con Belgrano sin fecha."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Día del Hincha; oferta formal a Argentinos por Francisco Álvarez (26); sigue la negociación por Galarza; Marcelo Tejera, representante de Merentiel, criticó a la dirigencia."
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Sábado 12: Málaga 0-6 Barcelona; Manchester City 3-3 Chelsea; Liverpool 0-0 Leeds."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-12",
       "tema_a_fondo": "Qué es la Resolución de Poderes de Guerra de Estados Unidos (1973): 48 horas, 60 más 30 días, veto legislativo anulado en 1983 y el veto de Trump de 2020 sobre Irán",
       "noticias": [
@@ -1267,60 +1333,6 @@
         {
           "tema": "Inundaciones y El Niño en el Litoral",
           "dato": "Corrientes declaró emergencia climática por 180 días; temporal en Córdoba con ráfagas de 90 a 140 km/h."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-21",
-      "tema_a_fondo": "Qué es una corrección bursátil, en qué se diferencia de un mercado bajista y qué enseña la historia",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Viernes 20: riesgo país 1.070 (+135, +14%; +236 en la semana), bonos -4,6% (-18% en el año), mayorista 1.580 (récord), blue 1.675 (+100 en la semana), Merval en dólares -11% semanal, YPF -12,5% y Galicia -13,8% semanal; Nasdaq -5,28% (22.618), S&P -3,7% (6.910), Dow -1,9% (48.147); bitcoin ~60.000, oro -2%, bono a 10 años bajo 5%, Brent 90-92."
-        },
-        {
-          "tema": "Salto del riesgo país",
-          "dato": "Superó los 1.000 puntos, máximo desde las elecciones de octubre de 2025; analistas lo atribuyen al riesgo político de 2027 y al pánico global; sin reacción oficial de Caputo ni Milei."
-        },
-        {
-          "tema": "Llegada de Tesla a Argentina",
-          "dato": "Tesla inició ventas con Milei en La Boca: Model 3 y Model Y importados de China, de US$41.590 a 54.590, venta directa, local en Unicenter, entregas en marzo-abril de 2027."
-        },
-        {
-          "tema": "Feriado del Día de la Soberanía",
-          "dato": "El feriado se trasladó al lunes 23; los mercados argentinos vuelven el martes."
-        },
-        {
-          "tema": "Wall Street y corrección",
-          "dato": "S&P y Dow entraron en corrección; Nasdaq -10% semanal, peor semana desde la pandemia; acciones de hardware de IA -19,5% en la semana."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Nvidia -14% a US$125,53, séptima semana de caídas (la racha más larga desde 2008), ~-46% en siete semanas; Reuters: la SEC analizaría posibles problemas contables (no confirmado)."
-        },
-        {
-          "tema": "Salida a bolsa de Anthropic",
-          "dato": "Segundo día: cayó ~10% y cerró debajo de US$89, aún sobre el precio de salida de 83."
-        },
-        {
-          "tema": "Protestas por costo de vida en Europa",
-          "dato": "Huelga general en Italia convocada por la CGIL con decenas de miles en las calles."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Rusia lanzó al menos 110 misiles (27 balísticos): apagones en Kiev, oeste y Odesa, central térmica alcanzada, al menos seis muertos en Kiev, tres puentes del Dniéper dañados; Rusia acepta a la UE en la negociación pero rechaza a Kallas y exige que Ucrania renuncie a la OTAN; Trump: prematuro hablar de garantías."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "La Guardia Revolucionaria atacó un radar de EE.UU. en Baréin; según CBS, EE.UU. e Israel estudian un nuevo ataque en dos a cuatro días; Araqchí ofrece acelerar la reapertura de Ormuz con condiciones que Trump rechaza; sanciones a cuatro iraníes."
-        },
-        {
-          "tema": "Fallo de la CIJ sobre genocidio rohinyá",
-          "dato": "La Corte Internacional de Justicia declaró a Myanmar responsable de genocidio contra los rohinyás, primera vez que condena a un Estado por genocidio; ordenó investigar y abrió la puerta a reparaciones; Myanmar rechazó el fallo."
-        },
-        {
-          "tema": "Acuerdos Unión Europea-Reino Unido",
-          "dato": "Concluyeron la negociación de tres acuerdos, sin consenso aún sobre las tasas universitarias de los estudiantes."
         }
       ]
     }

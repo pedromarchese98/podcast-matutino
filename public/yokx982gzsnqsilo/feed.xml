@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sat, 12 Dec 2026 06:49:10 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:50:45 -0300</lastBuildDate>
+    <item>
+      <title>Domingo 13 de diciembre</title>
+      <description>Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.</description>
+      <itunes:summary>Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.</itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-13</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-13.mp3" length="6456468" type="audio/mpeg"/>
+      <itunes:duration>13:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sábado 12 de diciembre</title>
       <description>El Tesoro renueva el 91% y suelta pesos, el petróleo se desploma por la distensión con Irán, el Congreso de EE.UU. vota limitar la guerra, BepiColombo en Mercurio, la final River-Central y, a fondo, cómo funciona la ley de poderes de guerra.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-14</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-14.mp3" length="3837536" type="audio/mpeg"/>
       <itunes:duration>8:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Viernes 13 de noviembre</title>
-      <description>Inflación de octubre de 2,2% y reacción del mercado, la renuncia de Jensen Huang en Nvidia, el salto del petróleo por Irán, el destrabe de las negociaciones por Ucrania y Argentina-Uruguay.</description>
-      <itunes:summary>Inflación de octubre de 2,2% y reacción del mercado, la renuncia de Jensen Huang en Nvidia, el salto del petróleo por Irán, el destrabe de las negociaciones por Ucrania y Argentina-Uruguay.</itunes:summary>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-13</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-13.mp3" length="3892497" type="audio/mpeg"/>
-      <itunes:duration>8:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

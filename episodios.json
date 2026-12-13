@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-13",
+    "titulo": "Domingo 13 de diciembre",
+    "descripcion": "Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.",
+    "archivo": "2026-12-13.mp3",
+    "bytes": 6456468,
+    "segundos": 807
+  },
+  {
     "fecha": "2026-12-12",
     "titulo": "Sábado 12 de diciembre",
     "descripcion": "El Tesoro renueva el 91% y suelta pesos, el petróleo se desploma por la distensión con Irán, el Congreso de EE.UU. vota limitar la guerra, BepiColombo en Mercurio, la final River-Central y, a fondo, cómo funciona la ley de poderes de guerra.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-14.mp3",
     "bytes": 3837536,
     "segundos": 480
-  },
-  {
-    "fecha": "2026-11-13",
-    "titulo": "Viernes 13 de noviembre",
-    "descripcion": "Inflación de octubre de 2,2% y reacción del mercado, la renuncia de Jensen Huang en Nvidia, el salto del petróleo por Irán, el destrabe de las negociaciones por Ucrania y Argentina-Uruguay.",
-    "archivo": "2026-11-13.mp3",
-    "bytes": 3892497,
-    "segundos": 487
   }
 ]
