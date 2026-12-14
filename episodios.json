@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-14",
+    "titulo": "Lunes 14 de diciembre",
+    "descripcion": "Semana clave en el Congreso, Milei en el G20 de Miami, balance de Oracle y petróleo, agujeros negros y el telescopio Roman, Ormuz y Ucrania, Boca y el Trofeo de Campeones, y el tema del día: qué son las PASO.",
+    "archivo": "2026-12-14.mp3",
+    "bytes": 6114368,
+    "segundos": 764
+  },
+  {
     "fecha": "2026-12-13",
     "titulo": "Domingo 13 de diciembre",
     "descripcion": "Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-15.mp3",
     "bytes": 3934293,
     "segundos": 492
-  },
-  {
-    "fecha": "2026-11-14",
-    "titulo": "Sábado 14 de noviembre",
-    "descripcion": "Inflación de octubre en 2,2% y suba semanal del dólar blue, la renuncia de Jensen Huang en Nvidia, la Fed rumbo a subir tasas, la tensión con Irán y la falla que frenó los vuelos en Estados Unidos.",
-    "archivo": "2026-11-14.mp3",
-    "bytes": 3837536,
-    "segundos": 480
   }
 ]

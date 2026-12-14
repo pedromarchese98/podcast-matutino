@@ -1,6 +1,72 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-14",
+      "tema_a_fondo": "Qué son las PASO (ley de 2009, primeras en 2011): abiertas, simultáneas y obligatorias, piso de 1,5%, internas reales (2015, 2023), efecto mercado en 2019 y 2023, argumentos a favor y en contra y la suspensión para 2027",
+      "noticias": [
+        {
+          "tema": "Reforma electoral y PASO",
+          "dato": "Diputados sesiona el miércoles 16 al mediodía (media sanción del Senado 43-29): suspensión de las PASO 2027, Ficha Limpia, Parlasur, debate solo con balotaje, fin de la veda comercial; requiere 129 votos; oficialismo calcula entre 120 y 135; Provincias Unidas (18) dividida; régimen de biocombustibles en el temario."
+        },
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "Senado lo votaría el jueves 17."
+        },
+        {
+          "tema": "Inflación de noviembre",
+          "dato": "Recordatorio: INDEC mañana a las 16, analistas esperan ~1,7%."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Llegó a Miami; hoy 12:30 panel de crecimiento y desregulación; corrección: la recepción en Mar-a-Lago es el lunes a la noche, seguida de cena de líderes; bilateral con Trump sin confirmar."
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Lunes: futuros de Wall Street +0,5% a +0,8%; Nikkei y Kospi ~+2% por chips; vuelven los mercados argentinos."
+        },
+        {
+          "tema": "Financiamiento de centros de datos",
+          "dato": "Oracle presenta balance hoy tras el cierre: se esperan ~US$21.300 millones de ingresos (+30%); cartera de contratos de ~US$664.000 millones, la mitad de OpenAI; foco en su deuda."
+        },
+        {
+          "tema": "Petróleo",
+          "dato": "La AIE recortó el excedente previsto para 2027 a ~2,5 millones de barriles diarios (desde ~3,8) al bajar 1,3 millones su previsión de oferta; demanda 2026 en contracción; el crudo rebotaba en Asia desde mínimos de cuatro meses."
+        },
+        {
+          "tema": "Agujeros negros supermasivos",
+          "dato": "Chandra confirmó el par más cercano del universo temprano (MG B2016+112): 570 años luz de separación, cuando el universo tenía ~2.000 millones de años, gracias a una lente gravitacional."
+        },
+        {
+          "tema": "Telescopio Roman",
+          "dato": "Llegó el 8/12 a su órbita en L2 con una maniobra de seis segundos; ~90 días de puesta a punto; campo visual ~100 veces el del Hubble."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "La Guardia Revolucionaria subió a cinco los petroleros que habrían chocado minas y dijo derribar un dron de EE.UU.; el Comando Central lo calificó de falso; Axios: el ministro de Defensa saudí pedirá a Trump desescalar; Eisenkot se reuniría con Trump la semana próxima."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Apagón total en Zhitómir y cortes en otras ocho regiones, 67.000 usuarios sin luz en Chernígov; Zelenski: 1.740 drones, 1.500 bombas y más de 80 misiles en una semana; Putin: el Sarmat entró en servicio; Lavrov llegó a Miami, Putin quizás por video; Zelenski criticó a Trump por recibir a Rusia y no a Ucrania."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Arranca el G20 en Doral con Xi, Macron, Merz, Modi, Erdogan y Burnham; cena de líderes en Mar-a-Lago hoy y cena Trump-Xi el martes en Doral (cuarto encuentro del año, sin grandes anuncios); 16 detenidos en Tel Aviv por intento de cortar una autopista."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "TyC (Pécora): gestiones encaminadas por Álvarez y Galarza; Del Blanco y Rojas como alternativas de lateral; vencen el 31/12 los contratos de Javier García, Marchesín, Ángel Romero y Juan Ramírez."
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "Trofeo de Campeones River-Belgrano el sábado 19 en el Kempes de Córdoba, horario a confirmar; el ganador enfrenta a Boca en las Supercopas 2027."
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Domingo 13: Lazio 2-1 Roma; Atlético de Madrid 2-2 Valencia; Inter 3-3 Torino."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-13",
       "tema_a_fondo": "Qué es el G20 y cómo funciona: origen en 1999 tras la crisis asiática, cumbres de líderes desde 2008 (Washington, Londres, Pittsburgh), presidencia rotativa y troika, carriles financiero y de sherpas, consenso no vinculante, Buenos Aires 2018 y la agenda acotada de Miami",
       "noticias": [
@@ -1279,60 +1345,6 @@
         {
           "tema": "Mundial de ajedrez",
           "dato": "Gukesh contra Sindarov en Ginebra, 14 partidas clásicas, gana quien llegue a 7,5; primera partida el martes 24 según la FIDE."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-22",
-      "tema_a_fondo": "Qué es El Niño, cómo funciona y cómo afecta a la Argentina (inundaciones y cosechas)",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Fin de semana sin mercados; feriado el lunes 23, próxima rueda el martes; referencia: riesgo país 1.070 del viernes."
-        },
-        {
-          "tema": "Salto del riesgo país",
-          "dato": "Caputo lo atribuyó al temor a un regreso del kirchnerismo ('riesgo kuka') y al shock de Ormuz; economistas discrepan; el indicador pasó de 430 a fines de julio a 1.070."
-        },
-        {
-          "tema": "Vencimientos de deuda 2027",
-          "dato": "Economía estima US$24.900 millones en 2027 (15.700 capital, 9.200 intereses); Caputo dice que están cubiertos; Ades: 2027 cubierto, la duda es 2028 en adelante."
-        },
-        {
-          "tema": "Presupuesto de la Unión Europea",
-          "dato": "Costa propuso recortar 180.540 millones de euros (-10,24%) el presupuesto 2028-2034; la UE formalizó con Indonesia el acuerdo de libre comercio."
-        },
-        {
-          "tema": "Impuesto a los multimillonarios",
-          "dato": "Gabriel Zucman presentó en París un manifiesto de ~100 expertos por un impuesto mínimo global a los multimillonarios."
-        },
-        {
-          "tema": "Cumbre del clima COP31",
-          "dato": "En prórroga en Antalya; el borrador no menciona combustibles fósiles, reconoce que se superará 1,5 grados y pide electrificar el 35% del consumo final para 2035 (hoy ~21%); Panamá objeta; votación prevista para la madrugada del 22."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Reuters confirmó con dos fuentes que la contabilidad es foco de la investigación de la SEC, sin precisar alcance; la SEC no comentó."
-        },
-        {
-          "tema": "Agentes de IA de OpenAI",
-          "dato": "OpenAI informó que el éxito autónomo de sus agentes en tareas de investigación de 2-4 horas subió de 23% (marzo) a 46% (octubre)."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "Petrolero incendiado en Ormuz (Reino Unido: dos proyectiles; Irán: mina); Irán dice haber derribado dos drones de EE.UU. y atacado dos radares Patriot en Baréin, sin verificación."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Sin novedades de peso; Asamblea Parlamentaria de la OTAN en Berlín con pleno el lunes 23."
-        },
-        {
-          "tema": "Elecciones en España y ley de nietos",
-          "dato": "Elecciones el 29/11; más de medio millón habilitados en Argentina, voto consular del 21 al 26; el Supremo suspendió el voto de ~163.300 nacionalizados por la ley de nietos tras denuncia de Vox."
-        },
-        {
-          "tema": "Inundaciones y El Niño en el Litoral",
-          "dato": "Corrientes declaró emergencia climática por 180 días; temporal en Córdoba con ráfagas de 90 a 140 km/h."
         }
       ]
     }
