@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Mon, 14 Dec 2026 06:49:13 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:50:06 -0300</lastBuildDate>
+    <item>
+      <title>Martes 15 de diciembre</title>
+      <description>Inflación de noviembre (con corrección del dato porteño), riesgo país cerca de 1.000, Caputo y Bessent, Oracle y Wall Street, acuerdo con India, IA y matemática, tregua de Navidad en Ucrania, Boca y el tema del día: cómo se mide la inflación.</description>
+      <itunes:summary>Inflación de noviembre (con corrección del dato porteño), riesgo país cerca de 1.000, Caputo y Bessent, Oracle y Wall Street, acuerdo con India, IA y matemática, tregua de Navidad en Ucrania, Boca y el tema del día: cómo se mide la inflación.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-15</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-15.mp3" length="6120220" type="audio/mpeg"/>
+      <itunes:duration>12:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lunes 14 de diciembre</title>
       <description>Semana clave en el Congreso, Milei en el G20 de Miami, balance de Oracle y petróleo, agujeros negros y el telescopio Roman, Ormuz y Ucrania, Boca y el Trofeo de Campeones, y el tema del día: qué son las PASO.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-16</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-16.mp3" length="4052576" type="audio/mpeg"/>
       <itunes:duration>8:27</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Domingo 15 de noviembre</title>
-      <description>Rebote de bonos y baja del riesgo país, inflación de octubre, la renuncia de Jensen Huang a Nvidia, petroleros incendiados en Ormuz y Milei confirma que buscará la reelección.</description>
-      <itunes:summary>Rebote de bonos y baja del riesgo país, inflación de octubre, la renuncia de Jensen Huang a Nvidia, petroleros incendiados en Ormuz y Milei confirma que buscará la reelección.</itunes:summary>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-15</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-15.mp3" length="3934293" type="audio/mpeg"/>
-      <itunes:duration>8:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

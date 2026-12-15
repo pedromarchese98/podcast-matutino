@@ -1,6 +1,68 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-15",
+      "tema_a_fondo": "Cómo se mide la inflación: el IPC, ponderaciones por encuesta de gastos, relevamiento en seis regiones, estacionales, regulados y núcleo, acumulación compuesta, intervención 2007-2015 y censura del FMI, y la canasta nueva postergada",
+      "noticias": [
+        {
+          "tema": "Inflación de noviembre",
+          "dato": "Corrección: CABA dio 1,6% en noviembre (no 1,9%, que fue octubre), núcleo 1,8%, estacionales -4,4%, regulados +2,9%, servicios +2,3%; consultoras 1,6%-1,9% (Equilibra y LCG 1,7, Analytica 1,8, Rapetti 1,9), REM 1,8; INDEC hoy a las 16."
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Lunes 14: riesgo país 971-973 (+27, máximo desde el 3/12), bonos -1% por cuarta rueda; Merval +1,8% (~87.000) por energéticas; oficial 1.655, mayorista 1.629, blue 1.700 (+20); Dow -1% (48.499), S&P -1,15% (6.984), Nasdaq -1,18%, Nvidia -3%; WTI +1,5% a 77,60, Brent ~85."
+        },
+        {
+          "tema": "Salario mínimo y FMI",
+          "dato": "Caputo se reúne hoy con Bessent en el cierre del G20 (pasó del lunes al martes): swap, FMI y calendario de deuda 2027; BCRA con compras anuales de US$16.679 millones al 10/12 (meta 17.000), reservas ~49.600 millones y pausa en compras; desembolso de ~US$900 millones pendiente."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Expuso en el panel de crecimiento y desregulación y asistió a la cena de gala en Mar-a-Lago (tango incluido); sin bilateral formal con anuncios."
+        },
+        {
+          "tema": "Reforma electoral y PASO",
+          "dato": "Votación mañana: cada artículo requiere 129; el oficialismo podría perder votos en particular, con los cuatro misioneros absteniéndose en algunos puntos."
+        },
+        {
+          "tema": "Financiamiento de centros de datos",
+          "dato": "Oracle superó expectativas: ingresos ~US$22.100 millones, nube para IA +146%; ganancia ayudada por la venta de Ampere a SoftBank; cartera de contratos bajó 4% a ~US$638.000 millones; acción +1% a +5% fuera de hora; hoy precios mayoristas en EE.UU."
+        },
+        {
+          "tema": "Comercio en el G20",
+          "dato": "Trump firmó un acuerdo con India por al menos US$500.000 millones de compras en cinco años (energía, Boeing, centros de datos), tarifas aún sin definir, y uno preliminar con Vietnam; declaración conjunta en duda por objeciones de Brasil y China."
+        },
+        {
+          "tema": "Matemática e IA",
+          "dato": "OpenAI publicó 12 manuscritos con supuestas pruebas (versión de la conjetura abc y versión extendida de Riemann) con verificación en Lean; Andrew Sutherland (MIT) reconstruyó los archivos; sin revisión de matemáticos; tomar con cautela."
+        },
+        {
+          "tema": "Inteligencia artificial pública en Corea del Sur",
+          "dato": "Programa IA para Todos: asistentes gratuitos para toda la población con modelos coreanos, a cargo de consorcios de SK Telecom, Kakao y KT (mensajería y vía telefónica)."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "En el G20, con Putin por video, Trump anunció una tercera tregua del 24 al 26/12, confirmada por Rusia y Ucrania; el canje de 3.404 empieza hoy y mañana en Gómel (Bielorrusia), 501 por lado hoy; tres muertos por drones en Dnipropetrovsk."
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán denunció otros cuatro petroleros con minas al este de Ormuz; el Comando Central lo desmintió."
+        },
+        {
+          "tema": "Gobierno de Israel",
+          "dato": "Primera decisión de Eisenkot: comisión investigadora del 7 de octubre que abarcará diez años previos; Ron Prosor embajador en Washington; promesa de reducir violencia de colonos; Netanyahu promete hacer caer al gobierno."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Último día del G20: cena Trump-Xi en Doral y conferencia de prensa de Trump."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Diario Popular: Riquelme acordó condiciones personales con Galarza (24), falta negociar con Talleres; sigue la negociación por Francisco Álvarez; nada cerrado."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-14",
       "tema_a_fondo": "Qué son las PASO (ley de 2009, primeras en 2011): abiertas, simultáneas y obligatorias, piso de 1,5%, internas reales (2015, 2023), efecto mercado en 2019 y 2023, argumentos a favor y en contra y la suspensión para 2027",
       "noticias": [
@@ -1295,56 +1357,6 @@
         {
           "tema": "Mundial de ajedrez",
           "dato": "Primera partida Gukesh-Sindarov el martes 24 en Ginebra."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-23",
-      "tema_a_fondo": "Qué es una recesión, cómo se mide la recesión técnica y por qué no siempre hay acuerdo",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Lunes 23 feriado en Argentina, sin rueda local; futuros del Nasdaq 100 ~+2,8% y del S&P ~+2,1% en la madrugada; Taiwán rebotó, Japón cerrado, Corea activó freno de volatilidad; VIX en máximo desde abril de 2025."
-        },
-        {
-          "tema": "Crecimiento y declaraciones de Caputo y Milei",
-          "dato": "Milei dijo en TV que es evidente que la economía está entrando en recesión; culpó al peronismo de la incertidumbre y anticipó reformas más profundas si es reelecto; negó interna con Bullrich."
-        },
-        {
-          "tema": "Vencimientos de deuda 2027",
-          "dato": "Según el Financial Times: riesgo país de ~400 en agosto a 1.070, aprobación de Milei ~35%, pagos a bonistas de ~US$17.000 millones en 2027 y faltante de casi US$10.000 millones; se exploran multilaterales, recompras y créditos garantizados."
-        },
-        {
-          "tema": "Oposición rumbo a 2027",
-          "dato": "Peronistas, radicales y ex PRO exploran acercamientos para 2027."
-        },
-        {
-          "tema": "Wall Street y corrección",
-          "dato": "Rebote de futuros tras la peor semana desde la pandemia; semana corta por Acción de Gracias (jueves cerrado, viernes medio día)."
-        },
-        {
-          "tema": "Cumbre del clima COP31",
-          "dato": "Terminó sin acuerdo sobre el Pacto de Antalya: la UE y Panamá lo rechazaron por no mencionar la salida de los fósiles; Rusia y Arabia Saudita objetaron otro borrador; fue la COP más larga."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Bessent dijo que Nvidia aún no respondió sobre ventas de chips a China, pidió saber quién era responsable de cumplimiento y no respaldó el regreso de Huang."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "Según Euronews, Irán lanzó dos oleadas de drones y misiles contra cuatro bases de EE.UU. en Baréin y tres petroleros fueron atacados; Irán dice que reabriría Ormuz si EE.UU. levanta sanciones, el bloqueo naval y libera fondos."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Sin novedades de peso; Asamblea Parlamentaria de la OTAN sesiona el lunes 23 en Berlín."
-        },
-        {
-          "tema": "Diez años del acuerdo de paz en Colombia",
-          "dato": "Santos defendió el legado del acuerdo con las FARC a diez años de su firma."
-        },
-        {
-          "tema": "Mundial de ajedrez",
-          "dato": "Gukesh contra Sindarov en Ginebra, 14 partidas clásicas, gana quien llegue a 7,5; primera partida el martes 24 según la FIDE."
         }
       ]
     }

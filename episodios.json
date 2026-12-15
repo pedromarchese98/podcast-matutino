@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-15",
+    "titulo": "Martes 15 de diciembre",
+    "descripcion": "Inflación de noviembre (con corrección del dato porteño), riesgo país cerca de 1.000, Caputo y Bessent, Oracle y Wall Street, acuerdo con India, IA y matemática, tregua de Navidad en Ucrania, Boca y el tema del día: cómo se mide la inflación.",
+    "archivo": "2026-12-15.mp3",
+    "bytes": 6120220,
+    "segundos": 765
+  },
+  {
     "fecha": "2026-12-14",
     "titulo": "Lunes 14 de diciembre",
     "descripcion": "Semana clave en el Congreso, Milei en el G20 de Miami, balance de Oracle y petróleo, agujeros negros y el telescopio Roman, Ormuz y Ucrania, Boca y el Trofeo de Campeones, y el tema del día: qué son las PASO.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-16.mp3",
     "bytes": 4052576,
     "segundos": 507
-  },
-  {
-    "fecha": "2026-11-15",
-    "titulo": "Domingo 15 de noviembre",
-    "descripcion": "Rebote de bonos y baja del riesgo país, inflación de octubre, la renuncia de Jensen Huang a Nvidia, petroleros incendiados en Ormuz y Milei confirma que buscará la reelección.",
-    "archivo": "2026-11-15.mp3",
-    "bytes": 3934293,
-    "segundos": 492
   }
 ]
