@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-16",
+    "titulo": "Miércoles 16 de diciembre",
+    "descripcion": "Inflación de 1,5% en noviembre, el FMI aprueba la revisión, Estados Unidos confirma el swap, sesión clave en Diputados, Wall Street y el cierre del G20, GPT-6.3 Astra, canje en Ucrania y el tema del día: qué es un swap de monedas.",
+    "archivo": "2026-12-16.mp3",
+    "bytes": 6047077,
+    "segundos": 756
+  },
+  {
     "fecha": "2026-12-15",
     "titulo": "Martes 15 de diciembre",
     "descripcion": "Inflación de noviembre (con corrección del dato porteño), riesgo país cerca de 1.000, Caputo y Bessent, Oracle y Wall Street, acuerdo con India, IA y matemática, tregua de Navidad en Ucrania, Boca y el tema del día: cómo se mide la inflación.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-17.mp3",
     "bytes": 6803583,
     "segundos": 850
-  },
-  {
-    "fecha": "2026-11-16",
-    "titulo": "Lunes 16 de noviembre",
-    "descripcion": "El dólar mayorista tras cinco semanas de suba y el riesgo país en 832 puntos, la expectativa de suba de tasas de la Fed, la crisis de conducción en Nvidia, la semana clave para las negociaciones por Ucrania y la reforma electoral en el Congreso.",
-    "archivo": "2026-11-16.mp3",
-    "bytes": 4052576,
-    "segundos": 507
   }
 ]

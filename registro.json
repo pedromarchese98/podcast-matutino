@@ -1,6 +1,64 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-16",
+      "tema_a_fondo": "Qué es un swap de monedas entre países: mecánica con ejemplo numérico, seguro vs activación, reservas brutas vs netas, líneas de la Fed desde 2008, Fondo de Estabilización del Tesoro y México 1995, swap con China desde 2009 y por qué importa para 2027",
+      "noticias": [
+        {
+          "tema": "Inflación de noviembre",
+          "dato": "INDEC: 1,5% (la más baja del año, debajo de estimaciones), núcleo 1,4% (mínimo en nueve años según Caputo), alimentos 0,1%, estacionales -0,4%, regulados 2,6%; acumulada 28,3% e interanual 31,9%."
+        },
+        {
+          "tema": "Salario mínimo y FMI",
+          "dato": "El directorio del FMI aprobó la tercera revisión con nueva dispensa y habilitó ~US$900 millones (total del programa ~US$16.700 millones), antes del pago de ~US$340 millones a fin de mes; pidió acumular reservas y volver al crédito voluntario."
+        },
+        {
+          "tema": "Swap con Estados Unidos",
+          "dato": "Tras la reunión Caputo-Bessent, el Tesoro confirmó la renovación en octubre de la línea de swap (Caputo: por un año, hasta las elecciones de 2027), sin monto nuevo; Bessent visitará la Argentina a inicios de 2027; versión no confirmada de un préstamo de US$4.000 millones."
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Martes 15: riesgo país 947 (-26, cortó cuatro subas); ADR hasta +8% por bancos; Merval ~+2%; mayorista 1.625 tras seis subas, oficial 1.655; Dow -1,6% (47.713, borró la ganancia anual), S&P -1,3% (6.893), Nasdaq -0,87%; PPI núcleo +0,4% (el doble de lo esperado), 78% de chances de suba de la Fed en enero; Nvidia -3,5%; petróleo ~-2%."
+        },
+        {
+          "tema": "Reforma electoral y PASO",
+          "dato": "Sesión hoy desde el mediodía; el peronismo calcula que el oficialismo tiene entre 131 y 135 votos para suspender las PASO."
+        },
+        {
+          "tema": "Ley Malvinas",
+          "dato": "Diputados trata la Ley de Defensa de la Soberanía Nacional: penas de hasta 20 años por explotación no autorizada en el Atlántico Sur, amplía la ley 26.659 a pesca y minería, delitos de injerencia extranjera y Consejo de Asuntos Estratégicos; críticas opositoras; también biocombustibles."
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Cierre del G20: Declaración de Doral (desregulación, energía, superinteligencia, sin mención a Ucrania, aprobación unánime incierta) y US$625.000 millones en anuncios; cena Trump-Xi de 2,5 horas sin extender la tregua comercial que vence el 10/1 ni acuerdo de IA; Trump dijo que China compra 250 Boeing y más soja, sin confirmación china."
+        },
+        {
+          "tema": "Modelos de IA",
+          "dato": "OpenAI lanzó GPT-6.3 Astra con modo persistente de hasta 24 horas (matemática difícil de 67% a 78%), audio y video nativos y contexto de ~1 millón de tokens; críticas por más alucinaciones; DeepSeek lanzó V4.1 Flash con récord de uso el primer día."
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Primera fase del canje: 500 por lado en Nóvaya Guta (Gómel), mediación de EE.UU. y Emiratos, liberados con heridas o enfermedades graves; otra entrega hoy; en el G20 los europeos encararon a Putin, que negó la invasión; Trump volvió a criticar a Zelenski."
+        },
+        {
+          "tema": "Paro de la CGT",
+          "dato": "Pettovello recibirá a la CGT el 29/12 con agenda abierta; ATE convocó a un paro de 24 horas con movilización el 21, junto al paro de cuatro horas (10 a 14) de la CGT."
+        },
+        {
+          "tema": "América Latina",
+          "dato": "Haití: ONU informó al menos 297 muertos y 150 heridos en una operación contra bandas en Carrefour (2 al 10/12); Venezuela indultó a más de mil presos políticos (excluiría delitos graves); Colombia rompió relaciones con Cuba y Nicaragua."
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Según Infobae, Milei se reunió con Marco Rubio por un acuerdo de cooperación espacial y cedió su lugar a Federico Pinedo en la segunda sesión del G20."
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Boca quiere a Francisco Álvarez antes de la pretemporada del 2 de enero; el pase de Galarza es 60% de Talleres y 40% del Genk; el jugador habría aceptado, sin acuerdo entre clubes."
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-15",
       "tema_a_fondo": "Cómo se mide la inflación: el IPC, ponderaciones por encuesta de gastos, relevamiento en seis regiones, estacionales, regulados y núcleo, acumulación compuesta, intervención 2007-2015 y censura del FMI, y la canasta nueva postergada",
       "noticias": [
@@ -1307,56 +1365,6 @@
         {
           "tema": "Mundial de ajedrez",
           "dato": "Partida 1 Gukesh-Sindarov: tablas en 38 jugadas por repetición; el miércoles se juega la segunda."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-24",
-      "tema_a_fondo": "Cómo funciona el gobierno corporativo: accionistas, directorio y CEO",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Lunes 23 (feriado local): ADRs hasta +6%, bonos en alza, riesgo país -4% a 1.027; Nasdaq +6,5% (24.090), S&P +4,7% (7.237, sale de corrección), Dow +3% (49.595); Brent ~89 (-2 a -4%); bitcoin ~61.000."
-        },
-        {
-          "tema": "Vencimientos de deuda 2027",
-          "dato": "Entre las alternativas aparece usar parte del swap con China (~US$19.000 millones); el Tesoro no emite bonos en dólares locales desde agosto tras pedidos de tasas de hasta 17%."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "Diputados trata el Presupuesto el miércoles 25 con dictamen de mayoría; mantiene $7,3 billones para universidades vs $11 billones pedidos; paro docente y no docente de 24 horas con movilización y nuevas huelgas en diciembre."
-        },
-        {
-          "tema": "Suspensión de las PASO",
-          "dato": "Sesión en el Senado prevista para el jueves 26."
-        },
-        {
-          "tema": "Wall Street y corrección",
-          "dato": "Uno de los mejores días en años, impulsado por Nvidia; el S&P volvió a menos de 10% de su récord."
-        },
-        {
-          "tema": "Protestas por costo de vida en Europa",
-          "dato": "Bélgica convocó una huelga general."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "El directorio restituyó por unanimidad a Huang como CEO y director; según Bloomberg tras opiniones del gobierno de EE.UU., Trump dice que convenció al directorio; acción +31,5% a US$165,05, mejor día desde 2003."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "El CENTCOM negó daños en las bases de Baréin; Baréin denunció ataque a una planta civil; EAU y Arabia Saudita condenaron; Trump busca acuerdo permanente y no descarta bombardear a inicios de 2027; Rubio se reunió con el premier de Catar."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Drones ucranianos atacaron depósitos de petróleo en Tatarstán; Rutte pidió en Berlín un plan creíble para el 5% del PBI en defensa y con Merz rechazó violaciones rusas del espacio aéreo."
-        },
-        {
-          "tema": "Juicio a Duterte",
-          "dato": "Filipinas presentó conclusiones sobre la campaña antidrogas; el juicio en la CPI empieza el 30 de noviembre."
-        },
-        {
-          "tema": "Mundial de ajedrez",
-          "dato": "Primera partida Gukesh-Sindarov el martes 24 en Ginebra."
         }
       ]
     }
