@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Wed, 16 Dec 2026 06:49:39 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:51:13 -0300</lastBuildDate>
+    <item>
+      <title>Jueves 17 de diciembre</title>
+      <description>Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.</description>
+      <itunes:summary>Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-17</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-17.mp3" length="6088246" type="audio/mpeg"/>
+      <itunes:duration>12:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Miércoles 16 de diciembre</title>
       <description>Inflación de 1,5% en noviembre, el FMI aprueba la revisión, Estados Unidos confirma el swap, sesión clave en Diputados, Wall Street y el cierre del G20, GPT-6.3 Astra, canje en Ucrania y el tema del día: qué es un swap de monedas.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-18</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-18.mp3" length="6523550" type="audio/mpeg"/>
       <itunes:duration>13:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Martes 17 de noviembre</title>
-      <description>El riesgo país en 855 puntos y el canje de deuda atada al dólar, el balance de Nvidia y la salida a bolsa de Anthropic, la escalada en Ucrania y la cumbre de Trump con Xi y Putin.</description>
-      <itunes:summary>El riesgo país en 855 puntos y el canje de deuda atada al dólar, el balance de Nvidia y la salida a bolsa de Anthropic, la escalada en Ucrania y la cumbre de Trump con Xi y Putin.</itunes:summary>
-      <pubDate>Tue, 17 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-17</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-17.mp3" length="6803583" type="audio/mpeg"/>
-      <itunes:duration>14:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

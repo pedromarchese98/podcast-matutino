@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-17",
+    "titulo": "Jueves 17 de diciembre",
+    "descripcion": "Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.",
+    "archivo": "2026-12-17.mp3",
+    "bytes": 6088246,
+    "segundos": 761
+  },
+  {
     "fecha": "2026-12-16",
     "titulo": "Miércoles 16 de diciembre",
     "descripcion": "Inflación de 1,5% en noviembre, el FMI aprueba la revisión, Estados Unidos confirma el swap, sesión clave en Diputados, Wall Street y el cierre del G20, GPT-6.3 Astra, canje en Ucrania y el tema del día: qué es un swap de monedas.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-18.mp3",
     "bytes": 6523550,
     "segundos": 815
-  },
-  {
-    "fecha": "2026-11-17",
-    "titulo": "Martes 17 de noviembre",
-    "descripcion": "El riesgo país en 855 puntos y el canje de deuda atada al dólar, el balance de Nvidia y la salida a bolsa de Anthropic, la escalada en Ucrania y la cumbre de Trump con Xi y Putin.",
-    "archivo": "2026-11-17.mp3",
-    "bytes": 6803583,
-    "segundos": 850
   }
 ]
