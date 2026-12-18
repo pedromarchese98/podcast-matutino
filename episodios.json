@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-18",
+    "titulo": "Viernes 18 de diciembre",
+    "descripcion": "El Senado aprobó el Presupuesto, Hojarasca y el Súper RIGI; recesión técnica y superávit en noviembre; Wall Street vuela y Micron cae; el BCE sube tasas; Irán y Ucrania. Tema del día: qué es el RIGI.",
+    "archivo": "2026-12-18.mp3",
+    "bytes": 6253131,
+    "segundos": 782
+  },
+  {
     "fecha": "2026-12-17",
     "titulo": "Jueves 17 de diciembre",
     "descripcion": "Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-19.mp3",
     "bytes": 6645595,
     "segundos": 831
-  },
-  {
-    "fecha": "2026-11-18",
-    "titulo": "Miércoles 18 de noviembre",
-    "descripcion": "El canje que postergó parte de la deuda de fin de mes, el balance de Nvidia y el portazo a Jensen Huang, la salida a bolsa de Anthropic, la cumbre de Trump, Xi y Putin y la demora en la suspensión de las PASO.",
-    "archivo": "2026-11-18.mp3",
-    "bytes": 6523550,
-    "segundos": 815
   }
 ]

@@ -1,6 +1,84 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-18",
+      "tema_a_fondo": "Qué es el RIGI (régimen de incentivo para grandes inversiones) y el Súper RIGI",
+      "noticias": [
+        {
+          "tema": "Presupuesto 2027 y paro universitario",
+          "dato": "El Senado aprobó el Presupuesto 44-27-1 con cambios (universidades 9,3 billones); vuelve a Diputados, que buscaría sancionarlo el martes 22"
+        },
+        {
+          "tema": "Ley Hojarasca y Súper RIGI",
+          "dato": "Senado sancionó Hojarasca 40-27 sin cambios; aprobó el Súper RIGI (inversiones de más de US$1.000 millones) 42-28 con más compre nacional, vuelve a Diputados"
+        },
+        {
+          "tema": "Actividad económica",
+          "dato": "Indec: PBI -1,6% desestacionalizado en el tercer trimestre, segundo trimestre corregido a -1%; recesión técnica; inversión -4,1% trimestral y -11,3% interanual; consumo +0,9%"
+        },
+        {
+          "tema": "Resultado fiscal",
+          "dato": "Noviembre: superávit primario de ~$2 billones y financiero de $33.148 millones; acumulado ~1,5% del PBI primario, sobre la meta de 1,4% con el FMI"
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "17/12: riesgo país -61 a ~816 (Rava), Merval +3,6%, oficial ~1.645"
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "En el America Business Forum habló del estancamiento de Occidente, agradeció a Trump y Bessent y criticó a Lula; regresa el 18"
+        },
+        {
+          "tema": "Caída de Wall Street",
+          "dato": "17/12 fuerte rebote: S&P ~+3,2% a ~7.196, Nasdaq +4%, Dow +2%; Nvidia, Arm y AMD +10%; Micron con ingresos récord de US$63.600 millones y guía de 68.000 cae ~7% fuera de hora"
+        },
+        {
+          "tema": "Banco Central Europeo",
+          "dato": "Subió la tasa de depósito 25 puntos básicos a 2,75%, tercera suba del año por el choque energético; Lagarde reemplazada en febrero por Hernández de Cos"
+        },
+        {
+          "tema": "Petróleo",
+          "dato": "Segundo día de suba, más de 3%, por nuevos ataques a petroleros en el Golfo"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin rebotó de ~42.400 a ~46.000 (+4%); ether +10% por aclaración de la SEC sobre préstamos DeFi; salidas de ETF y miedo extremo"
+        },
+        {
+          "tema": "Modelos de IA",
+          "dato": "Google DeepMind presentó Gemini Titanium, modelo de ciberseguridad de acceso restringido que halló 140 vulnerabilidades desconocidas en Chromium"
+        },
+        {
+          "tema": "Ciencia",
+          "dato": "Science eligió la transformación de la matemática por la IA como avance del año (incluye la prueba asistida de Riemann anunciada por un matemático de Anthropic); finalistas: interfaces cerebro-computadora, relojes nucleares, hepatitis B, cáncer de páncreas, testigo de hielo"
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Irán dice que tres petroleros chocaron con minas en Ormuz y derribó un dron de EE.UU.; Araghchi: no hay negociaciones activas; Consejo de Guerra Económico"
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Kushner: Rusia aceptó tregua del 24 al 26 de diciembre; choque Trump-Zelenski por pedido de elecciones; Zelenski aceptaría elecciones con 60 días de alto el fuego"
+        },
+        {
+          "tema": "América Latina",
+          "dato": "CPI publicó órdenes de arresto contra dos jefes militares venezolanos; jueza escéptica de la inmunidad de Maduro; Brasil bajó previsión de crecimiento 2026 a 1,7%"
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Mina de Chinakuri en Bengala Occidental: al menos 33 muertos por explosión de metano, quinto día de rescate"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Además de Álvarez, Arruabarrena pidió a Matías Galarza (Talleres); oferta de US$4 millones por el 80%; sin acuerdo confirmado"
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Trofeo de Campeones River-Belgrano el sábado; Real Madrid 3-1 Real Ávila en Copa del Rey"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-17",
       "tema_a_fondo": "Cómo se hace una ley en la Argentina (cámaras, quórum, origen y revisora, insistencia, veto, sesiones extraordinarias)",
       "noticias": [
@@ -1327,60 +1405,6 @@
         {
           "tema": "Torneo Clausura",
           "dato": "Los cuartos de final empiezan el sábado 28 con River, Rosario Central, Vélez, Independiente, Instituto y Barracas Central entre los clasificados."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-26",
-      "tema_a_fondo": "Cómo funciona la banda cambiaria en la Argentina (techo, piso y actualización por inflación)",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Miércoles 25: riesgo país pico 1.134 y cierre ~1.067 (-2,3%), mayorista 1.603,50 y BNA 1.630 (récords), blue 1.710-1.730, Merval +0,4% (81.588); Dow +0,3% (50.183), S&P -0,25% (7.183), Nasdaq -0,6% (23.586), Nvidia -3,9%; Brent 91,40 el martes y ~95-96 en Asia el jueves."
-        },
-        {
-          "tema": "Intervención cambiaria del Gobierno",
-          "dato": "Según estimaciones privadas, ~US$2.000 millones en coberturas vía dólar linked y futuros; el BCRA no intervino el 25 y las reservas quedaron en US$48.748 millones."
-        },
-        {
-          "tema": "Informe de Santilli en el Senado",
-          "dato": "Primer informe de gestión con más de 1.200 respuestas; dijo que la inflación anual bajó de 211% a 30% y la pobreza de 57% a 32%; cruces con el peronismo."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "Diputados lo debate el jueves 26 desde el mediodía."
-        },
-        {
-          "tema": "Suspensión de las PASO",
-          "dato": "El Senado la trata el jueves 26; necesita 37 votos."
-        },
-        {
-          "tema": "Nuevos aranceles de Trump",
-          "dato": "Propuesta de aranceles a 14 economías: hasta 20%, UE 15% (hasta 25%), China hasta 40% si falla la tregua; requieren ~dos meses de consultas; México excluido por ahora."
-        },
-        {
-          "tema": "PBI e inflación de Estados Unidos",
-          "dato": "PBI del tercer trimestre revisado a 4,3% anualizado (máximo en tres años); PCE de octubre 3,8% anual, igual al máximo de tres años."
-        },
-        {
-          "tema": "Petróleo y Ormuz",
-          "dato": "Brent +2,3% a 91,40 tras versiones iraníes de petroleros incendiados por minas; en Asia el jueves saltó a ~95-96 por nuevas explosiones y un ataque hutí a la refinería saudita de Ras Tanura."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Cayó ~3,9% el miércoles tras llegar a perder más de 9%."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "La UKMTO registró 20 avisos de incidentes del 1 al 22 de noviembre, 17 ataques; España condenó la pena de 74 latigazos a la cantante Parastoo Ahmadi."
-        },
-        {
-          "tema": "Día contra la violencia hacia la mujer",
-          "dato": "Marchas y actos en América Latina y Europa el 25 de noviembre."
-        },
-        {
-          "tema": "Protestas por costo de vida en Europa",
-          "dato": "Ministros de vivienda de la UE se reunieron en Irlanda por la crisis habitacional."
         }
       ]
     }

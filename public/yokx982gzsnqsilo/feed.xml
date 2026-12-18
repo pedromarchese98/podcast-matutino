@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Thu, 17 Dec 2026 06:51:13 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:50:10 -0300</lastBuildDate>
+    <item>
+      <title>Viernes 18 de diciembre</title>
+      <description>El Senado aprobó el Presupuesto, Hojarasca y el Súper RIGI; recesión técnica y superávit en noviembre; Wall Street vuela y Micron cae; el BCE sube tasas; Irán y Ucrania. Tema del día: qué es el RIGI.</description>
+      <itunes:summary>El Senado aprobó el Presupuesto, Hojarasca y el Súper RIGI; recesión técnica y superávit en noviembre; Wall Street vuela y Micron cae; el BCE sube tasas; Irán y Ucrania. Tema del día: qué es el RIGI.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-18</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-18.mp3" length="6253131" type="audio/mpeg"/>
+      <itunes:duration>13:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jueves 17 de diciembre</title>
       <description>Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-19</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-19.mp3" length="6645595" type="audio/mpeg"/>
       <itunes:duration>13:51</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Miércoles 18 de noviembre</title>
-      <description>El canje que postergó parte de la deuda de fin de mes, el balance de Nvidia y el portazo a Jensen Huang, la salida a bolsa de Anthropic, la cumbre de Trump, Xi y Putin y la demora en la suspensión de las PASO.</description>
-      <itunes:summary>El canje que postergó parte de la deuda de fin de mes, el balance de Nvidia y el portazo a Jensen Huang, la salida a bolsa de Anthropic, la cumbre de Trump, Xi y Putin y la demora en la suspensión de las PASO.</itunes:summary>
-      <pubDate>Wed, 18 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-18</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-18.mp3" length="6523550" type="audio/mpeg"/>
-      <itunes:duration>13:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
