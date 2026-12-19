@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Fri, 18 Dec 2026 06:50:10 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:49:54 -0300</lastBuildDate>
+    <item>
+      <title>Sábado 19 de diciembre</title>
+      <description>Riesgo país en 805 y reservas en máximos desde 2019; detalles del paro de la CGT; Wall Street cierra una semana en alza; Berlín pide libre navegación en Ormuz; ataque al puente de Crimea; Trofeo de Campeones. Tema del día: qué es la fusión nuclear.</description>
+      <itunes:summary>Riesgo país en 805 y reservas en máximos desde 2019; detalles del paro de la CGT; Wall Street cierra una semana en alza; Berlín pide libre navegación en Ormuz; ataque al puente de Crimea; Trofeo de Campeones. Tema del día: qué es la fusión nuclear.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-19</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-19.mp3" length="5969337" type="audio/mpeg"/>
+      <itunes:duration>12:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Viernes 18 de diciembre</title>
       <description>El Senado aprobó el Presupuesto, Hojarasca y el Súper RIGI; recesión técnica y superávit en noviembre; Wall Street vuela y Micron cae; el BCE sube tasas; Irán y Ucrania. Tema del día: qué es el RIGI.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-20</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-20.mp3" length="5599861" type="audio/mpeg"/>
       <itunes:duration>11:40</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jueves 19 de noviembre</title>
-      <description>Ántropic sale a bolsa a 83 dólares, las minutas de la Fed anticipan más subas, el petróleo supera a la soja como primera exportación, el dictamen para suspender las PASO y la cumbre de Trump, Xi y Putin.</description>
-      <itunes:summary>Ántropic sale a bolsa a 83 dólares, las minutas de la Fed anticipan más subas, el petróleo supera a la soja como primera exportación, el dictamen para suspender las PASO y la cumbre de Trump, Xi y Putin.</itunes:summary>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-19</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-19.mp3" length="6645595" type="audio/mpeg"/>
-      <itunes:duration>13:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

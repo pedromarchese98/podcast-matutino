@@ -1,6 +1,72 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-19",
+      "tema_a_fondo": "Qué es la fusión nuclear (tokamak, láseres, factor Q, NIF 2022, ITER, HH70)",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Viernes 18: riesgo país 805 (-11, mínimo intradiario 788, cuarta baja seguida), Merval +2,3% (~93.080), BNA 1.650, blue 1.690, CCL ~1.750"
+        },
+        {
+          "tema": "Reservas del Banco Central",
+          "dato": "Reservas brutas US$51.822 millones, máximo desde septiembre de 2019; compras del año superan US$17.000 millones; desembolso del FMI de ~US$900 millones; +9% en diciembre"
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Dijo que la economía continúa creciendo pese a la recesión técnica y citó mayorista 0% en noviembre; cadena nacional el martes 22 a las 20.30 con balance de gestión"
+        },
+        {
+          "tema": "Paro de la CGT",
+          "dato": "Lunes 21 de 10 a 14; UTA no adhiere (colectivos funcionan); aéreos paralizados; protestas en accesos y rutas; bancos con asambleas; servicios esenciales al 75%"
+        },
+        {
+          "tema": "Caída de Wall Street",
+          "dato": "Viernes 18: tercera suba, S&P +1,5% a 7.301, Nasdaq +1,9%, Dow +1,2%; S&P +3% semanal; Micron -6% pese al balance récord"
+        },
+        {
+          "tema": "Tasas en Estados Unidos",
+          "dato": "Bono a diez años 4,98%, cerca del 5%; mercado espera dos subas de la Fed en 2027; PCE la semana próxima"
+        },
+        {
+          "tema": "América Latina",
+          "dato": "Cepal: Chile única gran economía en contracción (-0,5%), Brasil se desacelera, México ~1,9%; renunció el ministro de Trabajo chileno Tomás Rau"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Chainalysis: robos récord de US$10.000 millones en 2026, ~8.000 atribuidos a Corea del Norte; bitcoin suaviza plan poscuántico (sin bloqueo forzado); Block pagará US$964 millones al DOJ; miedo extremo 16 días seguidos"
+        },
+        {
+          "tema": "Ciencia",
+          "dato": "Energy Singularity: el tokamak HH70 sostuvo plasma 19.835 segundos (~5,5 h), récord sobre TRIAM-1M de 2003, sin temperatura revelada"
+        },
+        {
+          "tema": "Salud",
+          "dato": "Ensayo temprano de terapia dirigida para cáncer de pulmón HER2 mutado; estudio respalda controles de colon desde los 45"
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "En Berlín, cancilleres de Alemania, Francia, Italia, Reino Unido, Arabia Saudita, Egipto, Pakistán y Turquía pidieron libre navegación en Ormuz y Bab el Mandeb y condenaron a los hutíes"
+        },
+        {
+          "tema": "Negociaciones por Ucrania",
+          "dato": "Drones ucranianos atacaron el puente de Crimea y suspendieron trenes unas horas; Zelenski pidió extender la tregua y propuso negociar en Abu Dabi después de las fiestas"
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Defensa de Bolsonaro pidió revisar la condena de 27 años; Venezuela habla de entendimiento político tras indulto a ~1.200; México: denuncias contra migrantes +51%"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Galarza aceptó condiciones, falta acuerdo con Talleres; Álvarez trabado (Boca ofrece algo más de 3 millones, Argentinos pide ~6); buscan cinco refuerzos, Tiago Palacios en la lista"
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "Trofeo de Campeones River-Belgrano hoy 19.30 en el Kempes"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-18",
       "tema_a_fondo": "Qué es el RIGI (régimen de incentivo para grandes inversiones) y el Súper RIGI",
       "noticias": [
@@ -1343,68 +1409,6 @@
         {
           "tema": "Torneo Clausura",
           "dato": "Los cuartos de final arrancan el sábado 28."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-27",
-      "tema_a_fondo": "Cómo se arma y se aprueba el Presupuesto nacional y qué pasa cuando el Congreso cambia partidas",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Jueves 26 (Wall Street cerrado): BNA 1.625 (-5), blue 1.700 (-10, corta racha alcista), Merval +3,3% (84.357), riesgo país 1.067 sin operaciones en Nueva York; Brent llegó a superar US$95."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "Diputados lo aprobó en general 136-111-3 tras más de 17 horas; la oposición impuso $11 billones para universidades y se rechazó el capítulo de ciencia (INTI, INTA); también se sancionó el traspaso de competencias judiciales a CABA; pasa al Senado."
-        },
-        {
-          "tema": "Suspensión de las PASO",
-          "dato": "El Senado la aprobó en general 43-29 junto con Ficha Limpia; pasa a Diputados."
-        },
-        {
-          "tema": "Viaje de Milei a Paraguay",
-          "dato": "Milei fue recibido en Asunción por Santiago Peña."
-        },
-        {
-          "tema": "Banco Central Europeo",
-          "dato": "Pablo Hernández de Cos será el próximo presidente del BCE en reemplazo de Lagarde; cumbre de líderes por el presupuesto de la UE."
-        },
-        {
-          "tema": "Ley Quantum europea",
-          "dato": "La Comisión Europea propuso movilizar al menos 50.000 millones de euros en IA y computación cuántica."
-        },
-        {
-          "tema": "Petróleo y Ormuz",
-          "dato": "Ataque hutí a Ras Tanura (550.000 barriles diarios): columna de humo visible desde el espacio, Arabia Saudita dice haber derribado cuatro drones y se suspendió la carga en la terminal según CNN; hutíes también apuntaron a Riad."
-        },
-        {
-          "tema": "Qubit de Majorana",
-          "dato": "Según Infobae, QuTech (Delft) logró controlar un qubit basado en modos de Majorana, publicado en Nature; promete qubits más estables, aún en laboratorio."
-        },
-        {
-          "tema": "Satélites de SpaceX para centros de datos de IA",
-          "dato": "Según AP, EE.UU. autorizó a SpaceX a desplegar hasta un millón de satélites como centros de datos de IA; desafíos de refrigeración, costos y basura espacial."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Ataque con drones en Járkov dejó dos muertos; crecen los civiles amputados por bombardeos rusos."
-        },
-        {
-          "tema": "Aniversario del incendio en Hong Kong",
-          "dato": "Un año del incendio de Wang Fuk Court con 168 muertos, conmemorado con fuerte despliegue policial."
-        },
-        {
-          "tema": "Elecciones en España y ley de nietos",
-          "dato": "Terminó la votación de españoles en el exterior; elecciones el domingo 29, el mismo día que las locales en Ecuador."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Campeón de la Sudamericana (2-0 a Atlético Mineiro, 21/11); ganó 2-0 a Independiente Rivadavia (Paredes de penal con VAR y Merentiel) y enfrentará a Gimnasia en cuartos; lesiones de Delgado y Alarcón según Infobae; final de Copa Argentina con Platense el 2/12 a las 20 en Santiago del Estero."
-        },
-        {
-          "tema": "Torneo Clausura",
-          "dato": "Los cuartos de final empiezan el sábado 28 con River, Rosario Central, Vélez, Independiente, Instituto y Barracas Central entre los clasificados."
         }
       ]
     }
