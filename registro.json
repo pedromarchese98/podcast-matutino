@@ -1,6 +1,64 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-20",
+      "tema_a_fondo": "La crisis de 2001: convertibilidad, corralito, caída de De la Rúa, default y pesificación",
+      "noticias": [
+        {
+          "tema": "Desempleo",
+          "dato": "Indec: desocupación 8,3% en el tercer trimestre (7,9% el anterior, 6,6% un año atrás), máximo desde 2021, ~1,84 millones; mujeres jóvenes 17,5%; tasa de empleo 44,6%"
+        },
+        {
+          "tema": "Aniversario de 2001",
+          "dato": "Marcha a Plaza de Mayo a 25 años del 19 y 20 de diciembre, recordando a las 39 víctimas"
+        },
+        {
+          "tema": "Reforma electoral y PASO",
+          "dato": "Según La Nación, Kicillof mantendría las PASO bonaerenses y unificaría el calendario con la Nación"
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Semana con paro de la CGT el lunes, Presupuesto en Diputados y cadena nacional el martes"
+        },
+        {
+          "tema": "Banco de Japón",
+          "dato": "Subió la tasa a 1,5% (máximo desde 1995), tercera suba del año (primera vez desde 1989), votación 7 a 2, seguirá subiendo"
+        },
+        {
+          "tema": "China",
+          "dato": "Producción industrial +4,6% en noviembre; economía dependiente de exportaciones, poco apetito por estímulo al consumo"
+        },
+        {
+          "tema": "Espacio",
+          "dato": "Starship vuelo 16 programado para el 20/12 con intento de doble captura (booster a los ~6,5 minutos, nave ~22 horas después); Falcon 9 lanzó 24 satélites Amazon Leo"
+        },
+        {
+          "tema": "Ciencia",
+          "dato": "Nature: molécula natural redujo ingesta y grasa en ratones obesos sin náuseas; herramientas de piedra en Arabia de hace ~100.000 años"
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Guardia Revolucionaria dice que otros dos petroleros chocaron con minas (Musandam y este de Ormuz); AFP no halló casos documentados de minas en ~200 ataques"
+        },
+        {
+          "tema": "Gobierno de Israel",
+          "dato": "Bombardeos en Gaza pese al alto el fuego, al menos 10 muertos según hospitales; protestas pro Netanyahu contra el gobierno de Eisenkot"
+        },
+        {
+          "tema": "Actualidad internacional",
+          "dato": "Trump con Lee Jae-myung: tropas en Corea atadas al déficit comercial; planea ver a Kim en 2027; Senado anuló veto a ley de archivos Epstein 98-1 según varios medios; Rusia reivindica a Stalin y Dzerzhinski; Guinea elige Senado; PP y Vox negocian; funeral de Van Gogh reconstruido"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Galarza trabado: Talleres (60% del pase) exige resolver deuda por Pavón y Boca no acepta; ofertas de Brasil y México"
+        },
+        {
+          "tema": "Torneo Clausura",
+          "dato": "River goleó 4-0 a Belgrano y ganó el Trofeo de Campeones (Driussi, Almada, Montiel, Correa)"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-19",
       "tema_a_fondo": "Qué es la fusión nuclear (tokamak, láseres, factor Q, NIF 2022, ITER, HH70)",
       "noticias": [
@@ -1355,60 +1413,6 @@
         {
           "tema": "Torneo Clausura",
           "dato": "River le ganó 1-0 a Instituto (Montiel, dos penales errados) e Independiente eliminó a Vélez por penales 3-1; se cruzan en semifinales."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-28",
-      "tema_a_fondo": "Qué significa ser un país libre de sarampión y cómo se pierde ese estatus",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Viernes 27: riesgo país 960 (-107, -10%), mayorista 1.605, CCL 1.767, blue algo debajo de 1.700, Merval casi sin cambios en pesos (+2,6% en dólares), ADRs hasta +5%; Dow +1,2% (50.781), S&P +1,6% (7.298), Nasdaq +2,3% (24.130); petróleo -1,5%."
-        },
-        {
-          "tema": "Salto del riesgo país",
-          "dato": "Cayó por el rally de Brasil tras aprobarse el ajuste de Lula (Diputados 352-128) y por los avances legislativos del Presupuesto y las PASO; sigue más de 200 puntos arriba de fines de octubre."
-        },
-        {
-          "tema": "Cumbre de la Unión Europea",
-          "dato": "Segunda jornada en Bruselas con presupuesto, financiamiento a Ucrania y renovación del BCE; la bolsa española subió más de 1,7% antes de las elecciones."
-        },
-        {
-          "tema": "Sensor de glucosa inyectable",
-          "dato": "Texas A&M halló un ingrediente más barato para un componente de un sensor de glucosa inyectable experimental; aún prueba de concepto."
-        },
-        {
-          "tema": "Elecciones en Taiwán",
-          "dato": "Elecciones locales del sábado 28 entre el PDP y el Kuomintang."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "A nueve meses del ataque a una escuela en Minab (157 muertos, 120 chicos), los familiares reclaman justicia."
-        },
-        {
-          "tema": "Cumbre de los Balcanes",
-          "dato": "Líderes de los Balcanes Occidentales se reunieron en Ohrid."
-        },
-        {
-          "tema": "Sarampión",
-          "dato": "La OMS publicó nuevos datos; la OPS ya había retirado el estatus de libres de sarampión a EE.UU., México y Bolivia (Canadá lo perdió en 2025)."
-        },
-        {
-          "tema": "Juicio a líder de secta en Kenia",
-          "dato": "Un tribunal keniano emitió su fallo contra el líder de una secta cristiana."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Recibe a Gimnasia el domingo 29 a las 20:30 por cuartos (árbitro Darío Herrera); estudios descartaron lesión de rodilla en Delgado, Alarcón con problema en el aductor; ninguno jugaría y volvería Ascacibar."
-        },
-        {
-          "tema": "Final de la Copa Libertadores",
-          "dato": "Estudiantes vs Palmeiras el sábado 28 en el Centenario de Montevideo, a partido único; sexta final del Pincha, que ganó cuatro."
-        },
-        {
-          "tema": "Torneo Clausura",
-          "dato": "Los cuartos de final arrancan el sábado 28."
         }
       ]
     }

@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-20",
+    "titulo": "Domingo 20 de diciembre",
+    "descripcion": "La desocupación sube a 8,3%; el Banco de Japón lleva la tasa a 1,5%; Starship intenta la doble captura; nuevos incidentes en Ormuz; River gana el Trofeo de Campeones. Tema del día: la crisis de 2001, a 25 años.",
+    "archivo": "2026-12-20.mp3",
+    "bytes": 5857324,
+    "segundos": 732
+  },
+  {
     "fecha": "2026-12-19",
     "titulo": "Sábado 19 de diciembre",
     "descripcion": "Riesgo país en 805 y reservas en máximos desde 2019; detalles del paro de la CGT; Wall Street cierra una semana en alza; Berlín pide libre navegación en Ormuz; ataque al puente de Crimea; Trofeo de Campeones. Tema del día: qué es la fusión nuclear.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-21.mp3",
     "bytes": 5546780,
     "segundos": 693
-  },
-  {
-    "fecha": "2026-11-20",
-    "titulo": "Viernes 20 de noviembre",
-    "descripcion": "El salto del riesgo país a 931 puntos y las compras mínimas del Banco Central, el debut de Anthropic en la bolsa en un mal día para Wall Street, la declaración de Trump, Xi y Putin y la respuesta europea en Berlín.",
-    "archivo": "2026-11-20.mp3",
-    "bytes": 5599861,
-    "segundos": 700
   }
 ]
