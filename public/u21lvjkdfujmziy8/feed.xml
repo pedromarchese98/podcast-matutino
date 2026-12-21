@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Análisis de acciones</title>
+    <link>https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/</link>
+    <atom:link href="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es-ar</language>
+    <description>Un episodio por día con el análisis fundamental de una empresa del S&amp;P 500, de la de mayor capitalización hacia abajo: historia, management, negocio, números, asignación del capital y perspectivas.</description>
+    <itunes:author>Podcast matutino</itunes:author>
+    <itunes:image href="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/portada.png"/>
+    <image><url>https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/portada.png</url><title>Análisis de acciones</title><link>https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/</link></image>
+    <itunes:category text="Education"/>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <lastBuildDate>Mon, 21 Dec 2026 11:54:15 -0300</lastBuildDate>
+    <item>
+      <title>1. Apple (AAPL)</title>
+      <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
+      <itunes:summary>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 11:54:15 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-01</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/01.mp3" length="5808004" type="audio/mpeg"/>
+      <itunes:duration>12:06</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
