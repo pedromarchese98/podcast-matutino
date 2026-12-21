@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sun, 20 Dec 2026 06:50:26 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:49:28 -0300</lastBuildDate>
+    <item>
+      <title>Lunes 21 de diciembre</title>
+      <description>Paro parcial de la CGT y cronograma del subte; Diputados y cadena nacional el martes; OpenAI y la conjetura de Birch y Swinnerton-Dyer; Starship reprograma su lanzamiento; ataque hutí a un puerto saudí. Tema del día: cómo funcionan los cohetes reutilizables.</description>
+      <itunes:summary>Paro parcial de la CGT y cronograma del subte; Diputados y cadena nacional el martes; OpenAI y la conjetura de Birch y Swinnerton-Dyer; Starship reprograma su lanzamiento; ataque hutí a un puerto saudí. Tema del día: cómo funcionan los cohetes reutilizables.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-21</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-21.mp3" length="5844576" type="audio/mpeg"/>
+      <itunes:duration>12:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Domingo 20 de diciembre</title>
       <description>La desocupación sube a 8,3%; el Banco de Japón lleva la tasa a 1,5%; Starship intenta la doble captura; nuevos incidentes en Ormuz; River gana el Trofeo de Campeones. Tema del día: la crisis de 2001, a 25 años.</description>
@@ -301,16 +311,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-11-22</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-22.mp3" length="4988386" type="audio/mpeg"/>
       <itunes:duration>10:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sábado 21 de noviembre</title>
-      <description>El riesgo país supera los 1.000 puntos, Wall Street entra en corrección con el derrumbe de Nvidia, Tesla llega a la Argentina, el mayor ataque ruso sobre Ucrania tras la cumbre y el fallo de la CIJ por el genocidio rohinyá.</description>
-      <itunes:summary>El riesgo país supera los 1.000 puntos, Wall Street entra en corrección con el derrumbe de Nvidia, Tesla llega a la Argentina, el mayor ataque ruso sobre Ucrania tras la cumbre y el fallo de la CIJ por el genocidio rohinyá.</itunes:summary>
-      <pubDate>Sat, 21 Nov 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-11-21</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-11-21.mp3" length="5546780" type="audio/mpeg"/>
-      <itunes:duration>11:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

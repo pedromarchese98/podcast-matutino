@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-21",
+    "titulo": "Lunes 21 de diciembre",
+    "descripcion": "Paro parcial de la CGT y cronograma del subte; Diputados y cadena nacional el martes; OpenAI y la conjetura de Birch y Swinnerton-Dyer; Starship reprograma su lanzamiento; ataque hutí a un puerto saudí. Tema del día: cómo funcionan los cohetes reutilizables.",
+    "archivo": "2026-12-21.mp3",
+    "bytes": 5844576,
+    "segundos": 731
+  },
+  {
     "fecha": "2026-12-20",
     "titulo": "Domingo 20 de diciembre",
     "descripcion": "La desocupación sube a 8,3%; el Banco de Japón lleva la tasa a 1,5%; Starship intenta la doble captura; nuevos incidentes en Ormuz; River gana el Trofeo de Campeones. Tema del día: la crisis de 2001, a 25 años.",
@@ -230,13 +238,5 @@
     "archivo": "2026-11-22.mp3",
     "bytes": 4988386,
     "segundos": 624
-  },
-  {
-    "fecha": "2026-11-21",
-    "titulo": "Sábado 21 de noviembre",
-    "descripcion": "El riesgo país supera los 1.000 puntos, Wall Street entra en corrección con el derrumbe de Nvidia, Tesla llega a la Argentina, el mayor ataque ruso sobre Ucrania tras la cumbre y el fallo de la CIJ por el genocidio rohinyá.",
-    "archivo": "2026-11-21.mp3",
-    "bytes": 5546780,
-    "segundos": 693
   }
 ]
