@@ -1,5 +1,6 @@
 {
   "modelo": "vits-piper-es_AR-daniela-high/es_AR-daniela-high.onnx",
+  "copia": "voz/daniela.tar.bz2.parte-",
   "descarga": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_AR-daniela-high.tar.bz2",
   "sha256": "a9606e518795605fedc1d424154ddde1550eeee9df97786cb3efba3dabe971e7",
   "paquetes": [

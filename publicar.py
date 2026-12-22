@@ -10,12 +10,16 @@ El archivo de --registro tiene la forma:
   {"tema_a_fondo": "...", "noticias": [{"tema": "...", "dato": "..."}]}
 y se acumula en registro.json (últimos 21 días) para no repetir noticias.
 
+Los episodios de más de `dias_episodios` días (config.json) se borran solos al publicar.
+Para borrar los vencidos sin publicar nada: python3 publicar.py --limpiar
+
 Después hay que hacer commit y push; Vercel publica solo.
 """
 import argparse
 import json
 import shutil
 import subprocess
+import sys
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -103,7 +107,25 @@ def generar_feed(episodios: list) -> str:
 """
 
 
+def borrar_vencidos(episodios: list, hoy: str) -> list:
+    """Borra los MP3 con más de `dias_episodios` días y devuelve los episodios que quedan."""
+    limite = (datetime.strptime(hoy, "%Y-%m-%d") - timedelta(days=CONFIG["dias_episodios"])).strftime("%Y-%m-%d")
+    for e in episodios:
+        if e["fecha"] < limite:
+            (EPISODIOS_DIR / e["archivo"]).unlink(missing_ok=True)
+    return [e for e in episodios if e["fecha"] >= limite]
+
+
+def guardar(episodios: list) -> None:
+    INDICE.write_text(json.dumps(episodios, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (SITIO / "feed.xml").write_text(generar_feed(episodios), encoding="utf-8")
+    print(f"OK: {len(episodios)} episodios. Feed: {BASE}/feed.xml")
+
+
 def main() -> None:
+    if sys.argv[1:] == ["--limpiar"]:
+        guardar(borrar_vencidos(cargar(), datetime.now(ARG).strftime("%Y-%m-%d")))
+        return
     p = argparse.ArgumentParser()
     p.add_argument("--mp3", required=True)
     p.add_argument("--fecha", required=True, help="AAAA-MM-DD")
@@ -131,17 +153,12 @@ def main() -> None:
     })
     episodios.sort(key=lambda e: e["fecha"], reverse=True)
 
-    # Se conservan solo los episodios más recientes.
-    for viejo in episodios[CONFIG["max_episodios"]:]:
-        (EPISODIOS_DIR / viejo["archivo"]).unlink(missing_ok=True)
-    episodios = episodios[:CONFIG["max_episodios"]]
+    episodios = borrar_vencidos(episodios, max(a.fecha, datetime.now(ARG).strftime("%Y-%m-%d")))
 
     if a.registro:
         actualizar_registro(a.fecha, a.registro)
 
-    INDICE.write_text(json.dumps(episodios, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (SITIO / "feed.xml").write_text(generar_feed(episodios), encoding="utf-8")
-    print(f"OK: {len(episodios)} episodios. Feed: {BASE}/feed.xml")
+    guardar(episodios)
 
 
 if __name__ == "__main__":

@@ -38,4 +38,4 @@ La lee quien escriba el guion, sea cual sea el modelo o la persona.
 ## Cambiar cómo suena
 
 Todo está en `voz.json`: velocidad (más alto es más lento), expresividad, pausas en segundos y volumen.
-Si cambia la voz, hay que actualizar `modelo`, `descarga` y `sha256`.
+Si cambia la voz, hay que actualizar `modelo`, `copia`, `descarga` y `sha256`.

@@ -9,7 +9,12 @@ dato() { python3 -c "import json,sys; v=json.load(open('$raiz/voz.json'))[sys.ar
 mapfile -t paquetes < <(dato paquetes)
 modelo="$(dato modelo)"
 { pip install -q "${paquetes[@]}" || pip install -q --break-system-packages "${paquetes[@]}"; } >&2
-[ -f "$modelo" ] || curl -fsSL --retry 3 "$(dato descarga)" | tar xj
+# Primero la copia guardada en el repositorio; si no está, el sitio original.
+if [ ! -f "$modelo" ]; then
+  copia="$raiz/$(dato copia)"
+  if compgen -G "$copia*" >/dev/null; then cat "$copia"* | tar xj
+  else curl -fsSL --retry 3 "$(dato descarga)" | tar xj; fi
+fi
 echo "$(dato sha256)  $modelo" | sha256sum -c --quiet - >&2
 command -v ffmpeg >/dev/null || { echo "Falta ffmpeg" >&2; exit 1; }
 echo "$PWD/$modelo"
