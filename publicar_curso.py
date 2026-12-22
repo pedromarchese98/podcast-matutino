@@ -79,7 +79,27 @@ def main() -> None:
     p.add_argument("--mp3", required=True)
     p.add_argument("--titulo", required=True)
     p.add_argument("--descripcion", required=True)
+    p.add_argument("--ticker", help="solo para series de empresas: anota la empresa como ya analizada")
+    p.add_argument("--empresa")
+    p.add_argument("--capitalizacion", default="")
     a = p.parse_args()
+
+    if a.ticker:
+        cubiertas_json = RAIZ / "cursos" / f"{a.curso}-cubiertas.json"
+        cubiertas = json.loads(cubiertas_json.read_text(encoding="utf-8")) if cubiertas_json.exists() else []
+        previa = next((c for c in cubiertas if c["numero"] == a.numero), None)
+        cubiertas = [c for c in cubiertas if c["numero"] != a.numero]
+        repetida = next((c for c in cubiertas if c["ticker"].upper() == a.ticker.upper()), None)
+        if repetida:
+            raise SystemExit(f'{a.ticker} ya se analizó en el episodio {repetida["numero"]}: elegí otra empresa.')
+        cubiertas.append({
+            "numero": a.numero,
+            "ticker": a.ticker.upper(),
+            "empresa": a.empresa or a.titulo,
+            "fecha": previa["fecha"] if previa else datetime.now(ARG).strftime("%Y-%m-%d"),
+            "capitalizacion": a.capitalizacion or (previa or {}).get("capitalizacion", ""),
+        })
+        cubiertas.sort(key=lambda c: c["numero"])
 
     config = json.loads((RAIZ / "cursos" / f"{a.curso}.json").read_text(encoding="utf-8"))
     config["curso"] = a.curso
@@ -111,6 +131,8 @@ def main() -> None:
 
     indice.write_text(json.dumps(episodios, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (sitio / "feed.xml").write_text(generar_feed(config, base, episodios), encoding="utf-8")
+    if a.ticker:
+        cubiertas_json.write_text(json.dumps(cubiertas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"OK: {len(episodios)} episodios. Feed: {base}/feed.xml")
 
 

@@ -1,0 +1,25 @@
+{
+  "modelo": "vits-piper-es_AR-daniela-high/es_AR-daniela-high.onnx",
+  "descarga": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-es_AR-daniela-high.tar.bz2",
+  "sha256": "a9606e518795605fedc1d424154ddde1550eeee9df97786cb3efba3dabe971e7",
+  "paquetes": [
+    "piper-tts==1.9.2",
+    "onnx"
+  ],
+  "velocidad": 1.08,
+  "expresividad": 0.667,
+  "variacion_de_ritmo": 0.8,
+  "pausa_coma": [
+    0.12,
+    0.26
+  ],
+  "pausa_punto_y_coma": 0.34,
+  "pausa_oracion": [
+    0.34,
+    0.55
+  ],
+  "pausa_parrafo": 0.8,
+  "pausa_antes_de_seccion": 1.2,
+  "pausa_despues_de_titulo": 0.65,
+  "volumen_lufs": -16
+}
