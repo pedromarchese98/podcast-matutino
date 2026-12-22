@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Mon, 21 Dec 2026 23:57:25 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:50:00 -0300</lastBuildDate>
+    <item>
+      <title>Martes 22 de diciembre</title>
+      <description>El swap con China para pagar deuda, el Congreso con el acuerdo con Estados Unidos y el Presupuesto, la ley de chips, Starship atrapa su propulsor y, a fondo, cómo funcionan las obras sociales.</description>
+      <itunes:summary>El swap con China para pagar deuda, el Congreso con el acuerdo con Estados Unidos y el Presupuesto, la ley de chips, Starship atrapa su propulsor y, a fondo, cómo funcionan las obras sociales.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-22</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-22.mp3" length="6551972" type="audio/mpeg"/>
+      <itunes:duration>13:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lunes 21 de diciembre</title>
       <description>Paro parcial de la CGT y cronograma del subte; Diputados y cadena nacional el martes; OpenAI y la conjetura de Birch y Swinnerton-Dyer; Starship reprograma su lanzamiento; ataque hutí a un puerto saudí. Tema del día: cómo funcionan los cohetes reutilizables.</description>
@@ -151,16 +161,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-12-08</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-08.mp3" length="5859831" type="audio/mpeg"/>
       <itunes:duration>12:12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Lunes 7 de diciembre</title>
-      <description>Boca eliminado por Central, Nvidia admite fallas en sus controles internos, rebote del bitcoin, nuevo gobierno sin Netanyahu en Israel, y el tema del día: cómo se forma un gobierno en Israel.</description>
-      <itunes:summary>Boca eliminado por Central, Nvidia admite fallas en sus controles internos, rebote del bitcoin, nuevo gobierno sin Netanyahu en Israel, y el tema del día: cómo se forma un gobierno en Israel.</itunes:summary>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-12-07</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-07.mp3" length="6013222" type="audio/mpeg"/>
-      <itunes:duration>12:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
