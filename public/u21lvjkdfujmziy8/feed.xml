@@ -13,7 +13,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Mon, 21 Dec 2026 11:54:15 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:13:15 -0300</lastBuildDate>
     <item>
       <title>1. Apple (AAPL)</title>
       <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
@@ -23,6 +23,18 @@
       <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/01.mp3" length="5808004" type="audio/mpeg"/>
       <itunes:duration>12:06</itunes:duration>
       <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2. Alphabet (GOOGL)</title>
+      <description>La dueña de Google: del garaje a la nube que se duplica, la inversión récord en centros de datos que dejó el flujo de caja en negativo, las dudas sobre el buscador y qué dicen los analistas.</description>
+      <itunes:summary>La dueña de Google: del garaje a la nube que se duplica, la inversión récord en centros de datos que dejó el flujo de caja en negativo, las dudas sobre el buscador y qué dicen los analistas.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 06:13:15 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-02</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/02.mp3" length="6167031" type="audio/mpeg"/>
+      <itunes:duration>12:51</itunes:duration>
+      <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
