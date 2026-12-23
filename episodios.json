@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-23",
+    "titulo": "Miércoles 23 de diciembre",
+    "descripcion": "Presupuesto y Súper RIGI son ley, el Senado traba el acuerdo con Estados Unidos, condenas por la muerte de Maradona y Starship recuperado entero. Tema del día: quién les pone nota a los países y a las empresas.",
+    "archivo": "2026-12-23.mp3",
+    "bytes": 6449990,
+    "segundos": 806
+  },
+  {
     "fecha": "2026-12-22",
     "titulo": "Martes 22 de diciembre",
     "descripcion": "El swap con China para pagar deuda, el Congreso con el acuerdo con Estados Unidos y el Presupuesto, la ley de chips, Starship atrapa su propulsor y, a fondo, cómo funcionan las obras sociales.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-09.mp3",
     "bytes": 6517490,
     "segundos": 815
-  },
-  {
-    "fecha": "2026-12-08",
-    "titulo": "Martes 8 de diciembre",
-    "descripcion": "Arranca la reunión de la Fed, caen Nvidia y Tesla tras el fin de la fusión con SpaceX, primeras imágenes del telescopio Roman, el voto de confianza en Israel, el mercado de pases de Boca, y el tema del día: cómo decide la Reserva Federal.",
-    "archivo": "2026-12-08.mp3",
-    "bytes": 5859831,
-    "segundos": 732
   }
 ]

@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Tue, 22 Dec 2026 06:50:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:49:47 -0300</lastBuildDate>
+    <item>
+      <title>Miércoles 23 de diciembre</title>
+      <description>Presupuesto y Súper RIGI son ley, el Senado traba el acuerdo con Estados Unidos, condenas por la muerte de Maradona y Starship recuperado entero. Tema del día: quién les pone nota a los países y a las empresas.</description>
+      <itunes:summary>Presupuesto y Súper RIGI son ley, el Senado traba el acuerdo con Estados Unidos, condenas por la muerte de Maradona y Starship recuperado entero. Tema del día: quién les pone nota a los países y a las empresas.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-23</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-23.mp3" length="6449990" type="audio/mpeg"/>
+      <itunes:duration>13:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Martes 22 de diciembre</title>
       <description>El swap con China para pagar deuda, el Congreso con el acuerdo con Estados Unidos y el Presupuesto, la ley de chips, Starship atrapa su propulsor y, a fondo, cómo funcionan las obras sociales.</description>
@@ -151,16 +161,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-12-09</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-09.mp3" length="6517490" type="audio/mpeg"/>
       <itunes:duration>13:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Martes 8 de diciembre</title>
-      <description>Arranca la reunión de la Fed, caen Nvidia y Tesla tras el fin de la fusión con SpaceX, primeras imágenes del telescopio Roman, el voto de confianza en Israel, el mercado de pases de Boca, y el tema del día: cómo decide la Reserva Federal.</description>
-      <itunes:summary>Arranca la reunión de la Fed, caen Nvidia y Tesla tras el fin de la fusión con SpaceX, primeras imágenes del telescopio Roman, el voto de confianza en Israel, el mercado de pases de Boca, y el tema del día: cómo decide la Reserva Federal.</itunes:summary>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-12-08</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-08.mp3" length="5859831" type="audio/mpeg"/>
-      <itunes:duration>12:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

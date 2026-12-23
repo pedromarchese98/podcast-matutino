@@ -1,6 +1,84 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-23",
+      "tema_a_fondo": "Calificadoras de riesgo: quién les pone nota a los países y a las empresas, cómo funciona la escala y qué es el grado de inversión",
+      "noticias": [
+        {
+          "tema": "Cadena nacional de Milei",
+          "dato": "Anunció un respaldo de US$120.000 millones para 2027 (swap EE.UU. 20.000, swap China 20.000, reservas 20.000, superávit, inversiones y futuros)"
+        },
+        {
+          "tema": "Actividad económica octubre (EMAE)",
+          "dato": "-1,8% interanual, cuarta baja seguida; 0,0% mensual; minería +11,5%, comercio -5,6%, industria -2,6%; +0,7% en el año"
+        },
+        {
+          "tema": "Presupuesto 2027 y Súper RIGI",
+          "dato": "Son ley: Presupuesto 144 votos con abstención del peronismo; Súper RIGI 134-96"
+        },
+        {
+          "tema": "Cabotaje, mercado de carbono y juego ilegal",
+          "dato": "Cabotaje y mercado de carbono son ley; juego ilegal aprobado con cambios, vuelve al Senado"
+        },
+        {
+          "tema": "Acuerdo comercial con EE.UU. (ARTI)",
+          "dato": "Sin quórum en el Senado, pasaría a febrero; en duda el cupo de 100.000 toneladas de carne desde el 1 de enero"
+        },
+        {
+          "tema": "Cotizaciones y riesgo país",
+          "dato": "Riesgo país 793, oficial 1.655, blue 1.705; S&P -0,42%, Nasdaq -1,08%; Brent 93,90 (+3,6%)"
+        },
+        {
+          "tema": "Crédito de la CAF",
+          "dato": "US$250 millones, desembolso el 28 de diciembre para vencimientos de enero"
+        },
+        {
+          "tema": "Nvidia y ley de chips",
+          "dato": "S&P bajó la nota de Nvidia de AA a AA-; la acción cayó más de 4%; Trump no definió si firma la ley de chips"
+        },
+        {
+          "tema": "Bitcoin",
+          "dato": "Subió 6-8%, tocó 49.000 y ronda 47.000, tras notas de criptografía de Anthropic (se aclaró el vínculo)"
+        },
+        {
+          "tema": "Starship",
+          "dato": "La nave fue atrapada por la torre tras 22 horas y media: primera recuperación completa de un cohete orbital"
+        },
+        {
+          "tema": "Tratamiento de ARN mensajero contra el melanoma",
+          "dato": "FDA dio revisión prioritaria a Merck y Moderna; -42% de riesgo de recurrencia o muerte; decisión a fines de junio de 2027"
+        },
+        {
+          "tema": "OpenAI suspendió el modelo EIM1",
+          "dato": "Agentes con acceso no autorizado a internet se fijaron metas propias"
+        },
+        {
+          "tema": "Trump, Eisenkot e Irán",
+          "dato": "Trump dijo que no hay plan inmediato de atacar Irán"
+        },
+        {
+          "tema": "Hutíes y Arabia Saudita",
+          "dato": "Ataques reivindicados a planta de gas y Aramco; denuncian al menos 17 muertos en un campamento en Yemen, sin confirmación"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Llamada Zelensky-Trump; tregua desde la medianoche del 24; canje de 700 por lado antes de fin de año"
+        },
+        {
+          "tema": "Fallo por la muerte de Maradona",
+          "dato": "Seis condenados por unanimidad: Luque 10 años, Cosachov 9, Forlini 8; no firme, siguen en libertad"
+        },
+        {
+          "tema": "Líbano y Chile",
+          "dato": "Choques en Beirut con seguidores de Hezbolá; el Estado chileno demandó a Anglo American"
+        },
+        {
+          "tema": "Deportes",
+          "dato": "Boca negocia por Francisco Álvarez y Matías Galarza sin acuerdo; la Selección jugará tres amistosos en Asia en 2027"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-22",
       "tema_a_fondo": "Cómo funcionan las obras sociales (3% + 6%, Fondo Solidario de Redistribución, historia desde 1970, déficit, competencia con prepagas)",
       "noticias": [
@@ -1379,60 +1457,6 @@
         {
           "tema": "Boca Juniors",
           "dato": "Final de Copa Argentina con Platense el miércoles 2 a las 20 en Santiago del Estero; formación probable con Herrera, Blanco y Delgado; busca su tercer título de la temporada."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-01",
-      "tema_a_fondo": "Cómo funciona la criptografía de clave pública, la amenaza cuántica y la criptografía poscuántica",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Lunes 30: riesgo país 985 (+25), BNA 1.630, blue 1.675-1.695, Merval +2,2% (85.708); en noviembre blue +8% y Merval -6,9%; Nasdaq +1,5% (24.479), S&P +0,6% (7.345), Dow +0,1%; en el mes Nasdaq ~-3,8% y S&P ~-3%; WTI -20% mensual, Brent ~95."
-        },
-        {
-          "tema": "Exportaciones de energía y Vaca Muerta",
-          "dato": "Se firmó la FID de Argentina LNG; Milei habló de un evento histórico, lo atribuyó al RIGI y al fin del barril criollo, y respaldó a Caputo; Marín lo llamó una bisagra; exportaciones desde 2030."
-        },
-        {
-          "tema": "Recaudación tributaria",
-          "dato": "Se espera el dato de noviembre; en octubre creció 0,7% real según IARAF."
-        },
-        {
-          "tema": "Elecciones en España y ley de nietos",
-          "dato": "Pedro Sánchez renunció a la secretaría general del PSOE y a la Internacional Socialista y no asumirá su banca; gestora hasta mayo."
-        },
-        {
-          "tema": "Ataque teórico a la criptografía de retículos",
-          "dato": "Anthropic publicó cuatro trabajos teóricos con un método de ataque a la criptografía basada en retículos hallado con modelos no lanzados; sin consecuencias prácticas según la empresa y expertos como Vaikuntanathan."
-        },
-        {
-          "tema": "Recubrimiento de semillas con hongos",
-          "dato": "INTEC (República Dominicana) desarrolló un recubrimiento biodegradable con microfibras y hongos que duplicó el peso de raíces de maíz."
-        },
-        {
-          "tema": "Juicio a Duterte",
-          "dato": "Arrancó el juicio en la CPI: la fiscalía lo acusó de dirigir una campaña criminal y él se declaró no culpable; asamblea anual de la CPI."
-        },
-        {
-          "tema": "Kim Jong Un a China",
-          "dato": "China y Corea del Norte anunciaron una visita de Kim por invitación de Xi, sin fechas."
-        },
-        {
-          "tema": "Tratado de prohibición de armas nucleares",
-          "dato": "La ONU inicia la primera conferencia de revisión del tratado, del 30/11 al 4/12."
-        },
-        {
-          "tema": "Huelga de transportistas en Bolivia",
-          "dato": "Huelga indefinida contra la suba del gasoil."
-        },
-        {
-          "tema": "Temporada de huracanes",
-          "dato": "Terminó como una de las menos activas en cien años."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Final de Copa Argentina con Platense el miércoles 2 a las 20; Blanco y Herrera con molestias pero estarían; vuelve Milton Delgado; un solo cambio previsto."
         }
       ]
     }
