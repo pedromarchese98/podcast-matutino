@@ -13,7 +13,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Tue, 22 Dec 2026 06:13:15 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:12:52 -0300</lastBuildDate>
     <item>
       <title>1. Apple (AAPL)</title>
       <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
@@ -35,6 +35,18 @@
       <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/02.mp3" length="6167031" type="audio/mpeg"/>
       <itunes:duration>12:51</itunes:duration>
       <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>3. Microsoft (MSFT)</title>
+      <description>Azure crece 48% y los contratos llegan a 677.000 millones de dólares, pero la inversión en centros de datos se come la caja: historia, negocio, números, riesgos y valuación de Microsoft.</description>
+      <itunes:summary>Azure crece 48% y los contratos llegan a 677.000 millones de dólares, pero la inversión en centros de datos se come la caja: historia, negocio, números, riesgos y valuación de Microsoft.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 06:12:52 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-03</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/03.mp3" length="6541314" type="audio/mpeg"/>
+      <itunes:duration>13:38</itunes:duration>
+      <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

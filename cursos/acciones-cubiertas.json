@@ -12,5 +12,12 @@
     "empresa": "Alphabet",
     "fecha": "2026-12-22",
     "capitalizacion": "aprox. 3,57 billones de dólares al cierre del 21/12/2026 (StockAnalysis)"
+  },
+  {
+    "numero": 3,
+    "ticker": "MSFT",
+    "empresa": "Microsoft",
+    "fecha": "2026-12-23",
+    "capitalizacion": "aprox. 3,41 billones de dólares al cierre del 22/12/2026 (StockAnalysis)"
   }
 ]
