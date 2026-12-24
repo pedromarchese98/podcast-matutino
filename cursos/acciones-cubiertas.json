@@ -19,5 +19,12 @@
     "empresa": "Microsoft",
     "fecha": "2026-12-23",
     "capitalizacion": "aprox. 3,41 billones de dólares al cierre del 22/12/2026 (StockAnalysis)"
+  },
+  {
+    "numero": 4,
+    "ticker": "NVDA",
+    "empresa": "Nvidia",
+    "fecha": "2026-12-24",
+    "capitalizacion": "aprox. 3,39 billones de dólares al cierre del 23/12/2026 (precio de 140,81 por 24.100 millones de acciones)"
   }
 ]

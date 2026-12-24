@@ -25,5 +25,14 @@
     "bytes": 6541314,
     "segundos": 818,
     "publicado": "Wed, 23 Dec 2026 06:12:52 -0300"
+  },
+  {
+    "numero": 4,
+    "titulo": "Nvidia (NVDA)",
+    "descripcion": "La dueña de la infraestructura de la inteligencia artificial duplica sus ventas, pero cotiza con descuento por la crisis de conducción, las investigaciones y la dependencia de pocos clientes.",
+    "archivo": "04.mp3",
+    "bytes": 6736292,
+    "segundos": 842,
+    "publicado": "Thu, 24 Dec 2026 06:14:27 -0300"
   }
 ]

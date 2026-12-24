@@ -13,7 +13,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Wed, 23 Dec 2026 06:12:52 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:14:27 -0300</lastBuildDate>
     <item>
       <title>1. Apple (AAPL)</title>
       <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
@@ -47,6 +47,18 @@
       <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/03.mp3" length="6541314" type="audio/mpeg"/>
       <itunes:duration>13:38</itunes:duration>
       <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>4. Nvidia (NVDA)</title>
+      <description>La dueña de la infraestructura de la inteligencia artificial duplica sus ventas, pero cotiza con descuento por la crisis de conducción, las investigaciones y la dependencia de pocos clientes.</description>
+      <itunes:summary>La dueña de la infraestructura de la inteligencia artificial duplica sus ventas, pero cotiza con descuento por la crisis de conducción, las investigaciones y la dependencia de pocos clientes.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 06:14:27 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-04</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/04.mp3" length="6736292" type="audio/mpeg"/>
+      <itunes:duration>14:02</itunes:duration>
+      <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
