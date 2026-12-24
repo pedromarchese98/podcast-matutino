@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-24",
+    "titulo": "Jueves 24 de diciembre",
+    "descripcion": "Empieza la tregua en Ucrania, Estados Unidos anuncia seis meses más de tregua comercial con China, apagón en el norte argentino y alud en Perú. Tema del día: qué son las tierras raras y por qué se las disputan.",
+    "archivo": "2026-12-24.mp3",
+    "bytes": 6386251,
+    "segundos": 798
+  },
+  {
     "fecha": "2026-12-23",
     "titulo": "Miércoles 23 de diciembre",
     "descripcion": "Presupuesto y Súper RIGI son ley, el Senado traba el acuerdo con Estados Unidos, condenas por la muerte de Maradona y Starship recuperado entero. Tema del día: quién les pone nota a los países y a las empresas.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-10.mp3",
     "bytes": 6279462,
     "segundos": 785
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "Miércoles 9 de diciembre",
-    "descripcion": "Supermiércoles de tasas con la Fed y Brasil, Milei y la recompra de deuda, nuevo acusado en el caso de chips de Nvidia, ataques en Ormuz, la final River-Central y, a fondo, cómo funciona una recompra de deuda.",
-    "archivo": "2026-12-09.mp3",
-    "bytes": 6517490,
-    "segundos": 815
   }
 ]
