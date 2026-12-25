@@ -26,5 +26,12 @@
     "empresa": "Nvidia",
     "fecha": "2026-12-24",
     "capitalizacion": "aprox. 3,39 billones de dólares al cierre del 23/12/2026 (precio de 140,81 por 24.100 millones de acciones)"
+  },
+  {
+    "numero": 5,
+    "ticker": "AMZN",
+    "empresa": "Amazon",
+    "fecha": "2026-12-25",
+    "capitalizacion": "aprox. 2,97 billones de dólares al cierre del 24/12/2026 (274,21 por acción, Yahoo Finance)"
   }
 ]
