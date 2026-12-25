@@ -1,6 +1,96 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-25",
+      "tema_a_fondo": "Cómo funciona la red eléctrica y por qué se produce un apagón en cadena (frecuencia, tensión, 2019, Iberia 2025, NOA)",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Jueves 24: riesgo país 792 (-20% en diciembre, +40% en el año), oficial 1.655, blue 1.705; S&P +0,71% a 7.431, Dow +0,86%, Nasdaq +0,63%; Brent 90,80"
+        },
+        {
+          "tema": "Consumo",
+          "dato": "CAME: ventas pyme de noviembre -1,2% interanual; falta el balance de Navidad"
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Navidad en Olivos; vacaciones escalonadas de ministros en enero y extraordinarias en febrero (versión de A24); la Iglesia pidió diálogo y encuentro"
+        },
+        {
+          "tema": "Tregua comercial EE.UU.-China",
+          "dato": "China confirmó la extensión hasta el 10 de julio de 2027"
+        },
+        {
+          "tema": "Controles de chips a China",
+          "dato": "China avisó que responderá con medidas firmes si la ley entra en vigencia; Trump no informó su decisión"
+        },
+        {
+          "tema": "Presupuesto de Japón",
+          "dato": "Récord de 151,7 billones de yenes para 2027, con unos US$83.000 millones para defensa"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin rozó los 50.000 el jueves; vencimiento de opciones previsto para el viernes 25 a las 5"
+        },
+        {
+          "tema": "Superconductores",
+          "dato": "Nature: compuesto de lantano, escandio e hidrógeno con inicio de superconductividad a unos -3 grados y unas dos millones de atmósferas"
+        },
+        {
+          "tema": "Robots humanoides",
+          "dato": "Renesas y Atom desarrollarán chips para robots humanoides; meta de 200 por año en 2027 y 10.000 en 2030"
+        },
+        {
+          "tema": "Artemis III",
+          "dato": "La NASA lleva a la plataforma parte del cohete el lunes 28 y prueba de carga de combustible el 6 de enero"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Primer día de tregua: Kiev denunció más de 100 violaciones y Moscú 346; sin misiles ni drones de largo alcance rusos; vence el 25 a las 18"
+        },
+        {
+          "tema": "Cuba",
+          "dato": "Trump dijo que en dos semanas se sabrá si hace falta una intervención militar; no hay orden"
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "La Guardia Revolucionaria dice haber destruido una lancha no tripulada de EE.UU. en Ormuz"
+        },
+        {
+          "tema": "Navidad en Belén y el Vaticano",
+          "dato": "Miles en la plaza del Pesebre, pocos peregrinos extranjeros; León XIV pidió paz en la misa de Nochebuena"
+        },
+        {
+          "tema": "Comodoro Rivadavia",
+          "dato": "Más de diez incendios de pastizales en la madrugada de Navidad"
+        },
+        {
+          "tema": "Cortes de luz en el AMBA",
+          "dato": "Unos 14.000 usuarios de Edesur sin luz en Nochebuena, sobre todo en Lanús"
+        },
+        {
+          "tema": "Apagón en el NOA",
+          "dato": "Salta y Jujuy pidieron auditoría y sanciones; Transener habla de colapso de tensión regional; 1.900 MW en el NOA y 1.100 en el NEA; causa en investigación"
+        },
+        {
+          "tema": "Alud en Perú",
+          "dato": "61 muertos y 60 desaparecidos"
+        },
+        {
+          "tema": "América Latina",
+          "dato": "Marcha en Santiago de Chile contra Anglo American; Río de Janeiro activó por primera vez su alerta máxima por calor"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Se enfrió Álvarez: Argentinos pide unos 7 millones y Boca ofreció 3,5 por la mitad; Galarza frenado por una deuda con Talleres"
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Siete partidos de la Premier el sábado 26, con Newcastle-Manchester City a las 17"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-24",
       "tema_a_fondo": "Qué son las tierras raras: para qué sirven, por qué cuesta refinarlas, el dominio de China y la situación de Brasil y la Argentina",
       "noticias": [
@@ -1415,72 +1505,6 @@
         {
           "tema": "Boca Juniors",
           "dato": "Semifinal con Rosario Central el domingo 6 a las 22 en Arroyito, árbitro Facundo Tello; la Liga rechazó el pedido de Boca de jugar el lunes; River-Independiente el domingo a las 19."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-03",
-      "tema_a_fondo": "Qué es un default, cómo funciona una reestructuración y la historia de los defaults argentinos",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Miércoles 2: riesgo país 995, BNA 1.640 (-5), mayorista 1.615, MEP 1.660, CCL 1.758, blue 1.670, Merval -0,4% a -1,8%; Dow +0,6% (51.257), S&P plano (7.401), Nasdaq -0,45% (24.689), Nvidia ~-3%, Salesforce -10% after hours; Brent >95."
-        },
-        {
-          "tema": "Agenda de Milei",
-          "dato": "En la segunda ronda del RIGI en San Isidro (2.800 proveedores, 56 empresas, 13 gobernadores en el escenario) Milei prometió que no habrá default y dijo que nadie va a votar para volver atrás; riesgo país y dólar subieron tras el acto."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "En el Senado: comisión el jueves 3 para dictamen y recinto ~17/12; el oficialismo buscaría revertir los $11 billones para universidades, lo que lo devolvería a Diputados."
-        },
-        {
-          "tema": "Empleo en Estados Unidos",
-          "dato": "ADP: 76.000 empleos privados en noviembre, menos de lo esperado; octubre corregido a 67.000; la Fed decide el 9/12."
-        },
-        {
-          "tema": "Economía de Brasil",
-          "dato": "PBI del tercer trimestre -0,4% trimestral (primera caída desde 2021, por servicios), +1,1% interanual."
-        },
-        {
-          "tema": "Yen japonés",
-          "dato": "El yen cayó a la zona de 160 por dólar, mínimo en cuatro meses."
-        },
-        {
-          "tema": "Criptomonedas",
-          "dato": "Bitcoin cayó debajo de US$60.000 y cerró ~58.900, desde ~78.000 un mes atrás (~-25%); ether ~1.670; sentimiento de miedo extremo."
-        },
-        {
-          "tema": "Gaia DR4",
-          "dato": "La ESA publicó la cuarta entrega de Gaia: ~2.800 millones de objetos, 23 agujeros negros dormidos nuevos (el mayor de 37 masas solares) y más de 1.300 planetas gigantes y enanas marrones confirmados."
-        },
-        {
-          "tema": "Aves que detectan barcos ilegales",
-          "dato": "Estudio en Nature: aves marinas con grabadoras de audio detectaron barcos con transmisores apagados, útil contra la pesca ilegal."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "La OTAN cerró sin consenso para derribar misiles rusos sobre Ucrania; el G5 se reunió y Ucrania prepara nuevas conversaciones con Rusia; Rubio teme que la guerra se extienda."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "Irán informó tres nuevos incidentes con petroleros por minas en Ormuz; negociaciones trabadas."
-        },
-        {
-          "tema": "Estados Unidos: Corte y caso Epstein",
-          "dato": "La Corte Suprema escuchó el caso sobre prohibiciones de fusiles AR-15; el Senado aprobó publicar más archivos del caso Epstein."
-        },
-        {
-          "tema": "Cumbre del Mercosur",
-          "dato": "Empresarios del Mercosur y la UE se reunieron en Punta del Este antes de la cumbre del viernes 4 en Montevideo."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Reabre de a poco un hospital público en Puerto Príncipe cerrado desde 2024; se inauguró en California un gran puente para fauna silvestre."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Campeón de la Copa Argentina: 3-0 a Platense (Villa, Velasco, Bareiro), quinta Copa Argentina y tercer título del semestre; semifinal del Clausura contra Central en Rosario el fin de semana."
         }
       ]
     }
