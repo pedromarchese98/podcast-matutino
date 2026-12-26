@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-26",
+    "titulo": "Sábado 26 de diciembre",
+    "descripcion": "Ventas de Navidad, la ley de chips que Trump promete firmar, misiles sobre Kiev tras la tregua, proteínas que fabrican minerales y cómo se frena un misil en pleno vuelo.",
+    "archivo": "2026-12-26.mp3",
+    "bytes": 6671717,
+    "segundos": 834
+  },
+  {
     "fecha": "2026-12-25",
     "titulo": "Viernes 25 de diciembre",
     "descripcion": "China confirma la tregua comercial, Ucrania y Rusia se acusan de violar el alto el fuego, Trump vuelve a hablar de Cuba y Belén recupera la Navidad. Tema del día: cómo funciona la red eléctrica y por qué hay apagones en cadena.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-12.mp3",
     "bytes": 6044987,
     "segundos": 756
-  },
-  {
-    "fecha": "2026-12-11",
-    "titulo": "Viernes 11 de diciembre",
-    "descripcion": "Desplome de Wall Street por la inflación y las dudas sobre los centros de datos, Eisenkot nuevo primer ministro de Israel, dictamen del Presupuesto en el Senado, última licitación del año y, a fondo, cómo funciona una revisión del FMI.",
-    "archivo": "2026-12-11.mp3",
-    "bytes": 5960141,
-    "segundos": 745
   }
 ]

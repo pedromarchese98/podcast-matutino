@@ -1,6 +1,120 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-26",
+      "tema_a_fondo": "Cómo se frena un misil en pleno vuelo: defensa antimisiles (misil balístico, Patriot, Dhahran 1991, costo y escasez de interceptores)",
+      "noticias": [
+        {
+          "tema": "Consumo",
+          "dato": "CAME: ventas navideñas pyme +0,1% interanual real, ticket promedio $65.173; perfumería arriba, juguetería, librería y electrónica abajo"
+        },
+        {
+          "tema": "Deuda y FMI",
+          "dato": "Pago de US$332 millones al FMI cerró 2026; en 2027 vencen más de US$28.000 millones (GMA); 9 de enero ~4.400 millones; licitación del Tesoro el lunes 28"
+        },
+        {
+          "tema": "Swap con China",
+          "dato": "Furiase aclaró, según la prensa, que no se usará para los pagos de enero"
+        },
+        {
+          "tema": "Aumentos de enero",
+          "dato": "Colectivos +3,8% en provincia (mínimo ~$1.400) y ~3,5% en CABA; cuota de monotributo sin cambios en enero"
+        },
+        {
+          "tema": "Agenda de Milei",
+          "dato": "Video de Navidad: la inflación se acerca a su inevitable final; 2027, el año más importante de la historia"
+        },
+        {
+          "tema": "Controles de chips a China",
+          "dato": "Trump dijo a NBC que firmará la ley y no la vetará; China prometió contramedidas; firma pendiente"
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Viernes 25 con mercados cerrados: Nikkei -0,6%, Shanghái en baja; inflación núcleo de Tokio 3,1% en diciembre"
+        },
+        {
+          "tema": "Consumo en Estados Unidos",
+          "dato": "Mastercard: ventas de fin de año +5,7% hasta el 20/12, cerca de la mitad por inflación; online +13,7%"
+        },
+        {
+          "tema": "Gas en Europa",
+          "dato": "Depósitos de la UE ~55,7% y Alemania 44,6% al 20/12; precios más del doble que hace un año; el 1/1 termina el GNL ruso"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Vencieron opciones por ~US$10.830 millones; bitcoin tocó 50.000 y ronda 49.300; -48% en el año"
+        },
+        {
+          "tema": "Ciencia",
+          "dato": "Science: proteínas diseñadas (David Baker, U. de Washington) guían el crecimiento de minerales con precisión atómica"
+        },
+        {
+          "tema": "Robótica industrial",
+          "dato": "HII puso a trabajar en su astillero de Misisipi un robot con IA que limpia piezas que nunca vio, sin plano"
+        },
+        {
+          "tema": "Estación Espacial",
+          "dato": "Caminata de Nochebuena no pudo cambiar una bomba de refrigeración por un conector trabado; segundo intento el sábado 26"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Terminó la tregua y una hora después misiles sobre Kiev: 1 muerto, 13 internados, margen este sin agua; Rusia rechazó extenderla"
+        },
+        {
+          "tema": "Hutíes y Arabia Saudita",
+          "dato": "Ataque al puerto de Ras Issa, uno o dos muertos según hutíes; Kuwait dice que los drones salieron de Irak"
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Trump dijo controlar Ormuz y que no hay planes inmediatos de atacar; Irán dice haber derribado tres drones, sin confirmar"
+        },
+        {
+          "tema": "Cuba",
+          "dato": "Buque de guerra de EE.UU. filmado a ~12 km de la costa norte; Díaz-Canel pidió reforzar la preparación"
+        },
+        {
+          "tema": "Chad",
+          "dato": "56 soldados muertos en un ataque de Boko Haram cerca del lago Chad"
+        },
+        {
+          "tema": "Brasil",
+          "dato": "Incendio en un hogar de ancianos en Porto Belo: 14 muertos, tres días de duelo"
+        },
+        {
+          "tema": "Ecuador",
+          "dato": "Al menos 17 muertos por deslizamientos en Esmeraldas, por El Niño"
+        },
+        {
+          "tema": "Clima",
+          "dato": "Alerta roja por tormentas en Tucumán, centro de Salta y sudeste de Jujuy el sábado 26; $19.500 millones a cinco provincias inundadas"
+        },
+        {
+          "tema": "Pirotecnia en Navidad",
+          "dato": "17 atendidos en hospitales porteños, casi 40 en varias provincias (preliminar)"
+        },
+        {
+          "tema": "Navidad en Belén y el Vaticano",
+          "dato": "Mensaje Urbi et Orbi de León XIV: despertar la conciencia; chicos de Ucrania, Gaza y Sudán"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Pausa en las negociaciones hasta enero; pretemporada el 2 de enero, quizás sin refuerzos"
+        },
+        {
+          "tema": "River Plate",
+          "dato": "Gestiones por Álex Arce (20 goles en Independiente Rivadavia)"
+        },
+        {
+          "tema": "NBA",
+          "dato": "Navidad: Spurs 93-91 Knicks con 41 de Wembanyama; LeBron ganó con Filadelfia en Los Ángeles"
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Boxing Day con siete partidos; Manchester United, último"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-25",
       "tema_a_fondo": "Cómo funciona la red eléctrica y por qué se produce un apagón en cadena (frecuencia, tensión, 2019, Iberia 2025, NOA)",
       "noticias": [
@@ -1443,68 +1557,6 @@
         {
           "tema": "Fútbol internacional",
           "dato": "El Real Madrid renovó a Valverde hasta 2031; Lamine Yamal lesionado hasta principios de 2027."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-04",
-      "tema_a_fondo": "Cómo funcionan los controles a la exportación de chips de Estados Unidos y por qué hay contrabando",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Jueves 3: riesgo país pico 1.054 y cierre ~980, BNA 1.645 (máximo del año), mayorista ~1.615, blue 1.665-1.685, Merval -2,7% (81.288); S&P plano (7.406), Nasdaq +0,3% (24.773), Dow -0,2% (51.157), Nvidia -0,8%, ciberseguridad en alza, oro +2,4%, WTI -3% a ~84."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "El Senado postergó el dictamen al jueves 10; Guberman dijo que no hay recursos para los $11 billones; se habla de $9,5 billones; recinto el 17 y vuelta a Diputados el 22; especulación de veto parcial."
-        },
-        {
-          "tema": "Empleo industrial",
-          "dato": "La UIA advirtió que el empleo industrial cae unos 3.500 puestos por mes y propuso un pacto fiscal a seis años."
-        },
-        {
-          "tema": "Salario mínimo y FMI",
-          "dato": "Salario mínimo de $406.400 desde el 1/12; el FMI decide en diciembre la tercera revisión y ~US$900 millones; versiones de paro de la CGT el 21/12."
-        },
-        {
-          "tema": "Cumbre del Mercosur",
-          "dato": "Cumbre de presidentes el viernes 4 en Montevideo: Orsi traspasa la presidencia a Milei, primer encuentro Milei-Lula desde la reelección; Argentina y Uruguay piden flexibilidad para negociar afuera, Brasil y Paraguay se resisten."
-        },
-        {
-          "tema": "Inflación y economía de la eurozona",
-          "dato": "Inflación de noviembre 3,7% (desde 4%), núcleo 2,4%; reunión del BCE el 17/12."
-        },
-        {
-          "tema": "Criptomonedas",
-          "dato": "Bitcoin cayó ~12% (mínimo ~50.900, el más bajo desde agosto 2024, cierre ~52.000) por temor a que IA y computación cuántica rompan su cifrado; el cifrado no está roto; ~-33% en un mes."
-        },
-        {
-          "tema": "Alerta de la NSA sobre criptografía",
-          "dato": "La NSA alertó sobre descubrimientos que afectan algunos sistemas criptográficos y pidió acelerar la migración poscuántica; según el WSJ, RSA-2048 y la curva elíptica siguen seguros."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Huang admitió ante el Senado que chips de Nvidia probablemente llegaron de contrabando a China vía equipos armados; negó desvíos de Megaspeed y vínculos indebidos con Alice Huang; Warren lo presionó; el abogado de Nvidia contradijo partes de su testimonio."
-        },
-        {
-          "tema": "Kim Jong Un a China",
-          "dato": "China calificó de éxito rotundo la visita de Kim."
-        },
-        {
-          "tema": "Reforma electoral en la India",
-          "dato": "El Parlamento aprobó ampliar 50% las bancas y reservar un tercio para mujeres; elecciones en Gambia con Barrow buscando la reelección."
-        },
-        {
-          "tema": "Elecciones en España y ley de nietos",
-          "dato": "Primera reunión Feijóo-Abascal para formar gobierno."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Hungría reabrió investigación al yerno de Orbán por fondos europeos; Trump cuestionó al comité del Nobel; un mes de la crisis del banco Ueno en Paraguay."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Semifinal con Rosario Central el domingo 6 a las 22 en Arroyito, árbitro Facundo Tello; la Liga rechazó el pedido de Boca de jugar el lunes; River-Independiente el domingo a las 19."
         }
       ]
     }
