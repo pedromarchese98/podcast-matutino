@@ -13,7 +13,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Fri, 25 Dec 2026 06:13:07 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:12:59 -0300</lastBuildDate>
     <item>
       <title>1. Apple (AAPL)</title>
       <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
@@ -71,6 +71,18 @@
       <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/05.mp3" length="6491995" type="audio/mpeg"/>
       <itunes:duration>13:31</itunes:duration>
       <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>6. Broadcom (AVGO)</title>
+      <description>Broadcom duplicó sus ventas trimestrales con chips de inteligencia artificial a medida y genera mucha caja, pero depende de pocos clientes y empezó a garantizarles parte del financiamiento.</description>
+      <itunes:summary>Broadcom duplicó sus ventas trimestrales con chips de inteligencia artificial a medida y genera mucha caja, pero depende de pocos clientes y empezó a garantizarles parte del financiamiento.</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 06:12:59 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-06</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/06.mp3" length="6125444" type="audio/mpeg"/>
+      <itunes:duration>12:46</itunes:duration>
+      <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

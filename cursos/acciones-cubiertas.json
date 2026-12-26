@@ -33,5 +33,12 @@
     "empresa": "Amazon",
     "fecha": "2026-12-25",
     "capitalizacion": "aprox. 2,97 billones de dólares al cierre del 24/12/2026 (274,21 por acción, Yahoo Finance)"
+  },
+  {
+    "numero": 6,
+    "ticker": "AVGO",
+    "empresa": "Broadcom",
+    "fecha": "2026-12-26",
+    "capitalizacion": "aprox. 1,91 billones de dólares al cierre del 24/12/2026 (398,38 por acción, Morningstar)"
   }
 ]
