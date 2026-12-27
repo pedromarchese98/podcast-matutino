@@ -40,5 +40,12 @@
     "empresa": "Broadcom",
     "fecha": "2026-12-26",
     "capitalizacion": "aprox. 1,91 billones de dólares al cierre del 24/12/2026 (398,38 por acción, Morningstar)"
+  },
+  {
+    "numero": 7,
+    "ticker": "META",
+    "empresa": "Meta",
+    "fecha": "2026-12-27",
+    "capitalizacion": "aprox. 1,87 billones de dólares al cierre del 24/12/2026 (736,89 por acción, Kalkine)"
   }
 ]
