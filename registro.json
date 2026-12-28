@@ -1,6 +1,96 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-28",
+      "tema_a_fondo": "Por qué Cuba y Estados Unidos llevan más de sesenta años enfrentados (Guantánamo, Bahía de Cochinos, crisis de los misiles, embargo y Helms-Burton, crisis petrolera de 2026)",
+      "noticias": [
+        {
+          "tema": "Crédito de la CAF",
+          "dato": "US$250 millones con desembolso previsto para el 28/12, sin confirmar; depósitos del Tesoro ~US$1.630 millones al 18/12 frente a ~4.400 que vencen el 9/1"
+        },
+        {
+          "tema": "Muro de US$120.000 millones",
+          "dato": "Cachanosky lo puso en duda: el riesgo país no estaría donde está, y buena parte son dólares prestados"
+        },
+        {
+          "tema": "Aumentos de enero",
+          "dato": "Prepagas entre 1,8% y 3%, gas ~2,1% (falta resolución), luz Edenor/Edesur ~1%; jubilaciones +1,52%, salario mínimo ~$414.200"
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Lunes 28: oficial 1.655, blue 1.705, CCL ~1.751; Brent ~88; Kospi -2%, Nikkei debajo de 60.000; futuros del S&P cerca de -0,6%; oro -1%"
+        },
+        {
+          "tema": "Controles de chips a China",
+          "dato": "Trump dijo el 27 que no firma ni veta la ley: entra en vigencia sola el 1 de enero de 2027"
+        },
+        {
+          "tema": "Megaspeed y chips de Nvidia",
+          "dato": "Singapur acusó a Megaspeed por 576 servidores valuados en ~US$161,8 millones; la empresa lo niega"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin cerca de 48.000 tras tocar 50.000 en Navidad"
+        },
+        {
+          "tema": "Estación Espacial",
+          "dato": "El 27/12 Menon y Kutryk cambiaron la bomba de refrigeración; tercera caminata prevista para el martes 29"
+        },
+        {
+          "tema": "Artemis III",
+          "dato": "Traslado del cohete a la plataforma 39B previsto para el 28/12; prueba de carga el 6 de enero"
+        },
+        {
+          "tema": "Análisis de sangre para cáncer de pulmón",
+          "dato": "Universidad de Tel Aviv: ~US$60, 93% de sensibilidad en estadios 2 a 4, 103 participantes"
+        },
+        {
+          "tema": "Reparación del corazón",
+          "dato": "CNIC de Madrid: el propio latido frenaría la división de las células cardíacas; ciencia básica"
+        },
+        {
+          "tema": "Cuba",
+          "dato": "EE.UU. bombardeó el puerto de La Habana con F-35 en la madrugada del 28/12; sin balance de víctimas; Trump no planea más ataques salvo respuesta; Milei había hablado de obligación moral de apoyar la liberación"
+        },
+        {
+          "tema": "Líbano y Hezbolá",
+          "dato": "Funeral de Abu Issa el 27: todas las opciones abiertas; Israel siguió bombardeando el este"
+        },
+        {
+          "tema": "Protestas en Israel",
+          "dato": "Tel Aviv: 100 detenidos y 74 hospitalizados; Eisenkot prometió mano firme"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Lavrov rechazó un alto el fuego permanente; tregua de Año Nuevo 31/12 y 1/1; Kiev atacó Rusia solo con misiles propios"
+        },
+        {
+          "tema": "Elección en Serbia",
+          "dato": "Radomir Saičić, apoyado por los estudiantes, ganó con más del 80% (preliminar); participación ~33%"
+        },
+        {
+          "tema": "Inundaciones en el Litoral",
+          "dato": "Unos 2.000 evacuados en Corrientes, 80% de Paso de la Patria bajo agua; Karina Milei recorrió la zona; 300 efectivos más"
+        },
+        {
+          "tema": "Ébola en Congo",
+          "dato": "14.001 casos confirmados y 7.066 muertes al 27/12; sin vacuna aprobada para la variante Bundibugyo"
+        },
+        {
+          "tema": "Clima",
+          "dato": "Lunes 28: 30 grados en CABA sin lluvias; alerta amarilla en otras zonas"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Giampaoli a Platense y Joaquín Ruiz a Godoy Cruz a préstamo; Necaxa pidió a Alarcón"
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Palace 1-1 Arsenal (cuatro puntos sobre City), United 2-0 Forest, Coventry 1-3 Chelsea; premios Globe Soccer hoy con Messi nominado"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-27",
       "tema_a_fondo": "Cómo funciona el Canal de Panamá y por qué le falta agua (esclusas, lago Gatún, El Niño, calado, embalse de río Indio)",
       "noticias": [
@@ -1531,64 +1621,6 @@
         {
           "tema": "Fórmula 1",
           "dato": "Verstappen ganó en Abu Dabi; Antonelli campeón; Colapinto 11.º y 12.º del campeonato con 35 puntos."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-06",
-      "tema_a_fondo": "Qué es una liquidación en cripto, cómo funciona el apalancamiento con contratos perpetuos y por qué se producen cascadas de ventas forzadas",
-      "noticias": [
-        {
-          "tema": "Medidas contra la inflación de diciembre",
-          "dato": "Se posterga al 1/1 la actualización de impuestos a combustibles (~11% de suba evitada), siguen descuentos de hasta 75% en luz y gas, más subsidios a colectivos nacionales y bono extraordinario de la Prestación Alimentar; meta de inflación 2026 ~30%."
-        },
-        {
-          "tema": "Cumbre del Mercosur",
-          "dato": "Brasil descartó una reunión Lula-Milei; Lula criticó los acuerdos argentinos con EE.UU. y Emiratos y habló de más controles aduaneros; proyecto de repudio en Diputados."
-        },
-        {
-          "tema": "Agenda de Milei",
-          "dato": "Cerró en Rosario el congreso juvenil de LLA (~5.500 personas, 53 minutos): confirmó que buscará la reelección y dijo que ganará en primera vuelta."
-        },
-        {
-          "tema": "Paro de la CGT",
-          "dato": "Confirmado paro nacional de cuatro horas el lunes 21/12, de 10 a 14, sin movilización; cada gremio define su adhesión."
-        },
-        {
-          "tema": "Exportaciones de energía y Vaca Muerta",
-          "dato": "YPF obtuvo un préstamo sindicado internacional de hasta US$1.700 millones con desembolsos en 2027 y 2028."
-        },
-        {
-          "tema": "Criptomonedas",
-          "dato": "Bitcoin tocó ~40.800 el sábado (mínimo desde enero 2024), ~43.000-44.000 el domingo, -27% semanal; ~US$3.900 millones liquidados en 24 h según CoinGlass; salidas de ETF ~US$1.250 millones en dos ruedas; índice de miedo 8."
-        },
-        {
-          "tema": "Modelos abiertos de IA",
-          "dato": "Día sin avances de peso; MiniMax habilitó por API su modelo M4 con ventana de un millón de tokens; AMD anunció soporte para Qwen4 de Alibaba."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Ataque ruso del sábado con 123 drones y 25 misiles, entre 8 y 10 muertos; heridos junto a un árbol de Navidad en Zaporiyia; la UE habló de posibles crímenes de guerra."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "Irán atribuyó la caída del F-16 a un error operativo de EE.UU.; sin causa oficial estadounidense; versión de que el Pentágono cree que lo derribó Irán; Catar y Emiratos se reunieron con Vance para reactivar negociaciones."
-        },
-        {
-          "tema": "Ataque en Reko Diq",
-          "dato": "Militantes baluchis atacaron un campamento del proyecto de cobre y oro de Barrick en Pakistán y tomaron rehenes, incluidos extranjeros; operación de rescate en curso."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Cuba: gente acampa esperando contenedores de alimentos tras el naufragio del carguero Halima; Gambia votó con Barrow buscando un tercer mandato; Machado en peregrinación a Guanare; marcha de sanitarios en Roma."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "25 convocados para la semifinal con Central (domingo 22): vuelve Delgado, citado Gorosito, afuera Romero y Giménez por cupo de extranjeros, Rey Domenech y Alarcón; duda Blanco por sobrecarga (Costa o Braida)."
-        },
-        {
-          "tema": "Torneo Clausura",
-          "dato": "River-Independiente el domingo a las 19 en el Monumental; final el sábado 12 en La Plata."
         }
       ]
     }

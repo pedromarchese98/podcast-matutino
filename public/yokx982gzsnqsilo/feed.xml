@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Sun, 27 Dec 2026 06:49:58 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:50:28 -0300</lastBuildDate>
+    <item>
+      <title>Lunes 28 de diciembre</title>
+      <description>Estados Unidos bombardea el puerto de La Habana, la cuenta para el vencimiento de enero, la ley de chips que Trump no firma, avances en salud y espacio, y la historia del conflicto entre Cuba y Estados Unidos.</description>
+      <itunes:summary>Estados Unidos bombardea el puerto de La Habana, la cuenta para el vencimiento de enero, la ley de chips que Trump no firma, avances en salud y espacio, y la historia del conflicto entre Cuba y Estados Unidos.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-28</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-28.mp3" length="6664403" type="audio/mpeg"/>
+      <itunes:duration>13:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Domingo 27 de diciembre</title>
       <description>Israel mató al jefe militar de Hezbolá, la economía argentina y la salida de la recesión, la caminata espacial de hoy y, a fondo, por qué le falta agua al Canal de Panamá.</description>
@@ -151,16 +161,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-12-14</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-14.mp3" length="6114368" type="audio/mpeg"/>
       <itunes:duration>12:44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Domingo 13 de diciembre</title>
-      <description>Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.</description>
-      <itunes:summary>Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.</itunes:summary>
-      <pubDate>Sun, 13 Dec 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-12-13</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-13.mp3" length="6456468" type="audio/mpeg"/>
-      <itunes:duration>13:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

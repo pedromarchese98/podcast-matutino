@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-28",
+    "titulo": "Lunes 28 de diciembre",
+    "descripcion": "Estados Unidos bombardea el puerto de La Habana, la cuenta para el vencimiento de enero, la ley de chips que Trump no firma, avances en salud y espacio, y la historia del conflicto entre Cuba y Estados Unidos.",
+    "archivo": "2026-12-28.mp3",
+    "bytes": 6664403,
+    "segundos": 833
+  },
+  {
     "fecha": "2026-12-27",
     "titulo": "Domingo 27 de diciembre",
     "descripcion": "Israel mató al jefe militar de Hezbolá, la economía argentina y la salida de la recesión, la caminata espacial de hoy y, a fondo, por qué le falta agua al Canal de Panamá.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-14.mp3",
     "bytes": 6114368,
     "segundos": 764
-  },
-  {
-    "fecha": "2026-12-13",
-    "titulo": "Domingo 13 de diciembre",
-    "descripcion": "Balance de la semana y previa de la inflación, Presupuesto en el Senado, Milei al G20 en Miami, Nvidia en el Congreso, IA y radiólogos, treguas en Ucrania, River campeón y el tema del día: qué es el G20 y cómo funciona.",
-    "archivo": "2026-12-13.mp3",
-    "bytes": 6456468,
-    "segundos": 807
   }
 ]
