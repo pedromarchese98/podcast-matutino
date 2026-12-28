@@ -61,5 +61,14 @@
     "bytes": 5723995,
     "segundos": 715,
     "publicado": "Sun, 27 Dec 2026 06:12:27 -0300"
+  },
+  {
+    "numero": 8,
+    "titulo": "Tesla (TSLA)",
+    "descripcion": "Tesla volvió a vender más autos, pero gana mucho menos por cada uno. Cuánto del precio de la acción depende de los robotaxis y los robots que todavía están empezando.",
+    "archivo": "08.mp3",
+    "bytes": 5833500,
+    "segundos": 729,
+    "publicado": "Mon, 28 Dec 2026 06:12:28 -0300"
   }
 ]

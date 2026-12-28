@@ -47,5 +47,12 @@
     "empresa": "Meta",
     "fecha": "2026-12-27",
     "capitalizacion": "aprox. 1,87 billones de dólares al cierre del 24/12/2026 (736,89 por acción, Kalkine)"
+  },
+  {
+    "numero": 8,
+    "ticker": "TSLA",
+    "empresa": "Tesla",
+    "fecha": "2026-12-28",
+    "capitalizacion": "aprox. 1,56 billones de dólares al cierre del 24/12/2026 (393,52 por acción, Kalkine)"
   }
 ]
