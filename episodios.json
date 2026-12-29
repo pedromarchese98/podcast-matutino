@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-29",
+    "titulo": "Martes 29 de diciembre",
+    "descripcion": "Cuba rompe relaciones con Estados Unidos y el caso llega a la ONU, nuevo crédito de Fonplata, Estados Unidos supera a China como destino de exportaciones, y a fondo: cómo funciona el Consejo de Seguridad y el veto.",
+    "archivo": "2026-12-29.mp3",
+    "bytes": 6724380,
+    "segundos": 841
+  },
+  {
     "fecha": "2026-12-28",
     "titulo": "Lunes 28 de diciembre",
     "descripcion": "Estados Unidos bombardea el puerto de La Habana, la cuenta para el vencimiento de enero, la ley de chips que Trump no firma, avances en salud y espacio, y la historia del conflicto entre Cuba y Estados Unidos.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-15.mp3",
     "bytes": 6120220,
     "segundos": 765
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Lunes 14 de diciembre",
-    "descripcion": "Semana clave en el Congreso, Milei en el G20 de Miami, balance de Oracle y petróleo, agujeros negros y el telescopio Roman, Ormuz y Ucrania, Boca y el Trofeo de Campeones, y el tema del día: qué son las PASO.",
-    "archivo": "2026-12-14.mp3",
-    "bytes": 6114368,
-    "segundos": 764
   }
 ]

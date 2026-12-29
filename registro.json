@@ -1,6 +1,112 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-29",
+      "tema_a_fondo": "Cómo funciona el Consejo de Seguridad de la ONU y el veto (nueve votos, cinco permanentes, resolución 502 de 1982, Unión pro Paz, sucesión de Guterres)",
+      "noticias": [
+        {
+          "tema": "Crédito de Fonplata",
+          "dato": "Aprobó US$250 millones para la Argentina, desembolso en los primeros días de enero, antes del vencimiento del 9/1"
+        },
+        {
+          "tema": "Reservas del Banco Central",
+          "dato": "Lunes 28: segunda rueda sin compras; brutas -219 millones, a US$52.759 millones; compras 2026 ~17.136 millones"
+        },
+        {
+          "tema": "Puente al Empleo",
+          "dato": "Decreto 1545/2026 prorroga hasta el 31/12/2027 la reducción del 100% de contribuciones patronales el primer año"
+        },
+        {
+          "tema": "Comercio exterior",
+          "dato": "Enero-noviembre: EE.UU. superó a China como segundo destino (US$9.518 contra 9.473 millones); petróleo y carne; déficit con China ~6.965 millones"
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Lunes 28: oficial 1.655, blue 1.720, Merval ~-2%, riesgo país ~794; S&P -0,16%, Nasdaq -0,38%; Brent ~91 el martes; Nikkei +1,35%, Kospi +1,93%"
+        },
+        {
+          "tema": "Moderna",
+          "dato": "Cayó ~8% por toma de ganancias tras subir ~680% en el año"
+        },
+        {
+          "tema": "CXMT y el Pentágono",
+          "dato": "EE.UU. sacó a la fabricante china de memorias de la lista de empresas militares, sin perjuicio de volver a incluirla; cayó Micron"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Billeteras atribuidas a Mt. Gox movieron 34.358 bitcoins (~US$1.660 millones), sin explicación; bitcoin ~49.000"
+        },
+        {
+          "tema": "Artemis III",
+          "dato": "El cohete llegó a la plataforma 39B el 28/12 tras unas diez horas"
+        },
+        {
+          "tema": "Estación Espacial",
+          "dato": "Tercera caminata prevista para el martes 29 para reconectar cuatro mangueras de amoníaco"
+        },
+        {
+          "tema": "Batería de carbono y oxígeno",
+          "dato": "Noon Energy puso en marcha un piloto de más de 100 horas en California"
+        },
+        {
+          "tema": "Selenio e inflamación intestinal",
+          "dato": "Penn State: la selenoproteína W ayuda a resolver la inflamación; ratones y datos de colitis ulcerosa"
+        },
+        {
+          "tema": "Pintura sin pigmentos",
+          "dato": "Universidad de Kobe: color con nanoesferas de silicio; unos cientos de gramos para un avión"
+        },
+        {
+          "tema": "Cuba",
+          "dato": "Rompió relaciones con EE.UU.; un herido y sin muertos; Trump: no terminamos; Consejo de Seguridad el 29 a las 12 a pedido de Rusia y China; Guterres condenó"
+        },
+        {
+          "tema": "Escudo de las Américas",
+          "dato": "Milei viajó a Florida para la cena con Trump el 29; sin bilateral confirmada"
+        },
+        {
+          "tema": "Ormuz",
+          "dato": "La Guardia Revolucionaria dijo que tres petroleros más chocaron con minas, sin confirmar; EE.UU. destruyó un dron naval; barcos golpeados cinco días seguidos"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Canje de 700 por lado previsto para el 30/12; ataques rusos con al menos cuatro muertos y apagón en Kiev; alerta por ataque con ~70 misiles"
+        },
+        {
+          "tema": "Taiwán",
+          "dato": "Rechazó por erróneas las palabras de Trump que la ubican como parte de China"
+        },
+        {
+          "tema": "Tragedia en Camerún",
+          "dato": "21 muertos y 31 heridos en Yaundé el 26/12 antes de un concierto de Tiakola; organizadores detenidos"
+        },
+        {
+          "tema": "Inundaciones en el Litoral",
+          "dato": "Más de 2.600 evacuados en Corrientes; Paraná cerca del récord de 1998; podría extenderse hasta marzo"
+        },
+        {
+          "tema": "Clima",
+          "dato": "Martes 29: alerta amarilla, costa atlántica con 30 a 70 mm y ráfagas de 90 km/h; CABA máxima 32"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Sin refuerzos cerrados: ofertas por Francisco Álvarez (~3 millones; piden ~6) y Tiago Palacios (4; piden ~8); Battaglia renueva hasta fines de 2027"
+        },
+        {
+          "tema": "Premios Globe Soccer",
+          "dato": "Mbappé, mejor jugador del año"
+        },
+        {
+          "tema": "Ajedrez",
+          "dato": "Pranav Venkatesh, campeón mundial de rápidas en Estambul; blitz el 29 y 30"
+        },
+        {
+          "tema": "Sucesión en la ONU",
+          "dato": "Once votaciones sin acuerdo; Catherine Pollard queda interina desde el 1/1/2027; Grossi entre los candidatos"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-28",
       "tema_a_fondo": "Por qué Cuba y Estados Unidos llevan más de sesenta años enfrentados (Guantánamo, Bahía de Cochinos, crisis de los misiles, embargo y Helms-Burton, crisis petrolera de 2026)",
       "noticias": [
@@ -1563,64 +1669,6 @@
         {
           "tema": "Boca Juniors",
           "dato": "Arruabarrena pidió un defensor, un volante y un delantero; versiones de Valentín Gómez, Matías Galarza y Francisco Álvarez; intransferibles Herrera, Delgado, Aranda y Flores; máximo tres refuerzos."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-07",
-      "tema_a_fondo": "Cómo se forma un gobierno en Israel: sistema parlamentario, plazos, voto de confianza y gobiernos en minoría",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Balance semanal: mayorista +1% a 1.621, riesgo país 923; lunes 7 la Bolsa opera sin liquidación y martes 8 feriado; análisis privados advierten presión cambiaria anticipada y ventas de futuros y bonos dollar-linked."
-        },
-        {
-          "tema": "Inflación de noviembre",
-          "dato": "El INDEC la publica el martes 15 a las 16; consultoras estiman entre 1,7% y 1,9%; Equilibra advierte aceleración de la núcleo."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "Semana de negociación por Presupuesto (dictamen del Senado el jueves 10) y suspensión de las PASO; sesiones grandes entre el 14 y el 18."
-        },
-        {
-          "tema": "Agenda de Milei",
-          "dato": "Jueves y viernes en Pilar y Mar del Plata, antes de su último viaje del año a EE.UU."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Nvidia presentó el aviso de presentación tardía (NT 10-Q), plazo hasta el 9/12; investigación del directorio desde el 8/11; reconoce debilidades materiales en controles internos y revisa envíos en Taiwán; primera vez desde 2006."
-        },
-        {
-          "tema": "Criptomonedas",
-          "dato": "Rebote del bitcoin a ~46.500-48.000 (+4% a +6%) tras tocar 40.800; -19% semanal y -36% mensual."
-        },
-        {
-          "tema": "Fosfoésteres en el asteroide Bennu",
-          "dato": "Estudio en Nature (Hirakawa y otros) halló seis compuestos orgánicos con fósforo, incluidos tres fosfoésteres formados sin vida, en muestras de Bennu de OSIRIS-REx."
-        },
-        {
-          "tema": "Gobierno de Israel",
-          "dato": "Eisenkot comunicó a Herzog que formó gobierno sin pedir prórroga; gobierno en minoría con apoyo externo árabe y ultraortodoxos sin definir; falta voto de confianza; Katz lo acusó de apurarlo para evitar un ataque a Irán; silencio en la Casa Rosada."
-        },
-        {
-          "tema": "Ataque en Reko Diq",
-          "dato": "Según EFE, Barrick confirmó la muerte de ocho empleados y suspendió operaciones."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Marcha en Dakar tras más de 200 migrantes desaparecidos; Malasia deporta 1.500 personas a Birmania; Transparencia Venezuela sobre red de corrupción de Maduro en 73 países; Guterres a Jordania; ultraderecha alemana cerca de un gobierno regional; Día de la Constitución en España."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Eliminado 0-2 por Central (Di María de penal y Pizarro); Arruabarrena: nada que reprochar, planifica 2027 con Riquelme, habrá salidas y refuerzos."
-        },
-        {
-          "tema": "Torneo Clausura",
-          "dato": "River goleó 6-1 a Independiente (cuatro de Correa); final River-Central el sábado 12 en La Plata."
-        },
-        {
-          "tema": "Fórmula 1",
-          "dato": "Verstappen ganó en Abu Dabi; Antonelli campeón; Colapinto 11.º y 12.º del campeonato con 35 puntos."
         }
       ]
     }
