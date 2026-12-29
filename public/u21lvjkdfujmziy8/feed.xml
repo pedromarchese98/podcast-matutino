@@ -13,7 +13,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Mon, 28 Dec 2026 06:12:28 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:13:31 -0300</lastBuildDate>
     <item>
       <title>1. Apple (AAPL)</title>
       <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
@@ -107,6 +107,18 @@
       <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/08.mp3" length="5833500" type="audio/mpeg"/>
       <itunes:duration>12:09</itunes:duration>
       <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>9. Berkshire Hathaway (BRK.B)</title>
+      <description>Berkshire Hathaway después de Warren Buffett: los seguros y el float, el ferrocarril, la energía, la caja de más de 350.000 millones de dólares, el primer año de Greg Abel y qué dicen los analistas.</description>
+      <itunes:summary>Berkshire Hathaway después de Warren Buffett: los seguros y el float, el ferrocarril, la energía, la caja de más de 350.000 millones de dólares, el primer año de Greg Abel y qué dicen los analistas.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 06:13:31 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-09</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/09.mp3" length="6544030" type="audio/mpeg"/>
+      <itunes:duration>13:38</itunes:duration>
+      <itunes:episode>9</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

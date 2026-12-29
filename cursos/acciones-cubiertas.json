@@ -54,5 +54,12 @@
     "empresa": "Tesla",
     "fecha": "2026-12-28",
     "capitalizacion": "aprox. 1,56 billones de dólares al cierre del 24/12/2026 (393,52 por acción, Kalkine)"
+  },
+  {
+    "numero": 9,
+    "ticker": "BRK.B",
+    "empresa": "Berkshire Hathaway",
+    "fecha": "2026-12-29",
+    "capitalizacion": "aprox. 1,25 billones de dólares al cierre del 28/12/2026 (589,19 por acción clase B, Yahoo Finance)"
   }
 ]
