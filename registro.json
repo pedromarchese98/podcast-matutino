@@ -1,6 +1,96 @@
 {
   "episodios": [
     {
+      "fecha": "2026-12-30",
+      "tema_a_fondo": "Qué es el riesgo país y cómo se calcula (EMBI de JP Morgan, puntos básicos, precio y rendimiento de los bonos, récords 2002, 2007 y 2026)",
+      "noticias": [
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Martes 29: riesgo país 803, tercera suba; mayorista 1.629; reservas ~52.775 millones, sin compras; S&P -0,3%, Nasdaq -0,6%; Treasury a 10 años ~5,08%; Kospi en baja; Nikkei +21,3% en el año; Brent ~89"
+        },
+        {
+          "tema": "RIGI en Vaca Muerta",
+          "dato": "Aprobado Oldelval, Duplicar Norte, por US$382 millones (220.000 barriles por día); 32 proyectos aprobados al cierre de 2026"
+        },
+        {
+          "tema": "Aumentos de enero",
+          "dato": "Transporte: colectivos porteños y subte +3,5% (subte ~$2.034), provincia ~3,8%, líneas nacionales sin cambios"
+        },
+        {
+          "tema": "Bancos",
+          "dato": "Asueto el 31/12; la atención vuelve el lunes 4 de enero"
+        },
+        {
+          "tema": "Reserva Federal",
+          "dato": "Actas de diciembre el 30 a las 16; 85% de probabilidad de suba en enero"
+        },
+        {
+          "tema": "Brasil y la Unión Europea",
+          "dato": "Brasil activó la ley de reciprocidad por el veto a carne de ave y miel; 60 días para proponer medidas"
+        },
+        {
+          "tema": "Robo de código a Google",
+          "dato": "Un atacante copió código de dos modelos Gemini 4 el 24 y 25/12; no aclaró si incluye los pesos"
+        },
+        {
+          "tema": "Cáncer de mama resistente",
+          "dato": "La proteína FRA1 como punto débil en tumores hormonales resistentes; preclínico"
+        },
+        {
+          "tema": "Titán",
+          "dato": "ALMA detectó metanimina en la atmósfera"
+        },
+        {
+          "tema": "Estación Espacial",
+          "dato": "Tercera caminata completada el 29/12; la bomba nueva funciona"
+        },
+        {
+          "tema": "Cuba",
+          "dato": "El Consejo de Seguridad terminó sin votar; Trump: la paciencia no es ilimitada; Cuba niega conversaciones"
+        },
+        {
+          "tema": "Escudo de las Américas",
+          "dato": "Declaración conjunta de respaldo a EE.UU.; Milei llamó dictadura asesina al gobierno cubano"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Misiles sobre Kiev la madrugada del 30: cuatro heridos y un muerto en la región; canje 700x700 en dos días; tregua desde la noche del 30"
+        },
+        {
+          "tema": "Hutíes y Arabia Saudita",
+          "dato": "Avisaron evitar siete puertos sauditas; un petrolero golpeado en la refinería de Jazán"
+        },
+        {
+          "tema": "Derrumbe en Leverkusen",
+          "dato": "Seis muertos y dos atrapados; se investiga una explosión"
+        },
+        {
+          "tema": "Inundaciones en el Litoral",
+          "dato": "Unas 3.000 personas desplazadas en Corrientes; 85% de Paso de la Patria bajo agua"
+        },
+        {
+          "tema": "Clima",
+          "dato": "Granizo y calles inundadas en Mar del Plata el 29; CABA con ráfagas el 30; 31/12 sin lluvia y máxima de 26"
+        },
+        {
+          "tema": "Redes sociales y menores",
+          "dato": "Grecia prohíbe cuentas a menores de 15 desde el 1/1/2027; multas de hasta 6%"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Cerca de Mateo Del Blanco (Estrasburgo), préstamo con opción; sin firmar"
+        },
+        {
+          "tema": "Fútbol internacional",
+          "dato": "Everton 0-0 Manchester City, a tres puntos del Arsenal con un partido más; debut de Rulli"
+        },
+        {
+          "tema": "Ajedrez",
+          "dato": "Niemann lideró la primera jornada del Mundial de blitz; Carlsen a un punto"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-29",
       "tema_a_fondo": "Cómo funciona el Consejo de Seguridad de la ONU y el veto (nueve votos, cinco permanentes, resolución 502 de 1982, Unión pro Paz, sucesión de Guterres)",
       "noticias": [
@@ -1615,60 +1705,6 @@
         {
           "tema": "Fútbol internacional",
           "dato": "Champions: Slavia Praga ganó 5-3 al Bayern en Múnich; Barcelona 2-1 Manchester City (Fermín López y Raphinha)."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-08",
-      "tema_a_fondo": "Cómo decide la Reserva Federal: el comité de mercado abierto, la tasa de fondos federales, el gráfico de puntos y cómo se calculan las probabilidades con futuros",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Lunes 7 sin liquidación: riesgo país ~942 (+19), oficial 1.645, mayorista 1.621, blue 1.660, MEP 1.662, CCL 1.769; ADR en baja; Nasdaq -1,49% (23.826), S&P -1%, Dow -0,7%; martes 8 feriado."
-        },
-        {
-          "tema": "Sesiones extraordinarias",
-          "dato": "Semana de comisiones; Diputados sesionaría el 16 y el Senado el 17 (acuerdo con EE.UU. y súper RIGI con dictamen); la mesa política se reunió sin Santiago Caputo."
-        },
-        {
-          "tema": "Reserva Federal",
-          "dato": "Reunión del 8 y 9; decisión el miércoles a las 16 de Argentina; FedWatch ~95% de probabilidad de suba de 25 pb a 4%-4,25%."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "La acción cayó ~5,7% el lunes y ~13% en tres ruedas; vence el miércoles 9 el plazo del 10-Q."
-        },
-        {
-          "tema": "Tesla y SpaceX",
-          "dato": "Terminaron las negociaciones de fusión por desacuerdo en la valuación (prima de 10% a 30% en discusión); Tesla cayó entre 8% y 10%."
-        },
-        {
-          "tema": "Criptomonedas",
-          "dato": "Bitcoin estable ~47.000 (rango 46.000-48.500), más de -20% semanal; índice de miedo 7; ether ~1.440."
-        },
-        {
-          "tema": "Telescopio Roman",
-          "dato": "La NASA publicó las primeras siete imágenes del Nancy Grace Roman (Carina, Orión, Gran Nube de Magallanes, centro galáctico; mosaico de 300 millones de estrellas; más de 10.000 millones de píxeles); ciencia completa desde enero."
-        },
-        {
-          "tema": "Tardígrados y deshidratación",
-          "dato": "Universidad Médica de Viena (Köhler, Nature): la mitad de las células de tardígrado sobreviven a la deshidratación total por su alta densidad celular previa; ninguna célula humana sobrevivió."
-        },
-        {
-          "tema": "Gobierno de Israel",
-          "dato": "La Knéset recibió la notificación; voto de confianza a más tardar el lunes 14, quizá miércoles o jueves; bloque de 47 más Raam (8) desde afuera; si falla, Herzog tiene tres días o hay elecciones en 90 días."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Guerra de los puentes sobre el Dniéper; dos civiles muertos en Bélgorod por drones ucranianos."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Sesión especial de la ONU sobre los rohinyás; semana Nobel con conferencia de Anne Carson y entrevista a los Nobel de Medicina por la optogenética; La Scala abrió con Otelo; Marlaska pasa al Tribunal Supremo."
-        },
-        {
-          "tema": "Boca Juniors",
-          "dato": "Arruabarrena pidió un defensor, un volante y un delantero; versiones de Valentín Gómez, Matías Galarza y Francisco Álvarez; intransferibles Herrera, Delgado, Aranda y Flores; máximo tres refuerzos."
         }
       ]
     }

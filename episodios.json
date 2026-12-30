@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2026-12-30",
+    "titulo": "Miércoles 30 de diciembre",
+    "descripcion": "El robo de código a Google, el riesgo país otra vez sobre 800, el Consejo de Seguridad sin votación por Cuba, la tregua en Ucrania, y a fondo: qué es el riesgo país y cómo se calcula.",
+    "archivo": "2026-12-30.mp3",
+    "bytes": 6509967,
+    "segundos": 814
+  },
+  {
     "fecha": "2026-12-29",
     "titulo": "Martes 29 de diciembre",
     "descripcion": "Cuba rompe relaciones con Estados Unidos y el caso llega a la ONU, nuevo crédito de Fonplata, Estados Unidos supera a China como destino de exportaciones, y a fondo: cómo funciona el Consejo de Seguridad y el veto.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-16.mp3",
     "bytes": 6047077,
     "segundos": 756
-  },
-  {
-    "fecha": "2026-12-15",
-    "titulo": "Martes 15 de diciembre",
-    "descripcion": "Inflación de noviembre (con corrección del dato porteño), riesgo país cerca de 1.000, Caputo y Bessent, Oracle y Wall Street, acuerdo con India, IA y matemática, tregua de Navidad en Ucrania, Boca y el tema del día: cómo se mide la inflación.",
-    "archivo": "2026-12-15.mp3",
-    "bytes": 6120220,
-    "segundos": 765
   }
 ]
