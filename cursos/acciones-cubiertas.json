@@ -61,5 +61,12 @@
     "empresa": "Berkshire Hathaway",
     "fecha": "2026-12-29",
     "capitalizacion": "aprox. 1,25 billones de dólares al cierre del 28/12/2026 (589,19 por acción clase B, Yahoo Finance)"
+  },
+  {
+    "numero": 10,
+    "ticker": "LLY",
+    "empresa": "Eli Lilly",
+    "fecha": "2026-12-30",
+    "capitalizacion": "aprox. 1,27 billones de dólares al cierre del 29/12/2026 (cerca de 1.350 por acción, GuruFocus y MarketChameleon)"
   }
 ]
