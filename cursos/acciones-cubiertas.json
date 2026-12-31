@@ -68,5 +68,12 @@
     "empresa": "Eli Lilly",
     "fecha": "2026-12-30",
     "capitalizacion": "aprox. 1,27 billones de dólares al cierre del 29/12/2026 (cerca de 1.350 por acción, GuruFocus y MarketChameleon)"
+  },
+  {
+    "numero": 11,
+    "ticker": "WMT",
+    "empresa": "Walmart",
+    "fecha": "2026-12-31",
+    "capitalizacion": "aprox. 987 mil millones de dólares al cierre del 30/12/2026 (123,30 por acción, Seeking Alpha)"
   }
 ]
