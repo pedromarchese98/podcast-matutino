@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Wed, 30 Dec 2026 06:51:24 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:48:47 -0300</lastBuildDate>
+    <item>
+      <title>Jueves 31 de diciembre</title>
+      <description>Trump evalúa volver a atacar Irán, el balance del año en los mercados argentinos, la ley contra los autos chinos, el arancel al cobre, y a fondo: quién decide qué hora es y por qué el año empieza el 1 de enero.</description>
+      <itunes:summary>Trump evalúa volver a atacar Irán, el balance del año en los mercados argentinos, la ley contra los autos chinos, el arancel al cobre, y a fondo: quién decide qué hora es y por qué el año empieza el 1 de enero.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2026-12-31</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-31.mp3" length="6545911" type="audio/mpeg"/>
+      <itunes:duration>13:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Miércoles 30 de diciembre</title>
       <description>El robo de código a Google, el riesgo país otra vez sobre 800, el Consejo de Seguridad sin votación por Cuba, la tregua en Ucrania, y a fondo: qué es el riesgo país y cómo se calcula.</description>
@@ -151,16 +161,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-12-17</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-17.mp3" length="6088246" type="audio/mpeg"/>
       <itunes:duration>12:41</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Miércoles 16 de diciembre</title>
-      <description>Inflación de 1,5% en noviembre, el FMI aprueba la revisión, Estados Unidos confirma el swap, sesión clave en Diputados, Wall Street y el cierre del G20, GPT-6.3 Astra, canje en Ucrania y el tema del día: qué es un swap de monedas.</description>
-      <itunes:summary>Inflación de 1,5% en noviembre, el FMI aprueba la revisión, Estados Unidos confirma el swap, sesión clave en Diputados, Wall Street y el cierre del G20, GPT-6.3 Astra, canje en Ucrania y el tema del día: qué es un swap de monedas.</itunes:summary>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-12-16</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-16.mp3" length="6047077" type="audio/mpeg"/>
-      <itunes:duration>12:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
