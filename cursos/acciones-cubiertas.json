@@ -75,5 +75,12 @@
     "empresa": "Walmart",
     "fecha": "2026-12-31",
     "capitalizacion": "aprox. 987 mil millones de dólares al cierre del 30/12/2026 (123,30 por acción, Seeking Alpha)"
+  },
+  {
+    "numero": 12,
+    "ticker": "JPM",
+    "empresa": "JPMorgan Chase",
+    "fecha": "2027-01-01",
+    "capitalizacion": "aprox. 815 mil millones de dólares al cierre del 31/12/2026 (306,55 por acción por 2.660 millones de acciones, cálculo propio)"
   }
 ]
