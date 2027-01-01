@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2027-01-01",
+    "titulo": "Viernes 1 de enero",
+    "descripcion": "Lo que cambia desde hoy en la Argentina, el salto del petróleo y el cierre del año en Wall Street, Irán, Ucrania y Cuba, la crecida del Paraná, y a fondo: qué son las retenciones y quién las paga.",
+    "archivo": "2027-01-01.mp3",
+    "bytes": 6273611,
+    "segundos": 784
+  },
+  {
     "fecha": "2026-12-31",
     "titulo": "Jueves 31 de diciembre",
     "descripcion": "Trump evalúa volver a atacar Irán, el balance del año en los mercados argentinos, la ley contra los autos chinos, el arancel al cobre, y a fondo: quién decide qué hora es y por qué el año empieza el 1 de enero.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-18.mp3",
     "bytes": 6253131,
     "segundos": 782
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "Jueves 17 de diciembre",
-    "descripcion": "Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.",
-    "archivo": "2026-12-17.mp3",
-    "bytes": 6088246,
-    "segundos": 761
   }
 ]

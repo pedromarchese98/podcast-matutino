@@ -12,7 +12,17 @@
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Thu, 31 Dec 2026 06:48:47 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:48:50 -0300</lastBuildDate>
+    <item>
+      <title>Viernes 1 de enero</title>
+      <description>Lo que cambia desde hoy en la Argentina, el salto del petróleo y el cierre del año en Wall Street, Irán, Ucrania y Cuba, la crecida del Paraná, y a fondo: qué son las retenciones y quién las paga.</description>
+      <itunes:summary>Lo que cambia desde hoy en la Argentina, el salto del petróleo y el cierre del año en Wall Street, Irán, Ucrania y Cuba, la crecida del Paraná, y a fondo: qué son las retenciones y quién las paga.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 -0300</pubDate>
+      <guid isPermaLink="false">podcast-matutino-2027-01-01</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2027-01-01.mp3" length="6273611" type="audio/mpeg"/>
+      <itunes:duration>13:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jueves 31 de diciembre</title>
       <description>Trump evalúa volver a atacar Irán, el balance del año en los mercados argentinos, la ley contra los autos chinos, el arancel al cobre, y a fondo: quién decide qué hora es y por qué el año empieza el 1 de enero.</description>
@@ -151,16 +161,6 @@
       <guid isPermaLink="false">podcast-matutino-2026-12-18</guid>
       <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-18.mp3" length="6253131" type="audio/mpeg"/>
       <itunes:duration>13:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jueves 17 de diciembre</title>
-      <description>Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.</description>
-      <itunes:summary>Diputados suspendió las PASO, aprobó la Ley Malvinas y la ley de biocombustibles; el riesgo país bajó a 877; el Senado vota el Presupuesto; ataques a petroleros en Basora; demanda de cuatro estados contra empresas de IA. Tema del día: cómo se hace una ley en la Argentina.</itunes:summary>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 -0300</pubDate>
-      <guid isPermaLink="false">podcast-matutino-2026-12-17</guid>
-      <enclosure url="https://podcast-matutino.vercel.app/yokx982gzsnqsilo/episodios/2026-12-17.mp3" length="6088246" type="audio/mpeg"/>
-      <itunes:duration>12:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

@@ -1,6 +1,104 @@
 {
   "episodios": [
     {
+      "fecha": "2027-01-01",
+      "tema_a_fondo": "Qué son las retenciones: quién las paga, ejemplo con la soja, argumentos a favor y en contra, Resolución 125 de 2008 y cronograma hasta 2028",
+      "noticias": [
+        {
+          "tema": "Retenciones",
+          "dato": "Desde el 1/1 bajan soja (24 a 23,75%; 21% en diciembre), maíz, sorgo y girasol; costo fiscal ~US$415 millones en 2027"
+        },
+        {
+          "tema": "Alquileres y peajes",
+          "dato": "ICL de enero: +31,8% anual y ~6% trimestral; peajes porteños +1,5%; monotributo sin cambios"
+        },
+        {
+          "tema": "Puertos",
+          "dato": "DNU 1554/2026: la Agencia Nacional de Puertos administra y puede vender bienes estatales portuarios, con autorización del Ejecutivo"
+        },
+        {
+          "tema": "Mensaje de Año Nuevo de Milei",
+          "dato": "Prometió menos inflación y recuperación de salarios y jubilaciones en 2027"
+        },
+        {
+          "tema": "Vencimiento del 9 de enero",
+          "dato": "~US$4.400 millones; más del 80% cubierto según trascendidos"
+        },
+        {
+          "tema": "Cotizaciones del día",
+          "dato": "Jueves 31: S&P -0,9% (+6% en 2026, peor año desde 2022); Brent +7% a ~90,3, +40% largo en el año; oro -17% y plata ~-40% en 2026"
+        },
+        {
+          "tema": "Controles de chips a China",
+          "dato": "La ley rige desde el 1/1/2027: prohíbe los más avanzados de Nvidia y limita otros a la mitad de lo entregado en EE.UU.; tregua comercial hasta julio"
+        },
+        {
+          "tema": "Criptomonedas",
+          "dato": "Bitcoin otra vez debajo de 50.000; segundo año seguido en baja, inédito"
+        },
+        {
+          "tema": "Batería comestible",
+          "dato": "Universidad de Fudan, Science: batería con forma de fideo para implantes digestivos; probada en ratones"
+        },
+        {
+          "tema": "Batería de cloruro",
+          "dato": "Universidad de Massachusetts: electrodos de polímero, cinco veces más ciclos; para la red eléctrica"
+        },
+        {
+          "tema": "Computación cuántica",
+          "dato": "MIT: purificación de errores combinando copias de cúbits, idea de 30 años"
+        },
+        {
+          "tema": "Tensión con Irán",
+          "dato": "Trump: nada inminente, sin decisión; Irán espera a cinco cancilleres, sería el domingo 3"
+        },
+        {
+          "tema": "Ucrania",
+          "dato": "Canje completado con otros 350 por lado; tregua hasta las 18 del 1/1; tres muertos según Kiev; otro canje de 500 hacia el 7/1"
+        },
+        {
+          "tema": "Cuba",
+          "dato": "68 años de la revolución en alerta; Díaz-Canel teme otro ataque; niegan negociación"
+        },
+        {
+          "tema": "China y Taiwán",
+          "dato": "Xi suavizó el tono sobre Taiwán en su discurso; congreso del Partido Comunista en 2027"
+        },
+        {
+          "tema": "Inundaciones en el Litoral",
+          "dato": "23.245 afectados en 43 localidades; el Paraná llegaría a 6,70 m el 12/1 en la ciudad de Paraná"
+        },
+        {
+          "tema": "Rescate en Concordia",
+          "dato": "Hombre de 74 años arrastrado por un arroyo, a salvo"
+        },
+        {
+          "tema": "Festejos de Año Nuevo en el mundo",
+          "dato": "Karachi: dos chicos muertos y 24 heridos por balas al aire; Filipinas: más de 300 heridos por pirotecnia"
+        },
+        {
+          "tema": "Clima",
+          "dato": "CABA 30 grados sin lluvias el 1/1 y fin de semana similar"
+        },
+        {
+          "tema": "Boca Juniors",
+          "dato": "Vuelve el 2/1 sin refuerzos firmados; consulta por Gonzalo Plata; cinco juveniles a la pretemporada"
+        },
+        {
+          "tema": "Fútbol argentino",
+          "dato": "Racing acordó de palabra con Enzo Díaz, libre desde San Pablo"
+        },
+        {
+          "tema": "San Silvestre",
+          "dato": "Ganaron Joaquín Arbe y Zoe Gorski, de 16 años, la más joven"
+        },
+        {
+          "tema": "Dakar",
+          "dato": "Del 9 al 23 de enero, de Portugal a Marruecos, con 20 argentinos"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-31",
       "tema_a_fondo": "Cómo se mide el tiempo: por qué el año empieza el 1 de enero, calendario juliano y gregoriano, reloj atómico, GPS y fin del segundo intercalar en 2027",
       "noticias": [
@@ -1655,84 +1753,6 @@
         {
           "tema": "Torneo Clausura",
           "dato": "Final River-Central mañana 19 h: River recupera a Otamendi, Andrada y Vera y repetiría el equipo del 6-1; Central con dudas por Di María (previsto), Campaz e Ibarra."
-        }
-      ]
-    },
-    {
-      "fecha": "2026-12-10",
-      "tema_a_fondo": "Qué es la Carta Orgánica del Banco Central, cómo funcionaban los adelantos transitorios (12% de la base + 10% de la recaudación) y qué cambia la reforma promulgada (historia 1935, 1992, 2012)",
-      "noticias": [
-        {
-          "tema": "Cotizaciones del día",
-          "dato": "Miércoles 9: riesgo país 911 (perforó 900 en la mañana; martes 898); Merval ~+2%; oficial 1.650 (+5), blue 1.675, CCL ~1.759; bonos en baja tras la Fed; Nasdaq +0,16%."
-        },
-        {
-          "tema": "Actividad industrial y construcción",
-          "dato": "INDEC octubre: industria +0,7% mensual, -2,7% interanual, -2,6% acumulado (maquinaria agrícola -58,4%); construcción -4,3% mensual, +0,8% acumulado; ladrillos y cemento entre -9% y -12%."
-        },
-        {
-          "tema": "Reforma de la Carta Orgánica del BCRA",
-          "dato": "Milei promulgó la ley en un acto en el Banco Central, retiró una placa de 2012 y habló de un cepo a la máquina de imprimir y del fin de una estafa de 91 años; 10/12 tres años de gestión."
-        },
-        {
-          "tema": "Licitación del Tesoro",
-          "dato": "Menú para el viernes 11 por ~$14,9 billones: dos Lecap a abril y agosto 2027, bonos CER y duales (dos vencen en 2028 y 2029); la anterior renovó más del 100%."
-        },
-        {
-          "tema": "Presupuesto 2027 y paro universitario",
-          "dato": "Los rectores rechazaron la oferta de $9,3 billones y no aceptan menos de 10; comisión del Senado convocada hoy a las 15; aliados condicionan cambios a acuerdo con rectores."
-        },
-        {
-          "tema": "Reserva Federal",
-          "dato": "Subió 25 pb a 4%-4,25% por unanimidad; mediana proyecta al menos dos subas en 2027 (~4,6%); Warsh: hace falta más acción, cambiará el dot plot; correos de una colaboradora de Trump pidiendo bajas."
-        },
-        {
-          "tema": "Crisis en Nvidia",
-          "dato": "Presentó el 10-Q a menos de una hora del plazo; tres agencias investigan posibles violaciones a controles de exportación por envíos a un cliente en Taiwán; posibles multas; volatilidad tras el cierre."
-        },
-        {
-          "tema": "Inflación en Estados Unidos",
-          "dato": "El dato de noviembre se publica hoy a las 10:30 de Argentina."
-        },
-        {
-          "tema": "Banco Central de Brasil",
-          "dato": "Copom mantuvo la Selic en 13,75% por unanimidad (segunda pausa); pidió serenidad y cautela y advirtió que la actividad perdió fuerza."
-        },
-        {
-          "tema": "Criptomonedas",
-          "dato": "Bitcoin volvió a superar US$50.000 (+6% a +8%), por primera vez desde el 4/12, tras el estudio de Google que calmó temores cuánticos y el fin de ventas forzadas."
-        },
-        {
-          "tema": "Computación cuántica y bitcoin",
-          "dato": "Google Quantum AI y KTH (preprint): 13 computadoras cuánticas conectadas podrían romper una clave de bitcoin en ~21 segundos; máquinas inexistentes, no antes de los 2030; propuestas de direcciones resistentes a fines de enero."
-        },
-        {
-          "tema": "Modelos de IA",
-          "dato": "Google DeepMind presentó Nano Banana 3 (imágenes); Meta lanzó Muse Ember 1.1; Alibaba, un modelo de video de hasta 45 segundos con diálogo y sonido."
-        },
-        {
-          "tema": "Gobierno de Israel",
-          "dato": "Voto de confianza hoy; Eisenkot habría pactado con un partido ultraortodoxo de siete bancas, aunque seguiría lejos de la mitad."
-        },
-        {
-          "tema": "Tensión con Irán",
-          "dato": "Irán informó explosiones en otros dos petroleros; UKMTO cuenta nueve incidentes en diciembre; Bessent anunció sanciones al petróleo iraní y el Comando Central reunió a navieras en Londres."
-        },
-        {
-          "tema": "Negociaciones por Ucrania",
-          "dato": "Ataque ucraniano en Taganrog con al menos ocho muertos según el gobernador; 20 heridos en un centro comercial de Chernígov; Kremlin confirmó llamada con Kushner y Witkoff sobre participación europea; sin fecha."
-        },
-        {
-          "tema": "Actualidad internacional",
-          "dato": "Ceremonias Nobel del 10/12: Paz a Navi Pillay en Oslo (9 de Argentina) y ciencias y literatura en Estocolmo."
-        },
-        {
-          "tema": "Fútbol internacional",
-          "dato": "Champions: Real Madrid 4-2 al Arsenal (doblete de Mbappé), líder con 18 puntos; Porto 2-1 al Liverpool en Anfield; PSV 1-1 Atlético de Madrid."
-        },
-        {
-          "tema": "Torneo Clausura",
-          "dato": "Recordatorio: final River-Central el sábado a las 19 en La Plata."
         }
       ]
     }
