@@ -1,5 +1,13 @@
 [
   {
+    "fecha": "2027-01-02",
+    "titulo": "Sábado 2 de enero",
+    "descripcion": "Estados Unidos e Israel vuelven a bombardear Irán, el hackeo a Prisma, el Paraná cerca del nivel de evacuación en Rosario y cómo se fija el precio del petróleo.",
+    "archivo": "2027-01-02.mp3",
+    "bytes": 6677568,
+    "segundos": 835
+  },
+  {
     "fecha": "2027-01-01",
     "titulo": "Viernes 1 de enero",
     "descripcion": "Lo que cambia desde hoy en la Argentina, el salto del petróleo y el cierre del año en Wall Street, Irán, Ucrania y Cuba, la crecida del Paraná, y a fondo: qué son las retenciones y quién las paga.",
@@ -110,13 +118,5 @@
     "archivo": "2026-12-19.mp3",
     "bytes": 5969337,
     "segundos": 746
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "Viernes 18 de diciembre",
-    "descripcion": "El Senado aprobó el Presupuesto, Hojarasca y el Súper RIGI; recesión técnica y superávit en noviembre; Wall Street vuela y Micron cae; el BCE sube tasas; Irán y Ucrania. Tema del día: qué es el RIGI.",
-    "archivo": "2026-12-18.mp3",
-    "bytes": 6253131,
-    "segundos": 782
   }
 ]
