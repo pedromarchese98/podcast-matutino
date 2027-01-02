@@ -82,5 +82,12 @@
     "empresa": "JPMorgan Chase",
     "fecha": "2027-01-01",
     "capitalizacion": "aprox. 815 mil millones de dólares al cierre del 31/12/2026 (306,55 por acción por 2.660 millones de acciones, cálculo propio)"
+  },
+  {
+    "numero": 13,
+    "ticker": "V",
+    "empresa": "Visa",
+    "fecha": "2027-01-02",
+    "capitalizacion": "aprox. 809 mil millones de dólares al cierre del 31/12/2026 (434,24 por acción, StockTitan)"
   }
 ]

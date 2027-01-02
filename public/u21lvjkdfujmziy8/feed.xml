@@ -13,7 +13,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
-    <lastBuildDate>Fri, 01 Jan 2027 06:13:38 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:13:23 -0300</lastBuildDate>
     <item>
       <title>1. Apple (AAPL)</title>
       <description>Historia, management con Yon Térnus como nuevo director ejecutivo, negocio del iPhone y los servicios, récord de ingresos del año fiscal dos mil veintiséis, recompras, riesgos y qué dicen los analistas.</description>
@@ -155,6 +155,18 @@
       <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/12.mp3" length="6778297" type="audio/mpeg"/>
       <itunes:duration>14:07</itunes:duration>
       <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>13. Visa (V)</title>
+      <description>Historia, negocio, números, riesgos y valuación de Visa: cómo gana con cada pago, la renovación de contratos, la compra de Prisma y qué dicen los analistas. Informativo, no es una recomendación de inversión.</description>
+      <itunes:summary>Historia, negocio, números, riesgos y valuación de Visa: cómo gana con cada pago, la renovación de contratos, la compra de Prisma y qué dicen los analistas. Informativo, no es una recomendación de inversión.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 06:13:23 -0300</pubDate>
+      <guid isPermaLink="false">curso-acciones-13</guid>
+      <enclosure url="https://podcast-matutino.vercel.app/u21lvjkdfujmziy8/episodios/13.mp3" length="6410701" type="audio/mpeg"/>
+      <itunes:duration>13:21</itunes:duration>
+      <itunes:episode>13</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
